@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HR Analytics Dashboard — Employee Attrition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<style>
+:root{
+  --bg:#f1f5f9;
+  --surface:#ffffff;
+  --border:#e2e8f0;
+  --text:#0f172a;
+  --muted:#64748b;
+  --accent:#0ea5e9;
+  --accent2:#8b5cf6;
+  --accent3:#10b981;
+  --accent4:#f59e0b;
+  --danger:#ef4444;
+  --radius:16px;
+  --shadow:0 4px 24px rgba(15,23,42,.06), 0 1px 3px rgba(15,23,42,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+a{color:inherit}
+/* HEADER */
+.header{
+  background:linear-gradient(135deg,#0f172a 0%,#1e3a5f 50%,#0ea5e9 100%);
+  color:#fff;padding:32px 28px 24px;position:sticky;top:0;z-index:10;
+  box-shadow:0 4px 20px rgba(15,23,42,.25)
+}
+.header-inner{max-width:1320px;margin:0 auto}
+.header h1{font-size:26px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:12px}
+.header h1 span.icon{background:rgba(255,255,255,.15);width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-size:18px;backdrop-filter:blur(6px)}
+.header p{opacity:.85;margin-top:6px;font-size:13px;max-width:720px}
+.header-meta{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.badge{background:rgba(255,255,255,.14);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.18);padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600}
+.badge strong{font-weight:800}
+/* LAYOUT */
+.container{max-width:1320px;margin:24px auto;padding:0 20px 40px}
+.filters{
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  padding:16px 18px;display:flex;gap:12px;flex-wrap:wrap;align-items:end;box-shadow:var(--shadow);margin-bottom:18px
+}
+.filters label{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+.filters select{
+  appearance:none;background:#f8fafc;border:1px solid var(--border);border-radius:10px;padding:10px 36px 10px 12px;
+  font-size:13px;font-weight:600;color:var(--text);min-width:180px;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 12px center
+}
+.filters .hint{font-size:12px;color:var(--muted);max-width:420px;line-height:1.4}
+.btn{
+  border:1px solid var(--border);background:#f8fafc;border-radius:10px;padding:10px 14px;font-size:13px;font-weight:700;cursor:pointer
+}
+.btn:hover{background:#eef2f7}
+/* KPIs */
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-bottom:18px}
+@media(max-width:1100px){.kpis{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);position:relative;overflow:hidden
+}
+.kpi::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--accent)}
+.kpi.accent2::before{background:var(--accent2)}
+.kpi.accent3::before{background:var(--accent3)}
+.kpi.accent4::before{background:var(--accent4)}
+.kpi.danger::before{background:var(--danger)}
+.kpi-label{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.kpi-value{font-size:28px;font-weight:800;letter-spacing:-.03em;margin-top:6px;line-height:1}
+.kpi-sub{font-size:12px;color:var(--muted);margin-top:6px}
+.kpi-trend{font-size:11px;font-weight:700;margin-top:8px;display:inline-flex;gap:6px;align-items:center;padding:4px 8px;border-radius:999px;background:#f1f5f9}
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.card{
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)
+}
+.card h3{font-size:13px;font-weight:800;letter-spacing:-.01em;display:flex;align-items:center;gap:8px}
+.card h3 .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.card p.desc{font-size:12px;color:var(--muted);margin-top:4px}
+.chart-wrap{margin-top:14px;position:relative;height:280px}
+.chart-wrap.tall{height:320px}
+.span-6{grid-column:span 6}
+.span-4{grid-column:span 4}
+.span-8{grid-column:span 8}
+.span-12{grid-column:span 12}
+@media(max-width:1000px){.span-6,.span-4,.span-8{grid-column:span 12}}
+.table-wrap{overflow:auto;margin-top:12px;border:1px solid var(--border);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{ text-align:left;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:#f8fafc;padding:10px 12px;white-space:nowrap;border-bottom:1px solid var(--border)}
+td{padding:10px 12px;border-bottom:1px solid #f1f5f9;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+.rate-pill{background:#fef2f2;color:#dc2626;font-weight:800;padding:3px 8px;border-radius:999px;font-size:12px}
+.rate-pill.mid{background:#fef3c7;color:#d97706}
+.rate-pill.low{background:#ecfdf5;color:#059669}
+.footer{margin-top:22px;text-align:center;font-size:12px;color:var(--muted)}
+.footer a{color:var(--accent);font-weight:600;text-decoration:none}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <h1><span class="icon">◈</span> HR Analytics & Employee Attrition</h1>
+    <p>Dashboard ejecutivo para Recursos Humanos — entiende por qué se van los empleados, dónde ocurre y qué palancas mover. Basado en <code style="background:rgba(255,255,255,.15);padding:2px 6px;border-radius:6px">employees_clean.csv</code> (n=1,470).</p>
+    <div class="header-meta">
+      <span class="badge"><strong>1470</strong> empleados</span>
+      <span class="badge">Actualizado: <strong>31 Dec 2025</strong></span>
+      <span class="badge">Stack: <strong>HTML + Chart.js</strong> — sin ML</span>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- Filters -->
+  <div class="filters">
+    <div>
+      <label>Departamento</label>
+      <select id="fDept"><option value="ALL">Todos los departamentos</option></select>
+    </div>
+    <div>
+      <label>Satisfacción</label>
+      <select id="fSat"><option value="ALL">Todas (1-4)</option><option value="1">1 — Muy baja</option><option value="2">2 — Baja</option><option value="3">3 — Alta</option><option value="4">4 — Muy alta</option></select>
+    </div>
+    <div>
+      <label>Overtime</label>
+      <select id="fOt"><option value="ALL">Todos</option><option value="Yes">Sí</option><option value="No">No</option></select>
+    </div>
+    <div>
+      <label>Salario</label>
+      <select id="fSal"><option value="ALL">Todos los rangos</option><option value="low">&lt; 55k</option><option value="mid">55k – 80k</option><option value="high">&gt; 80k</option></select>
+    </div>
+    <button class="btn" id="btnReset">↺ Limpiar filtros</button>
+    <div class="hint" id="filterHint">Mostrando <strong>1470</strong> empleados — Attrition <strong>27.7%</strong></div>
+  </div>
+
+  <!-- KPIs -->
+  <div class="kpis" id="kpiRow"></div>
+
+  <!-- Charts row 1 -->
+  <div class="grid">
+    <div class="card span-6">
+      <h3><span class="dot" style="background:var(--accent)"></span> Attrition by Department</h3>
+      <p class="desc">Tasa de abandono por área — barra = attrition rate</p>
+      <div class="chart-wrap"><canvas id="cDept"></canvas></div>
+    </div>
+    <div class="card span-6">
+      <h3><span class="dot" style="background:var(--accent2)"></span> Attrition by Salary Band</h3>
+      <p class="desc">Salario y permanencia — el dinero retiene pero no lo es todo</p>
+      <div class="chart-wrap"><canvas id="cSalary"></canvas></div>
+    </div>
+
+    <div class="card span-6">
+      <h3><span class="dot" style="background:var(--accent3)"></span> Attrition by Tenure</h3>
+      <p class="desc">Riesgo concentrado en los primeros años</p>
+      <div class="chart-wrap"><canvas id="cTenure"></canvas></div>
+    </div>
+    <div class="card span-6">
+      <h3><span class="dot" style="background:var(--accent4)"></span> Attrition by Satisfaction</h3>
+      <p class="desc">Gradiente fuerte: satisfacción baja → abandono alto</p>
+      <div class="chart-wrap"><canvas id="cSat"></canvas></div>
+    </div>
+
+    <div class="card span-4">
+      <h3><span class="dot" style="background:#6366f1"></span> Employee Distribution</h3>
+      <p class="desc">Headcount por departamento</p>
+      <div class="chart-wrap"><canvas id="cDist"></canvas></div>
+    </div>
+    <div class="card span-4">
+      <h3><span class="dot" style="background:var(--accent)"></span> Salary Distribution</h3>
+      <p class="desc">Histograma salarial (mediana destacada)</p>
+      <div class="chart-wrap"><canvas id="cHist"></canvas></div>
+    </div>
+    <div class="card span-4">
+      <h3><span class="dot" style="background:var(--danger)"></span> Attrition by Overtime & Performance</h3>
+      <p class="desc">Dos palancas: carga extra y desempeño</p>
+      <div class="chart-wrap" style="height:130px"><canvas id="cOt"></canvas></div>
+      <div class="chart-wrap" style="height:130px;margin-top:12px"><canvas id="cPerf"></canvas></div>
+    </div>
+
+    <div class="card span-8">
+      <h3><span class="dot" style="background:#0f172a"></span> Detalle por Job Role (top attrition)</h3>
+      <p class="desc">Roles con mayor y menor rotación — útil para planes de retención focalizados</p>
+      <div class="table-wrap"><table id="tblRole"><thead><tr><th>Job Role</th><th>Headcount</th><th>Attrition</th><th>Rate</th></tr></thead><tbody></tbody></table></div>
+    </div>
+    <div class="card span-4">
+      <h3><span class="dot" style="background:var(--accent3)"></span> Correlación (no causal)</h3>
+      <p class="desc">Pearson r vs Attrition — todas moderadas/bajas (|r|&lt;0.15)</p>
+      <div class="chart-wrap"><canvas id="cCorr"></canvas></div>
+      <p class="desc" style="margin-top:10px;background:#f8fafc;border:1px solid var(--border);padding:10px;border-radius:10px">⚠️ <strong>Correlación ≠ causalidad.</strong> Las barras muestran asociación observada; no implican que subir salario “cause” retención. Requiere diseño longitudinal.</p>
+    </div>
+
+    <div class="card span-12">
+      <h3><span class="dot" style="background:var(--accent)"></span> Cómo usar este dashboard</h3>
+      <p class="desc">Filtra por departamento/satisfacción/overtime/salario para aislar segmentos. Los KPIs y todos los gráficos reaccionan en vivo. Datos: <code>data/processed/employees_clean.csv</code> (log de limpieza en <a href="../docs/data_quality_report.md">data_quality_report.md</a>).</p>
+    </div>
+  </div>
+
+  <div class="footer">HR Analytics & Employee Attrition — Proyecto Data Analytics • <a href="../docs/eda_report.md">EDA Report</a> • <a href="../docs/insights.md">Business Insights</a> • <a href="../docs/executive_report.md">Executive Report</a></div>
+</div>
+
+<script>
+// ---------- Load data ----------
+let RAW = [];
+let charts = {};
+const fmt = n => n.toLocaleString('es-ES');
+const pct = n => n.toFixed(1)+'%';
+
+async function load(){
+  const res = await fetch('../data/processed/employees_clean_imputed.csv');
+  const text = await res.text();
+  RAW = parseCSV(text);
+  // normalize
+  RAW.forEach(r=>{
+    r.salary = +r.salary;
+    r.tenure = +r.tenure;
+    r.satisfaction_score = +r.satisfaction_score;
+    r.performance_score = +r.performance_score;
+    r.absences = +r.absences;
+    r.promotions = +r.promotions;
+    r.age = +r.age;
+    r.attrition_flag = r.attrition==='Yes'?1:0;
+  });
+  populateDeptFilter();
+  render();
+  document.getElementById('fDept').addEventListener('change', render);
+  document.getElementById('fSat').addEventListener('change', render);
+  document.getElementById('fOt').addEventListener('change', render);
+  document.getElementById('fSal').addEventListener('change', render);
+  document.getElementById('btnReset').addEventListener('click', ()=>{
+    document.getElementById('fDept').value='ALL';
+    document.getElementById('fSat').value='ALL';
+    document.getElementById('fOt').value='ALL';
+    document.getElementById('fSal').value='ALL';
+    render();
+  });
+}
+function parseCSV(t){
+  const lines = t.trim().split('\n');
+  const hdr = lines[0].split(',').map(s=>s.trim());
+  return lines.slice(1).map(l=>{
+    // naive but handles quoted commas via split limit - our data has no quoted commas except salary already cleaned in imputed
+    const vals = l.split(',');
+    const o={};
+    hdr.forEach((h,i)=>o[h]= (vals[i]||'').trim());
+    return o;
+  });
+}
+function populateDeptFilter(){
+  const depts = [...new Set(RAW.map(r=>r.department))].sort();
+  const sel = document.getElementById('fDept');
+  depts.forEach(d=>{
+    const o=document.createElement('option'); o.value=d; o.textContent=d; sel.appendChild(o);
+  });
+}
+function filtered(){
+  const d = document.getElementById('fDept').value;
+  const s = document.getElementById('fSat').value;
+  const o = document.getElementById('fOt').value;
+  const sal = document.getElementById('fSal').value;
+  return RAW.filter(r=>{
+    if(d!=='ALL' && r.department!==d) return false;
+    if(s!=='ALL' && String(r.satisfaction_score)!==s) return false;
+    if(o!=='ALL' && r.overtime!==o) return false;
+    if(sal==='low' && r.salary>=55000) return false;
+    if(sal==='mid' && (r.salary<55000 || r.salary>80000)) return false;
+    if(sal==='high' && r.salary<=80000) return false;
+    return true;
+  });
+}
+function groupAttrition(data, keyFn){
+  const m=new Map();
+  data.forEach(r=>{
+    const k=keyFn(r);
+    if(!m.has(k)) m.set(k,{n:0,sum:0});
+    const g=m.get(k); g.n++; g.sum+=r.attrition_flag;
+  });
+  return [...m.entries()].map(([k,v])=>({label:k,n:v.n,rate:v.sum/v.n*100})).sort((a,b)=>b.rate-a.rate);
+}
+function kpisFor(data){
+  const n=data.length;
+  const left=data.filter(r=>r.attrition_flag).length;
+  const rate=n?left/n*100:0;
+  const avgSal=n?data.reduce((a,r)=>a+r.salary,0)/n:0;
+  const medSal=median(data.map(r=>r.salary));
+  const avgTen=n?data.reduce((a,r)=>a+r.tenure,0)/n:0;
+  const medTen=median(data.map(r=>r.tenure));
+  const avgSat=n?data.reduce((a,r)=>a+r.satisfaction_score,0)/n:0;
+  const avgPerf=n?data.reduce((a,r)=>a+r.performance_score,0)/n:0;
+  const avgAbs=n?data.reduce((a,r)=>a+r.absences,0)/n:0;
+  return {n,left,rate,avgSal,medSal,avgTen,medTen,avgSat,avgPerf,avgAbs};
+}
+function median(arr){
+  if(!arr.length) return 0;
+  const s=[...arr].sort((a,b)=>a-b);
+  const mid=Math.floor(s.length/2);
+  return s.length%2?s[mid]:(s[mid-1]+s[mid])/2;
+}
+function destroyCharts(){ Object.values(charts).forEach(c=>c.destroy()); charts={}; }
+
+function render(){
+  const data = filtered();
+  const k = kpisFor(data);
+  // hint
+  document.getElementById('filterHint').innerHTML = `Mostrando <strong>${fmt(k.n)}</strong> empleados — Attrition <strong>${k.rate.toFixed(1)}%</strong> (${k.left} bajas)`;
+  // KPIs
+  const kpiRow=document.getElementById('kpiRow');
+  kpiRow.innerHTML = `
+    <div class="kpi"><div class="kpi-label">Employees</div><div class="kpi-value">${fmt(k.n)}</div><div class="kpi-sub">Filtrados (total 1470)</div></div>
+    <div class="kpi danger"><div class="kpi-label">Attrition Rate</div><div class="kpi-value">${k.rate.toFixed(1)}%</div><div class="kpi-sub">${k.left} bajas • benchmark ~15-20%</div></div>
+    <div class="kpi accent2"><div class="kpi-label">Average Salary</div><div class="kpi-value">$${Math.round(k.avgSal).toLocaleString('es-ES')}</div><div class="kpi-sub">Mediana $${Math.round(k.medSal).toLocaleString('es-ES')}</div></div>
+    <div class="kpi accent3"><div class="kpi-label">Average Tenure</div><div class="kpi-value">${k.avgTen.toFixed(1)} <span style="font-size:14px;font-weight:600">años</span></div><div class="kpi-sub">Mediana ${k.medTen.toFixed(1)} años</div></div>
+    <div class="kpi accent4"><div class="kpi-label">Avg Satisfaction</div><div class="kpi-value">${k.avgSat.toFixed(2)} <span style="font-size:14px">/4</span></div><div class="kpi-sub">Perf ${k.avgPerf.toFixed(2)}/4 • Abs ${k.avgAbs.toFixed(1)} días</div></div>
+  `;
+  destroyCharts();
+  // Dept
+  const byDept = groupAttrition(data, r=>r.department);
+  charts.dept = new Chart(document.getElementById('cDept'),{
+    type:'bar',
+    data:{labels:byDept.map(d=>d.label), datasets:[{label:'Attrition %', data:byDept.map(d=>+d.rate.toFixed(1)), backgroundColor:'#0ea5e9', borderRadius:8, barThickness:18}]},
+    options:{indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}, tooltip:{callbacks:{label:c=>c.raw+'%'}}}, scales:{x:{max:50, grid:{color:'#f1f5f9'}, ticks:{callback:v=>v+'%'}}, y:{grid:{display:false}}}}
+  });
+  // Salary bands
+  const salBins = [
+    {label:'<35k', test:r=>r.salary<35000},
+    {label:'35-45k', test:r=>r.salary>=35000&&r.salary<45000},
+    {label:'45-55k', test:r=>r.salary>=45000&&r.salary<55000},
+    {label:'55-65k', test:r=>r.salary>=55000&&r.salary<65000},
+    {label:'65-80k', test:r=>r.salary>=65000&&r.salary<80000},
+    {label:'80-100k', test:r=>r.salary>=80000&&r.salary<100000},
+    {label:'100-150k', test:r=>r.salary>=100000&&r.salary<150000},
+    {label:'>150k', test:r=>r.salary>=150000},
+  ];
+  const bySal = salBins.map(b=>{
+    const subset=data.filter(b.test);
+    const rate=subset.length?subset.filter(r=>r.attrition_flag).length/subset.length*100:0;
+    return {label:b.label, n:subset.length, rate};
+  });
+  charts.salary = new Chart(document.getElementById('cSalary'),{
+    type:'bar',
+    data:{labels:bySal.map(d=>d.label), datasets:[{label:'Attrition %', data:bySal.map(d=>+d.rate.toFixed(1)), backgroundColor:'#8b5cf6', borderRadius:8}]},
+    options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{y:{max:50, ticks:{callback:v=>v+'%'}}, x:{grid:{display:false}}}}
+  });
+  // Tenure
+  const tenBins=[
+    {label:'<1y', test:r=>r.tenure<1},
+    {label:'1-2y', test:r=>r.tenure>=1&&r.tenure<2},
+    {label:'2-3y', test:r=>r.tenure>=2&&r.tenure<3},
+    {label:'3-5y', test:r=>r.tenure>=3&&r.tenure<5},
+    {label:'5-10y', test:r=>r.tenure>=5&&r.tenure<10},
+    {label:'>10y', test:r=>r.tenure>=10},
+  ];
+  const byTen = tenBins.map(b=>{
+    const subset=data.filter(b.test);
+    const rate=subset.length?subset.filter(r=>r.attrition_flag).length/subset.length*100:0;
+    return {label:b.label, n:subset.length, rate};
+  });
+  charts.tenure = new Chart(document.getElementById('cTenure'),{
+    type:'bar',
+    data:{labels:byTen.map(d=>d.label), datasets:[{label:'Attrition %', data:byTen.map(d=>+d.rate.toFixed(1)), backgroundColor:'#10b981', borderRadius:8}]},
+    options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{y:{max:45, ticks:{callback:v=>v+'%'}}, x:{grid:{display:false}}}}
+  });
+  // Satisfaction
+  const bySat = [1,2,3,4].map(v=>{
+    const subset=data.filter(r=>r.satisfaction_score===v);
+    const rate=subset.length?subset.filter(r=>r.attrition_flag).length/subset.length*100:0;
+    return {label:String(v), n:subset.length, rate};
+  });
+  charts.sat = new Chart(document.getElementById('cSat'),{
+    type:'bar',
+    data:{labels:bySat.map(d=>d.label), datasets:[{label:'Attrition %', data:bySat.map(d=>+d.rate.toFixed(1)), backgroundColor:['#f59e0b','#f59e0b','#f59e0b','#f59e0b'], borderRadius:8}]},
+    options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{y:{max:50, ticks:{callback:v=>v+'%'}}, x:{title:{display:true,text:'Satisfaction (1-4)'}}}}
+  });
+  // Dist
+  const dist = groupAttrition(data, r=>r.department).sort((a,b)=>b.n-a.n);
+  charts.dist = new Chart(document.getElementById('cDist'),{
+    type:'doughnut',
+    data:{labels:dist.map(d=>d.label), datasets:[{data:dist.map(d=>d.n), backgroundColor:['#0ea5e9','#6366f1','#10b981','#f59e0b','#ef4444','#06b6d4'], borderWidth:0}]},
+    options:{responsive:true, maintainAspectRatio:false, cutout:'58%', plugins:{legend:{position:'bottom', labels:{boxWidth:12, font:{size:11}}}} }
+  });
+  // Salary hist
+  const bins=18;
+  const minSal=Math.min(...data.map(r=>r.salary)), maxSal=Math.max(...data.map(r=>r.salary));
+  const step=(maxSal-minSal)/bins;
+  const hist = Array(bins).fill(0);
+  const edges = Array(bins).fill(0).map((_,i)=>Math.round(minSal+i*step));
+  data.forEach(r=>{
+    let idx=Math.floor((r.salary-minSal)/step);
+    if(idx>=bins) idx=bins-1;
+    if(idx<0) idx=0;
+    hist[idx]++;
+  });
+  charts.hist = new Chart(document.getElementById('cHist'),{
+    type:'bar',
+    data:{labels:edges.map(e=>'$'+Math.round(e/1000)+'k'), datasets:[{label:'Employees', data:hist, backgroundColor:'#0ea5e9', borderRadius:4}]},
+    options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{y:{grid:{color:'#f1f5f9'}}, x:{grid:{display:false}, ticks:{maxRotation:45, font:{size:9}}}}}
+  });
+  // Overtime
+  const byOt = ['Yes','No'].map(v=>{
+    const subset=data.filter(r=>r.overtime===v);
+    const rate=subset.length?subset.filter(r=>r.attrition_flag).length/subset.length*100:0;
+    return {label:v, n:subset.length, rate};
+  });
+  charts.ot = new Chart(document.getElementById('cOt'),{
+    type:'bar',
+    data:{labels:byOt.map(d=>d.label), datasets:[{label:'Attrition %', data:byOt.map(d=>+d.rate.toFixed(1)), backgroundColor:['#f43f5e','#94a3b8'], borderRadius:8}]},
+    options:{indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{x:{max:50, ticks:{callback:v=>v+'%'}}, y:{grid:{display:false}}}}
+  });
+  // Performance
+  const byPerf = [1,2,3,4].map(v=>{
+    const subset=data.filter(r=>r.performance_score===v);
+    const rate=subset.length?subset.filter(r=>r.attrition_flag).length/subset.length*100:0;
+    return {label:String(v), n:subset.length, rate};
+  });
+  charts.perf = new Chart(document.getElementById('cPerf'),{
+    type:'bar',
+    data:{labels:byPerf.map(d=>d.label), datasets:[{label:'Attrition %', data:byPerf.map(d=>+d.rate.toFixed(1)), backgroundColor:'#ef4444', borderRadius:8}]},
+    options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}, title:{display:true,text:'By Performance (1-4)', font:{size:11}}}, scales:{y:{max:50, ticks:{callback:v=>v+'%'}}}}
+  });
+  // Corr bar (-0.1 to 0.1)
+  const corrVals = [
+    {label:'Satisfaction', v:-0.09},
+    {label:'Salary', v:-0.07},
+    {label:'Absences', v:0.08},
+    {label:'Tenure', v:-0.02},
+    {label:'Performance', v:-0.03},
+    {label:'Age', v:-0.02},
+  ];
+  charts.corr = new Chart(document.getElementById('cCorr'),{
+    type:'bar',
+    data:{labels:corrVals.map(c=>c.label), datasets:[{label:'r', data:corrVals.map(c=>c.v), backgroundColor:corrVals.map(c=>c.v<0?'#0ea5e9':'#f43f5e'), borderRadius:8}]},
+    options:{indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{x:{min:-0.15,max:0.15, ticks:{callback:v=>v.toFixed(2)}}, y:{grid:{display:false}}}}
+  });
+  // Role table
+  const byRole = groupAttrition(data, r=>r.job_role).sort((a,b)=>b.rate-a.rate);
+  const tbody=document.querySelector('#tblRole tbody');
+  tbody.innerHTML = byRole.map(r=>{
+    const cls = r.rate>=32?'':'mid';
+    const cls2 = r.rate<25?'low':cls;
+    return `<tr><td><strong>${r.label}</strong></td><td>${r.n}</td><td>${Math.round(r.rate/100*r.n)}</td><td><span class="rate-pill ${cls2}">${r.rate.toFixed(1)}%</span></td></tr>`;
+  }).join('');
+}
+
+load().catch(e=>{
+  document.getElementById('filterHint').textContent='Error cargando datos: '+e.message;
+  console.error(e);
+});
+</script>
+</body>
+</html>

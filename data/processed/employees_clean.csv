@@ -1,0 +1,1471 @@
+employee_id,department,job_role,age,gender,marital_status,education_level,hire_date,tenure,salary,overtime,attrition,tenure_years,satisfaction_score,performance_score,absences,promotions
+EMP10000,Research & Development,Research Scientist,19,Female,Single,5,2023-08-04,2.1,77100.0,No,No,2.1,2.0,4.0,2.0,0.0
+EMP10001,Operations,Supply Chain Specialist,29,Male,Single,3,2023-03-14,2.7,56500.0,No,Yes,2.7,1.0,3.0,4.0,0.0
+EMP10002,Finance,Financial Analyst,19,Male,Single,3,2024-12-21,0.8,70400.0,Yes,Yes,0.8,4.0,3.0,14.0,0.0
+EMP10003,Research & Development,Research Director,46,Male,Single,3,2025-01-01,0.6,151100.0,No,No,0.6,4.0,3.0,6.0,0.0
+EMP10004,Sales,Sales Representative,50,Female,Single,4,2018-03-13,7.4,44200.0,No,No,7.4,3.0,3.0,5.0,1.0
+EMP10005,Sales,Sales Executive,43,Male,Single,3,2023-07-22,2.0,61100.0,Yes,Yes,2.0,3.0,4.0,4.0,0.0
+EMP10006,Sales,Sales Representative,27,Male,Married,3,2023-10-26,1.9,33600.0,Yes,Yes,1.9,2.0,3.0,4.0,1.0
+EMP10007,Marketing,Marketing Manager,49,Male,Married,3,2025-08-06,0.1,91500.0,No,No,0.1,3.0,2.0,17.0,0.0
+EMP10008,Human Resources,HR Manager,33,Male,Single,2,2023-05-29,2.4,86700.0,No,No,2.4,3.0,3.0,3.0,0.0
+EMP10009,Finance,Finance Manager,25,Male,Single,4,2023-03-14,2.8,100000.0,No,No,2.8,3.0,3.0,4.0,0.0
+EMP10010,Sales,Sales Manager,27,Female,Married,3,2022-09-04,2.9,99200.0,Yes,No,2.9,4.0,4.0,6.0,0.0
+EMP10011,Operations,Operations Manager,32,Female,Single,2,2021-07-04,4.3,102400.0,No,No,4.3,3.0,3.0,3.0,1.0
+EMP10012,Marketing,Marketing Manager,36,Male,Single,4,2025-04-13,0.7,98100.0,No,Yes,0.7,2.0,2.0,4.0,1.0
+EMP10013,Sales,Sales Representative,34,Male,Single,5,2025-08-05,0.2,54400.0,Yes,No,0.2,3.0,3.0,2.0,1.0
+EMP10014,Sales,Sales Executive,23,Male,Divorced,5,2019-09-24,5.8,68400.0,No,No,5.8,3.0,2.0,17.0,0.0
+EMP10015,Sales,Sales Executive,46,Male,Divorced,3,2015-06-17,10.3,83500.0,Yes,No,10.3,4.0,4.0,7.0,0.0
+EMP10016,Sales,Sales Manager,34,Female,Married,2,2025-03-19,0.5,91100.0,Yes,No,0.5,3.0,4.0,5.0,1.0
+EMP10017,Research & Development,Research Director,29,Male,Married,3,2023-06-21,2.4,151400.0,No,No,2.4,3.0,2.0,3.0,0.0
+EMP10018,Research & Development,Research Scientist,45,Male,Married,2,2025-01-31,0.8,73600.0,No,No,0.8,3.0,3.0,4.0,0.0
+EMP10019,Sales,Sales Manager,25,Female,Married,5,2025-06-04,0.2,94700.0,Yes,Yes,0.2,3.0,4.0,7.0,0.0
+EMP10020,Human Resources,HR Specialist,21,Male,Married,2,2024-03-21,1.4,48900.0,No,Yes,1.4,3.0,2.0,5.0,1.0
+EMP10021,Sales,Sales Representative,47,Female,Married,3,2025-07-01,0.5,49100.0,Yes,No,0.5,4.0,3.0,4.0,0.0
+EMP10022,Sales,Sales Representative,53,Male,Single,3,2021-07-12,4.3,43100.0,Yes,No,4.3,2.0,3.0,4.0,0.0
+EMP10023,Research & Development,Research Director,31,Female,Single,3,2023-01-26,2.7,144300.0,No,No,2.7,2.0,1.0,6.0,0.0
+EMP10024,Research & Development,Research Scientist,35,Female,Married,4,2025-03-28,0.5,64900.0,No,Yes,0.5,4.0,1.0,1.0,1.0
+EMP10025,Marketing,Marketing Specialist,25,Female,Divorced,3,2025-07-15,0.0,56400.0,Yes,No,0.0,1.0,4.0,6.0,0.0
+EMP10026,Sales,Sales Manager,36,Female,Married,2,2020-03-06,5.8,98500.0,No,Yes,5.8,2.0,3.0,30.0,1.0
+EMP10027,Research & Development,Research Scientist,31,Male,Divorced,3,2025-02-17,0.7,80200.0,Yes,Yes,0.7,3.0,3.0,2.0,0.0
+EMP10028,Research & Development,Software Engineer,35,Male,Divorced,3,2022-06-04,3.3,93100.0,No,No,3.3,2.0,3.0,6.0,1.0
+EMP10029,Sales,Sales Representative,39,Female,Single,2,2024-06-09,1.4,37400.0,No,No,1.4,4.0,3.0,14.0,1.0
+EMP10030,Human Resources,HR Specialist,26,Male,Married,4,2022-11-26,3.1,47900.0,No,No,3.1,3.0,3.0,4.0,1.0
+EMP10031,Sales,Sales Manager,32,Male,Married,3,2024-04-13,1.3,87900.0,Yes,Yes,1.3,3.0,3.0,6.0,1.0
+EMP10032,Sales,Sales Executive,19,Male,Divorced,4,2025-09-09,0.3,64300.0,No,No,0.3,2.0,2.0,5.0,0.0
+EMP10033,Operations,Supply Chain Specialist,32,Male,Divorced,5,2025-01-03,0.9,68200.0,No,No,0.9,2.0,3.0,2.0,0.0
+EMP10034,Operations,Operations Analyst,35,Male,Married,5,2024-12-17,0.7,50800.0,No,No,0.7,3.0,2.0,15.0,1.0
+EMP10035,Marketing,Marketing Specialist,38,Male,Single,5,2023-08-14,2.0,52100.0,No,No,2.0,3.0,2.0,13.0,1.0
+EMP10036,Sales,Sales Executive,38,Female,Married,3,2022-02-17,3.8,76400.0,No,No,3.8,4.0,3.0,12.0,0.0
+EMP10037,Sales,Sales Executive,44,Male,Single,2,2024-07-09,1.1,74000.0,No,Yes,1.1,2.0,1.0,14.0,0.0
+EMP10038,Finance,Financial Analyst,22,Male,Married,3,2025-09-29,0.0,33055.0,No,Yes,0.0,3.0,4.0,4.0,0.0
+EMP10039,Research & Development,Research Director,22,Male,Divorced,4,2023-04-08,2.6,137700.0,No,No,2.6,2.0,3.0,2.0,1.0
+EMP10040,Sales,Sales Representative,40,Male,Married,5,2022-04-09,3.3,63200.0,No,No,3.3,3.0,2.0,6.0,2.0
+EMP10041,Research & Development,Laboratory Technician,19,Female,Married,4,2014-04-28,11.5,53800.0,No,No,11.5,3.0,2.0,6.0,0.0
+EMP10042,Sales,Sales Manager,37,Male,Married,2,2022-06-15,3.1,88600.0,No,No,3.1,2.0,3.0,4.0,1.0
+EMP10043,Operations,Supply Chain Specialist,25,Male,Married,5,2023-10-19,2.2,71000.0,No,Yes,2.2,3.0,3.0,16.0,0.0
+EMP10044,Sales,Sales Representative,50,Female,Single,3,2022-09-22,3.0,49600.0,No,No,3.0,1.0,4.0,12.0,2.0
+EMP10045,Finance,Finance Manager,38,Male,Married,1,2016-10-20,9.2,115900.0,No,No,9.2,3.0,3.0,3.0,1.0
+EMP10046,Sales,Sales Representative,34,Male,Divorced,3,2019-05-27,6.2,42700.0,No,Yes,6.2,3.0,3.0,1.0,1.0
+EMP10047,Research & Development,Laboratory Technician,47,Male,Divorced,1,2024-04-01,1.4,36700.0,No,No,1.4,1.0,4.0,4.0,0.0
+EMP10048,Research & Development,Laboratory Technician,26,Female,Single,3,2024-12-27,0.9,49100.0,No,Yes,0.9,4.0,3.0,5.0,1.0
+EMP10049,Sales,Sales Executive,28,Male,Divorced,3,2024-10-14,1.1,71400.0,No,No,1.1,,3.0,4.0,1.0
+EMP10050,Operations,Supply Chain Specialist,24,Male,Married,3,2023-06-13,2.5,64400.0,No,No,2.5,4.0,3.0,6.0,2.0
+EMP10051,Marketing,Marketing Specialist,28,Male,Single,4,2021-01-30,4.8,72000.0,No,Yes,4.8,1.0,4.0,14.0,2.0
+EMP10052,Operations,Operations Manager,36,Male,Single,4,2023-07-20,2.4,101300.0,Yes,No,2.4,4.0,3.0,5.0,1.0
+EMP10053,Operations,Operations Manager,40,Male,Single,4,2025-05-02,0.2,90700.0,No,No,0.2,1.0,3.0,6.0,0.0
+EMP10054,Research & Development,Laboratory Technician,44,Male,Divorced,3,2021-01-07,4.5,50400.0,No,No,4.5,3.0,3.0,3.0,0.0
+EMP10055,Operations,Operations Analyst,19,Male,Married,4,2020-03-10,5.7,59000.0,No,No,5.7,4.0,3.0,4.0,0.0
+EMP10056,Sales,Sales Executive,34,Female,Married,5,2024-09-26,1.2,70700.0,Yes,No,1.2,2.0,2.0,8.0,0.0
+EMP10057,Sales,Sales Representative,26,Female,Single,2,2021-12-24,3.8,48300.0,No,Yes,3.8,1.0,3.0,14.0,1.0
+EMP10058,Sales,Sales Executive,34,Male,Married,3,2023-11-16,1.9,41500.0,No,No,1.9,4.0,3.0,17.0,1.0
+EMP10059,Research & Development,Software Engineer,57,Female,Single,3,2018-02-22,7.7,96300.0,Yes,No,7.7,3.0,1.0,4.0,1.0
+EMP10060,Human Resources,Research Scientist,38,Male,Married,1,2019-06-03,6.5,76200.0,Yes,No,6.5,3.0,4.0,15.0,0.0
+EMP10061,Sales,Sales Representative,44,Male,Married,4,2023-01-26,2.6,39000.0,No,No,2.6,1.0,3.0,2.0,1.0
+EMP10062,Marketing,Marketing Specialist,53,Female,Single,4,2021-11-22,4.1,62500.0,No,Yes,4.1,3.0,2.0,19.0,0.0
+EMP10063,Research & Development,Research Director,46,Female,Divorced,2,2018-02-25,7.5,147500.0,Yes,Yes,7.5,2.0,3.0,1.0,0.0
+EMP10064,Sales,Sales Manager,31,Female,Single,4,2023-03-08,2.4,101200.0,No,No,2.4,4.0,3.0,5.0,0.0
+EMP10065,Research & Development,Research Director,24,Male,Married,4,2024-08-20,1.3,154100.0,No,No,1.3,3.0,3.0,4.0,0.0
+EMP10066,Sales,Sales Manager,35,Female,Married,5,2020-08-14,4.9,113900.0,No,No,4.9,3.0,2.0,13.0,0.0
+EMP10067,Marketing,Marketing Manager,30,Male,Married,3,2024-11-13,0.9,94200.0,No,No,0.9,2.0,2.0,7.0,0.0
+EMP10068,Sales,Sales Representative,22,Female,Single,5,2023-11-06,1.7,41800.0,No,No,1.7,4.0,3.0,4.0,1.0
+EMP10069,Operations,Operations Manager,38,Female,Single,3,2018-10-09,7.0,100300.0,No,No,7.0,3.0,3.0,3.0,1.0
+EMP10070,Marketing,Content Strategist,38,Male,Divorced,3,2021-04-20,4.5,64900.0,No,No,4.5,4.0,2.0,6.0,1.0
+EMP10071,Sales,Sales Manager,51,Female,Single,2,2024-03-04,1.8,203280.0,No,Yes,1.8,2.0,3.0,4.0,1.0
+EMP10072,Sales,Sales Executive,32,Male,Divorced,1,2025-01-06,0.8,72400.0,No,Yes,0.8,4.0,3.0,3.0,1.0
+EMP10073,Marketing,Marketing Specialist,38,Male,Divorced,4,2024-03-28,1.5,62200.0,Yes,No,1.5,3.0,1.0,6.0,1.0
+EMP10074,Finance,Accountant,30,Male,Single,3,2024-05-27,1.2,70100.0,No,Yes,1.2,1.0,4.0,6.0,1.0
+EMP10075,Finance,Accountant,43,Male,Single,3,2025-01-03,0.7,47300.0,Yes,No,0.7,3.0,4.0,3.0,0.0
+EMP10076,Marketing,Content Strategist,34,Female,Married,2,2020-11-14,4.8,51500.0,Yes,Yes,4.8,2.0,3.0,6.0,1.0
+EMP10077,Sales,Sales Manager,25,Female,Divorced,4,2024-07-29,1.0,98700.0,No,Yes,1.0,3.0,2.0,6.0,1.0
+EMP10078,Research & Development,Research Scientist,35,Male,Divorced,1,2023-10-16,2.1,73400.0,No,No,2.1,3.0,3.0,2.0,2.0
+EMP10079,Sales,Sales Manager,39,Female,Married,4,2024-02-21,1.7,94100.0,No,No,1.7,3.0,3.0,8.0,0.0
+EMP10080,Marketing,Marketing Specialist,38,Female,Married,2,2011-07-03,14.1,53100.0,Yes,No,14.1,3.0,4.0,3.0,0.0
+EMP10081,Human Resources,HR Manager,45,Male,Single,2,2023-11-05,1.7,80100.0,Yes,No,1.7,3.0,3.0,10.0,1.0
+EMP10082,Research & Development,Research Director,22,Female,Divorced,3,2025-07-14,0.3,137400.0,No,No,0.3,1.0,3.0,4.0,1.0
+EMP10083,Sales,Sales Manager,28,Male,Divorced,3,2025-05-06,0.3,91600.0,No,No,0.3,4.0,4.0,4.0,0.0
+EMP10084,Sales,Sales Manager,41,Female,Single,3,2022-09-17,3.1,93200.0,No,Yes,3.1,4.0,3.0,3.0,0.0
+EMP10085,Research & Development,Software Engineer,29,Male,Single,3,2022-06-22,3.2,89800.0,Yes,No,3.2,3.0,2.0,8.0,0.0
+EMP10086,Finance,Financial Analyst,38,Male,Single,5,2024-01-19,1.9,67700.0,No,No,1.9,2.0,3.0,7.0,0.0
+EMP10087,Human Resources,HR Specialist,19,Male,Single,4,2023-10-23,2.0,51800.0,No,Yes,2.0,3.0,2.0,8.0,1.0
+EMP10088,Operations,Operations Manager,60,Female,Divorced,1,2025-05-19,0.2,79600.0,No,Yes,0.2,3.0,1.0,3.0,1.0
+EMP10089,Research & Development,Research Director,33,Male,Married,3,2023-01-16,2.5,138100.0,No,No,2.5,3.0,4.0,6.0,0.0
+EMP10090,Sales,Sales Representative,46,Male,Single,4,2023-02-23,2.5,50800.0,No,No,2.5,3.0,3.0,6.0,1.0
+EMP10091,Finance,Finance Manager,32,Male,Married,3,2024-12-07,0.6,110900.0,No,No,0.6,2.0,1.0,17.0,0.0
+EMP10092,Marketing,Marketing Specialist,39,Female,Divorced,2,2025-03-16,0.4,47000.0,No,No,0.4,4.0,4.0,3.0,1.0
+EMP10093,Research & Development,Software Engineer,49,Male,Married,4,2025-04-10,0.5,96300.0,No,Yes,0.5,3.0,3.0,8.0,0.0
+EMP10094,Marketing,Marketing Specialist,46,Male,Married,4,2025-05-02,0.4,47700.0,Yes,No,0.4,2.0,3.0,8.0,1.0
+EMP10095,Research & Development,Software Engineer,34,Male,Single,3,2022-03-19,3.3,76800.0,Yes,Yes,3.3,1.0,3.0,5.0,0.0
+EMP10096,Research & Development,Laboratory Technician,34,Male,Divorced,2,2024-10-05,0.8,28000.0,No,Yes,0.8,3.0,3.0,11.0,1.0
+EMP10097,Research & Development,Research Director,45,Female,Divorced,2,2024-11-02,1.0,129600.0,Yes,No,1.0,3.0,2.0,2.0,1.0
+EMP10098,Sales,Sales Executive,56,Female,Single,4,2025-02-12,0.7,58300.0,Yes,Yes,0.7,3.0,4.0,3.0,1.0
+EMP10099,Sales,Sales Manager,37,Male,Single,3,2014-08-16,11.1,124500.0,No,No,11.1,4.0,2.0,14.0,0.0
+EMP10100,Sales,Sales Manager,53,Male,Single,3,2018-12-08,6.7,90600.0,No,Yes,6.7,2.0,3.0,4.0,1.0
+EMP10101,Human Resources,HR Manager,33,Female,Single,3,2024-08-30,0.9,86600.0,No,Yes,0.9,4.0,2.0,8.0,1.0
+EMP10102,Sales,Sales Representative,44,Male,Married,3,2024-03-09,1.4,43500.0,No,Yes,1.4,3.0,4.0,4.0,0.0
+EMP10103,Research & Development,Software Engineer,45,Female,Divorced,5,2024-11-24,0.8,93800.0,No,No,0.8,3.0,3.0,9.0,0.0
+EMP10104,Operations,Operations Manager,32,Female,Married,4,2023-03-27,2.4,90600.0,No,No,2.4,4.0,4.0,8.0,0.0
+EMP10105,Sales,Sales Representative,29,Female,Divorced,4,2025-09-28,0.1,47700.0,No,No,0.1,3.0,3.0,4.0,0.0
+EMP10106,Research & Development,Laboratory Technician,46,Male,Married,2,2022-01-06,3.9,32400.0,Yes,No,3.9,3.0,4.0,7.0,1.0
+EMP10107,Finance,Financial Analyst,31,Male,Married,2,2023-04-17,2.6,75500.0,Yes,No,2.6,4.0,4.0,2.0,1.0
+EMP10108,Sales,Sales Executive,27,Female,Married,3,2017-07-26,8.0,82600.0,No,Yes,8.0,3.0,3.0,6.0,0.0
+EMP10109,Sales,Sales Representative,29,Male,Single,2,2025-04-28,0.6,38600.0,Yes,No,0.6,3.0,2.0,7.0,0.0
+EMP10110,Sales,Sales Executive,31,Female,Married,5,2019-11-07,5.7,77300.0,Yes,No,5.7,4.0,1.0,5.0,0.0
+EMP10111,Sales,Sales Representative,43,Male,Married,2,2020-03-21,5.5,49100.0,Yes,No,5.5,3.0,2.0,18.0,1.0
+EMP10112,Operations,Supply Chain Specialist,40,Female,Single,3,2025-03-24,0.5,57700.0,No,No,0.5,3.0,2.0,15.0,0.0
+EMP10113,Marketing,Content Strategist,42,Male,Married,3,2024-01-11,1.8,60400.0,No,No,1.8,4.0,3.0,6.0,1.0
+EMP10114,Human Resources,HR Specialist,39,Male,Married,4,2025-01-25,0.7,59800.0,No,No,0.7,3.0,3.0,3.0,1.0
+EMP10115,Marketing,Marketing Manager,30,Male,Divorced,2,2024-10-27,1.0,86000.0,Yes,No,1.0,1.0,3.0,5.0,0.0
+EMP10116,Marketing,Content Strategist,42,Female,Married,3,2024-08-04,1.1,47500.0,No,Yes,1.1,4.0,3.0,5.0,1.0
+EMP10117,Sales,Sales Executive,46,Female,Divorced,3,2022-11-15,2.8,74900.0,Yes,No,2.8,1.0,2.0,3.0,2.0
+EMP10118,Operations,Supply Chain Specialist,41,Male,Married,4,2024-01-30,1.9,58000.0,No,No,1.9,3.0,3.0,7.0,0.0
+EMP10119,Research & Development,Research Director,40,Male,Married,1,2015-08-19,10.3,147300.0,No,No,10.3,4.0,3.0,5.0,0.0
+EMP10120,Marketing,Content Strategist,29,Female,Married,5,2025-03-28,0.5,60800.0,No,No,0.5,3.0,3.0,6.0,0.0
+EMP10121,Operations,Operations Analyst,37,Male,Divorced,4,2013-02-09,12.7,84000.0,No,No,12.7,1.0,3.0,3.0,0.0
+EMP10122,Sales,Sales Representative,28,Male,Married,3,2024-10-06,0.9,45200.0,No,No,0.9,2.0,3.0,5.0,0.0
+EMP10123,Sales,Sales Executive,35,Male,Married,4,2025-03-05,0.4,63800.0,No,Yes,0.4,3.0,3.0,4.0,1.0
+EMP10124,Sales,Sales Representative,21,Male,Married,1,2024-04-21,1.4,52100.0,No,No,1.4,4.0,4.0,2.0,1.0
+EMP10125,Research & Development,Software Engineer,21,Male,Married,5,2025-05-11,0.5,103800.0,No,No,0.5,3.0,3.0,5.0,0.0
+EMP10126,Marketing,Marketing Manager,34,Male,Single,3,2018-09-24,6.8,88000.0,No,No,6.8,1.0,3.0,6.0,0.0
+EMP10127,Marketing,Content Strategist,31,Male,Single,3,2024-03-31,1.3,44300.0,No,No,1.3,3.0,2.0,3.0,1.0
+EMP10128,Sales,Sales Representative,36,Male,Single,3,2021-12-30,3.8,40300.0,No,No,3.8,4.0,3.0,16.0,0.0
+EMP10129,Research & Development,Research Scientist,34,Male,Divorced,2,2022-12-12,2.9,79300.0,No,No,2.9,3.0,3.0,6.0,0.0
+EMP10130,Research & Development,Software Engineer,36,Male,Single,5,2023-06-09,2.2,108300.0,Yes,Yes,2.2,4.0,3.0,4.0,0.0
+EMP10131,Sales,Sales Executive,41,Male,Single,1,2023-06-25,2.4,57800.0,No,No,2.4,2.0,2.0,5.0,2.0
+EMP10132,Sales,Sales Representative,31,Female,Married,4,2020-12-12,4.6,51900.0,No,Yes,4.6,4.0,3.0,13.0,1.0
+EMP10133,Research & Development,Research Director,34,Male,Married,3,2025-04-16,0.3,134300.0,No,Yes,0.3,3.0,3.0,3.0,0.0
+EMP10134,Operations,Supply Chain Specialist,49,Male,Married,5,2021-10-14,3.9,78300.0,Yes,No,3.9,2.0,3.0,4.0,2.0
+EMP10135,Research & Development,Research Scientist,36,Male,Single,3,2017-10-10,7.9,88100.0,No,No,7.9,4.0,3.0,3.0,0.0
+EMP10136,Research & Development,Research Director,34,Male,Divorced,3,2025-05-03,0.2,133600.0,No,No,0.2,3.0,4.0,15.0,0.0
+EMP10137,Finance,Finance Manager,36,Male,Divorced,3,2025-01-18,0.5,88800.0,No,No,0.5,2.0,3.0,7.0,1.0
+EMP10138,Research & Development,Laboratory Technician,34,Male,Divorced,4,2021-03-18,4.4,54600.0,No,No,4.4,4.0,3.0,5.0,1.0
+EMP10139,Operations,Operations Analyst,29,Female,Married,2,2023-10-20,2.0,52800.0,No,Yes,2.0,3.0,3.0,6.0,1.0
+EMP10140,Operations,Operations Manager,27,Male,Married,2,2023-09-22,1.8,97900.0,No,No,1.8,2.0,4.0,1.0,0.0
+EMP10141,Sales,Sales Executive,29,Female,Single,3,2025-02-04,0.5,67900.0,Yes,No,0.5,3.0,3.0,2.0,0.0
+EMP10142,Research & Development,Laboratory Technician,43,Male,Single,4,2023-04-21,2.5,29300.0,No,No,2.5,4.0,2.0,7.0,0.0
+EMP10143,Sales,Sales Executive,30,Male,Single,2,2025-02-04,0.5,56100.0,No,Yes,0.5,3.0,3.0,10.0,1.0
+EMP10144,Sales,Sales Manager,34,Male,Married,3,2023-08-21,2.3,94900.0,No,No,2.3,2.0,4.0,4.0,0.0
+EMP10145,Sales,Sales Representative,42,Male,Married,3,2020-08-31,5.0,42600.0,No,No,5.0,3.0,2.0,6.0,0.0
+EMP10146,Human Resources,HR Manager,33,Male,Married,4,2024-11-01,1.0,83100.0,No,No,1.0,3.0,3.0,6.0,1.0
+EMP10147,Research & Development,Laboratory Technician,41,Female,Single,5,2023-06-09,2.3,50000.0,No,Yes,2.3,4.0,4.0,6.0,1.0
+EMP10148,Sales,Sales Executive,22,Male,Married,3,2008-12-19,16.9,99600.0,No,No,16.9,2.0,3.0,8.0,1.0
+EMP10149,Sales,Sales Executive,34,Female,Married,3,2021-09-28,4.1,73700.0,No,No,4.1,3.0,3.0,4.0,0.0
+EMP10150,Operations,Operations Manager,36,Female,Married,3,2019-02-21,6.4,111600.0,No,No,6.4,1.0,2.0,9.0,1.0
+EMP10151,Sales,Sales Executive,36,Male,Married,1,2024-01-07,1.9,57500.0,No,No,1.9,3.0,3.0,3.0,0.0
+EMP10152,Sales,Sales Representative,21,Male,Single,3,2020-10-05,5.1,57400.0,No,No,5.1,4.0,2.0,17.0,1.0
+EMP10153,Research & Development,Research Director,46,Male,Divorced,4,2025-06-07,0.1,140100.0,Yes,Yes,0.1,2.0,4.0,16.0,0.0
+EMP10154,Operations,Operations Analyst,28,Male,Married,3,2025-02-14,0.5,51300.0,No,No,0.5,2.0,3.0,6.0,1.0
+EMP10155,Sales,Sales Representative,39,Male,Single,5,2024-11-17,0.8,41300.0,No,Yes,0.8,3.0,3.0,4.0,1.0
+EMP10156,Finance,Accountant,36,Male,Single,3,2024-01-28,1.8,36000.0,Yes,No,1.8,4.0,3.0,15.0,1.0
+EMP10157,Marketing,Content Strategist,45,Male,Married,4,2019-04-06,6.5,67600.0,No,No,6.5,3.0,2.0,3.0,1.0
+EMP10158,Sales,Sales Representative,55,Male,Divorced,3,2024-05-04,1.5,,No,Yes,1.5,3.0,3.0,6.0,0.0
+EMP10159,Finance,Financial Analyst,24,Female,Married,3,2022-03-17,3.7,83700.0,No,No,3.7,4.0,3.0,4.0,0.0
+EMP10160,Research & Development,Laboratory Technician,30,Female,Single,3,2021-04-07,4.3,41800.0,No,No,4.3,4.0,3.0,3.0,0.0
+EMP10161,Human Resources,HR Specialist,37,Female,Divorced,3,2022-10-16,3.1,39300.0,No,No,3.1,3.0,3.0,11.0,1.0
+EMP10162,Human Resources,HR Manager,26,Male,Married,3,2024-06-20,1.5,70900.0,No,No,1.5,3.0,3.0,12.0,0.0
+EMP10163,Research & Development,Laboratory Technician,43,Male,Married,4,2022-08-13,3.0,46100.0,No,No,3.0,4.0,3.0,4.0,0.0
+EMP10164,Sales,Sales Executive,43,Male,Married,5,2024-03-10,1.5,57800.0,No,No,1.5,2.0,4.0,5.0,0.0
+EMP10165,Marketing,Content Strategist,41,Male,Single,3,2025-06-05,0.3,55100.0,No,No,0.3,2.0,3.0,8.0,0.0
+EMP10166,Research & Development,Laboratory Technician,38,Male,Married,1,2008-05-19,17.3,40600.0,No,No,17.3,3.0,3.0,8.0,0.0
+EMP10167,Sales,Sales Executive,48,Female,Married,3,2025-01-16,0.5,59700.0,No,No,0.5,3.0,3.0,2.0,0.0
+EMP10168,Sales,Sales Manager,25,Female,Divorced,3,2025-07-11,0.3,96900.0,Yes,Yes,0.3,4.0,3.0,12.0,0.0
+EMP10169,Research & Development,Research Scientist,36,Male,Married,2,2018-03-30,7.4,81600.0,Yes,No,7.4,2.0,3.0,3.0,0.0
+EMP10170,Finance,Accountant,29,Male,Married,4,2024-04-09,1.3,65900.0,No,No,1.3,4.0,3.0,5.0,1.0
+EMP10171,Sales,Sales Representative,44,Male,Married,5,2021-12-26,3.7,42000.0,Yes,No,3.7,4.0,3.0,6.0,0.0
+EMP10172,Research & Development,Research Scientist,19,Male,Divorced,5,2024-02-18,1.4,77200.0,No,Yes,1.4,3.0,1.0,16.0,0.0
+EMP10173,Sales,Sales Manager,35,Male,Divorced,2,2024-01-11,1.7,102800.0,No,No,1.7,4.0,4.0,4.0,0.0
+EMP10174,Human Resources,HR Specialist,39,Male,Married,4,2024-10-18,1.1,49900.0,Yes,Yes,1.1,2.0,2.0,5.0,1.0
+EMP10175,Sales,Sales Executive,27,Male,Married,4,2024-02-14,1.5,72200.0,Yes,Yes,1.5,2.0,3.0,4.0,1.0
+EMP10176,Finance,Finance Manager,30,Female,Married,3,2023-08-30,1.9,108600.0,No,No,1.9,4.0,3.0,5.0,0.0
+EMP10177,Research & Development,Software Engineer,36,Male,Married,3,2021-03-17,4.5,100800.0,No,No,4.5,3.0,3.0,8.0,0.0
+EMP10178,Operations,Operations Analyst,44,Female,Single,4,2023-06-20,2.5,60300.0,No,No,2.5,2.0,3.0,15.0,0.0
+EMP10179,Sales,Sales Manager,26,Male,Married,3,2015-06-16,10.1,96000.0,No,No,10.1,3.0,3.0,9.0,2.0
+EMP10180,Research & Development,Research Director,28,Male,Single,3,2025-07-05,0.1,132400.0,Yes,No,0.1,4.0,3.0,4.0,0.0
+EMP10181,Sales,Sales Manager,46,Male,Divorced,3,2023-04-25,2.4,99400.0,Yes,No,2.4,3.0,2.0,8.0,0.0
+EMP10182,Operations,Supply Chain Specialist,33,Male,Married,3,2022-09-13,3.1,45200.0,No,No,3.1,3.0,4.0,2.0,0.0
+EMP10183,Marketing,Marketing Manager,29,Male,Divorced,2,2016-12-28,8.8,91200.0,No,No,8.8,3.0,3.0,3.0,1.0
+EMP10184,Sales,Sales Executive,42,Female,Married,5,2025-06-30,0.2,71800.0,No,No,0.2,4.0,4.0,2.0,0.0
+EMP10185,Human Resources,HR Manager,31,Female,Married,4,2022-10-27,3.0,78500.0,No,No,3.0,1.0,3.0,12.0,1.0
+EMP10186,Marketing,Marketing Specialist,45,Male,Married,4,2018-12-05,6.7,65700.0,No,No,6.7,2.0,3.0,4.0,0.0
+EMP10187,Research & Development,Research Scientist,30,Male,Single,2,2024-12-21,1.0,76000.0,Yes,No,1.0,3.0,4.0,4.0,0.0
+EMP10188,Research & Development,Research Scientist,34,Female,Married,4,2018-08-31,7.3,87400.0,Yes,No,7.3,3.0,3.0,7.0,0.0
+EMP10189,Sales,Sales Representative,44,Male,Single,2,2025-06-13,0.1,28000.0,No,No,0.1,2.0,3.0,4.0,0.0
+EMP10190,Sales,Sales Executive,33,Male,Married,2,2020-12-22,4.6,68200.0,No,No,4.6,2.0,3.0,7.0,0.0
+EMP10191,Operations,Operations Manager,42,Male,Married,3,2016-01-18,9.5,104700.0,Yes,Yes,9.5,1.0,3.0,7.0,1.0
+EMP10192,Operations,Supply Chain Specialist,35,Female,Married,3,2022-04-21,3.7,55400.0,No,No,3.7,1.0,3.0,8.0,0.0
+EMP10193,Human Resources,HR Specialist,53,Female,Single,3,2023-08-31,2.0,52900.0,No,No,2.0,2.0,2.0,5.0,1.0
+EMP10194,Research & Development,Research Scientist,50,Male,Single,2,2025-09-12,0.2,71500.0,No,No,0.2,3.0,3.0,15.0,1.0
+EMP10195,Research & Development,Laboratory Technician,24,Female,Married,3,2016-11-23,8.8,47800.0,Yes,No,8.8,3.0,2.0,12.0,0.0
+EMP10196,Finance,Accountant,40,Female,Divorced,2,2023-07-15,2.2,46600.0,No,No,2.2,3.0,1.0,3.0,0.0
+EMP10197,Operations,Operations Manager,28,Male,Married,5,2025-09-27,0.1,97900.0,No,Yes,0.1,3.0,3.0,2.0,0.0
+EMP10198,Operations,Operations Manager,37,Male,Married,3,2021-11-08,4.1,111900.0,Yes,No,4.1,2.0,2.0,4.0,1.0
+EMP10199,Marketing,Marketing Specialist,36,Male,Married,4,2023-05-14,2.3,54600.0,No,No,2.3,3.0,4.0,15.0,0.0
+EMP10200,Human Resources,HR Specialist,26,Female,Single,3,2025-03-25,0.5,57000.0,No,No,0.5,2.0,4.0,5.0,0.0
+EMP10201,Sales,Sales Executive,45,Male,Divorced,2,2025-01-06,0.8,63300.0,No,Yes,0.8,1.0,4.0,13.0,0.0
+EMP10202,Sales,Sales Executive,37,Female,Married,5,2025-06-04,0.2,64800.0,No,Yes,0.2,2.0,3.0,5.0,1.0
+EMP10203,Operations,Supply Chain Specialist,33,Male,Single,3,2022-12-16,3.0,55200.0,No,No,3.0,4.0,3.0,8.0,0.0
+EMP10204,Human Resources,HR Specialist,32,Female,Married,3,2022-05-21,3.4,51900.0,No,No,3.4,2.0,3.0,6.0,0.0
+EMP10205,Sales,Sales Representative,37,Male,Single,4,2023-04-10,2.5,53200.0,No,No,2.5,4.0,3.0,6.0,0.0
+EMP10206,Sales,Sales Manager,39,Male,Divorced,1,2019-11-09,5.9,115100.0,No,No,5.9,3.0,2.0,3.0,0.0
+EMP10207,Finance,Finance Manager,34,Female,Single,4,2019-01-11,6.9,116700.0,No,Yes,6.9,3.0,3.0,5.0,0.0
+EMP10208,Sales,Sales Representative,19,Female,Married,3,2022-05-04,3.3,36100.0,Yes,Yes,3.3,4.0,3.0,4.0,1.0
+EMP10209,Sales,Sales Representative,36,Female,Single,3,2025-09-04,0.0,28800.0,No,Yes,0.0,1.0,3.0,4.0,0.0
+EMP10210,Research & Development,Software Engineer,23,Male,Married,2,2021-06-21,4.2,83700.0,Yes,No,4.2,2.0,3.0,1.0,0.0
+EMP10211,Finance,Accountant,34,Female,Married,2,2023-10-20,1.9,45300.0,Yes,Yes,1.9,4.0,3.0,8.0,1.0
+EMP10212,Human Resources,HR Specialist,23,Male,Married,4,2022-09-02,2.9,58900.0,No,No,2.9,3.0,2.0,5.0,0.0
+EMP10213,Sales,Sales Representative,23,Male,Married,4,2021-11-20,3.7,54000.0,No,Yes,3.7,1.0,3.0,17.0,0.0
+EMP10214,Finance,Financial Analyst,47,Male,Divorced,3,2024-04-07,1.5,68600.0,Yes,Yes,1.5,1.0,1.0,7.0,0.0
+EMP10215,Sales,Sales Executive,33,Male,Single,2,2016-11-25,8.7,77700.0,No,No,8.7,4.0,3.0,2.0,0.0
+EMP10216,Research & Development,Software Engineer,32,Male,Married,4,2025-06-17,0.5,89100.0,No,No,0.5,4.0,3.0,5.0,1.0
+EMP10217,Finance,Accountant,40,Female,Single,3,2021-09-29,3.9,74600.0,No,No,3.9,3.0,3.0,6.0,2.0
+EMP10218,Human Resources,HR Specialist,32,Male,Divorced,3,2025-09-16,0.0,53000.0,No,No,0.0,2.0,3.0,6.0,0.0
+EMP10219,Marketing,Marketing Specialist,54,Female,Married,3,2016-07-13,9.0,70000.0,Yes,Yes,9.0,4.0,3.0,10.0,0.0
+EMP10220,Human Resources,HR Specialist,33,Male,Married,3,2025-07-31,0.4,36900.0,Yes,No,0.4,2.0,3.0,5.0,0.0
+EMP10221,Research & Development,Laboratory Technician,39,Male,Married,4,2025-05-03,0.3,32000.0,No,No,0.3,3.0,3.0,7.0,0.0
+EMP10222,Sales,Sales Executive,44,Male,Single,5,2024-04-06,1.4,76500.0,Yes,No,1.4,3.0,3.0,5.0,0.0
+EMP10223,Research & Development,Research Director,50,Female,Single,2,2024-01-20,1.6,126500.0,Yes,No,1.6,3.0,3.0,4.0,1.0
+EMP10224,Sales,Sales Executive,29,Female,Single,3,2025-01-21,0.8,61000.0,No,Yes,0.8,3.0,3.0,16.0,1.0
+EMP10225,Sales,Sales Executive,32,Female,Married,3,2022-07-31,3.1,78200.0,No,No,3.1,4.0,3.0,3.0,0.0
+EMP10226,Operations,Operations Manager,47,Female,Single,3,2023-10-03,2.0,89200.0,No,No,2.0,4.0,2.0,2.0,0.0
+EMP10227,Research & Development,Software Engineer,43,Male,Single,3,2025-05-31,0.1,75400.0,Yes,No,0.1,3.0,3.0,3.0,0.0
+EMP10228,Human Resources,Operations Analyst,45,Male,Divorced,4,2024-07-13,1.3,67900.0,No,No,1.3,2.0,3.0,3.0,0.0
+EMP10229,Human Resources,HR Manager,23,Female,Divorced,3,2019-11-03,5.8,101500.0,No,Yes,5.8,2.0,3.0,9.0,0.0
+EMP10230,Marketing,Content Strategist,49,Male,Married,3,2021-08-12,4.1,48500.0,Yes,No,4.1,3.0,3.0,6.0,1.0
+EMP10231,Research & Development,Software Engineer,29,Male,Married,3,2021-01-24,4.5,100200.0,No,No,4.5,3.0,4.0,4.0,2.0
+EMP10232,Research & Development,Research Scientist,37,Male,Single,2,2021-10-19,4.2,66600.0,Yes,No,4.2,3.0,4.0,4.0,1.0
+EMP10233,Research & Development,Software Engineer,34,Male,Married,2,2024-03-29,1.3,82700.0,No,No,1.3,2.0,3.0,16.0,1.0
+EMP10234,Sales,Sales Representative,28,Male,Divorced,4,2025-07-23,0.4,44900.0,No,No,0.4,2.0,3.0,5.0,1.0
+EMP10235,Finance,Finance Manager,23,Male,Single,2,2024-08-16,1.1,97100.0,No,Yes,1.1,3.0,1.0,4.0,1.0
+EMP10236,Sales,Sales Manager,20,Male,Single,4,2019-06-25,6.2,112400.0,Yes,No,6.2,3.0,3.0,6.0,0.0
+EMP10237,Sales,Sales Representative,37,Male,Married,3,2012-01-19,13.8,46200.0,No,No,13.8,3.0,3.0,4.0,0.0
+EMP10238,Human Resources,HR Manager,22,Male,Married,3,2023-07-31,2.4,82400.0,No,Yes,2.4,3.0,3.0,8.0,1.0
+EMP10239,Sales,Sales Executive,25,Male,Single,3,2025-09-06,0.0,73600.0,No,No,0.0,4.0,2.0,4.0,1.0
+EMP10240,Operations,Operations Manager,34,Female,Married,3,2025-06-23,0.5,98900.0,Yes,No,0.5,4.0,2.0,10.0,0.0
+EMP10241,Operations,Supply Chain Specialist,19,Male,Single,2,2024-05-07,1.4,56600.0,Yes,Yes,1.4,3.0,1.0,13.0,0.0
+EMP10242,Operations,Operations Manager,43,Male,Married,3,2022-12-26,3.0,108300.0,No,No,3.0,2.0,2.0,16.0,2.0
+EMP10243,Research & Development,Laboratory Technician,19,Female,Married,4,2025-06-13,0.3,39600.0,No,No,0.3,3.0,1.0,6.0,1.0
+EMP10244,Sales,Sales Representative,35,Male,Divorced,4,2015-08-09,10.0,44800.0,Yes,Yes,10.0,3.0,3.0,5.0,1.0
+EMP10245,Operations,Supply Chain Specialist,36,Male,Married,3,2024-01-25,1.6,57000.0,No,Yes,1.6,2.0,3.0,17.0,0.0
+EMP10246,Research & Development,Software Engineer,40,Female,Divorced,3,2017-05-03,8.5,94200.0,No,No,8.5,4.0,3.0,4.0,1.0
+EMP10247,Operations,Operations Manager,35,Male,Married,2,2020-09-11,5.3,78400.0,No,Yes,5.3,3.0,4.0,5.0,0.0
+EMP10248,Operations,Operations Manager,54,Female,Married,3,2021-01-11,4.9,88900.0,No,No,4.9,3.0,2.0,4.0,0.0
+EMP10249,Marketing,Marketing Specialist,37,Female,Married,1,2022-07-05,3.3,39900.0,No,Yes,3.3,3.0,4.0,6.0,0.0
+EMP10250,Sales,Sales Manager,45,Female,Divorced,4,2022-02-27,3.4,95600.0,Yes,No,3.4,2.0,3.0,11.0,1.0
+EMP10251,Research & Development,Laboratory Technician,29,Male,Divorced,3,2022-01-18,3.6,39500.0,Yes,No,3.6,1.0,3.0,15.0,0.0
+EMP10252,Marketing,Content Strategist,37,Male,Single,3,2022-01-16,3.5,51700.0,No,No,3.5,3.0,2.0,4.0,1.0
+EMP10253,Sales,Sales Representative,49,Male,Divorced,3,2022-10-12,2.8,39100.0,No,Yes,2.8,2.0,2.0,3.0,1.0
+EMP10254,Sales,Sales Representative,33,Male,Divorced,2,2010-10-22,15.0,47000.0,No,Yes,15.0,2.0,3.0,6.0,0.0
+EMP10255,Research & Development,Software Engineer,37,Male,Married,4,2021-03-17,4.6,96500.0,No,No,4.6,4.0,2.0,2.0,0.0
+EMP10256,Operations,Operations Manager,44,Male,Single,2,2025-09-21,0.0,89900.0,No,No,0.0,3.0,3.0,5.0,0.0
+EMP10257,Finance,Financial Analyst,29,Male,Divorced,2,2018-06-15,7.2,74800.0,Yes,Yes,7.2,1.0,2.0,3.0,0.0
+EMP10258,Research & Development,Research Scientist,19,Male,Divorced,4,2024-09-05,0.9,90300.0,No,Yes,0.9,2.0,3.0,5.0,1.0
+EMP10259,Sales,Sales Executive,38,Male,Single,3,2025-07-09,0.3,66700.0,No,No,0.3,3.0,2.0,8.0,0.0
+EMP10260,Human Resources,HR Specialist,44,Male,Divorced,4,2023-04-01,2.3,50800.0,Yes,Yes,2.3,2.0,4.0,4.0,1.0
+EMP10261,Operations,Supply Chain Specialist,23,Female,Single,3,2023-01-17,2.5,56200.0,No,Yes,2.5,1.0,3.0,7.0,2.0
+EMP10262,Sales,Sales Executive,42,Male,Single,3,2019-09-24,6.2,73200.0,No,Yes,6.2,3.0,4.0,8.0,0.0
+EMP10263,Research & Development,Research Director,42,Male,Married,4,2023-08-27,2.1,150400.0,No,No,2.1,1.0,2.0,11.0,0.0
+EMP10264,Marketing,Marketing Manager,19,Female,Married,2,2022-08-03,3.0,88200.0,Yes,No,3.0,3.0,3.0,4.0,0.0
+EMP10265,Finance,Finance Manager,27,Male,Married,3,2023-03-07,2.6,92600.0,Yes,No,2.6,3.0,3.0,3.0,0.0
+EMP10266,Finance,Finance Manager,32,Male,Single,3,2025-10-06,0.1,101600.0,No,Yes,0.1,1.0,3.0,9.0,0.0
+EMP10267,Finance,Financial Analyst,34,Male,Divorced,3,2022-07-21,3.3,72000.0,No,No,3.3,2.0,1.0,6.0,1.0
+EMP10268,Sales,Research Director,29,Female,Single,4,2025-09-14,0.1,153600.0,Yes,No,0.1,3.0,3.0,4.0,0.0
+EMP10269,Sales,Sales Executive,28,Male,Single,4,2025-05-01,0.6,62400.0,No,No,0.6,3.0,2.0,6.0,0.0
+EMP10270,Marketing,Content Strategist,51,Male,Single,5,2022-07-25,3.2,46800.0,No,No,3.2,2.0,3.0,6.0,0.0
+EMP10271,Marketing,Marketing Manager,35,Male,Married,4,2022-08-30,3.2,95400.0,No,Yes,3.2,2.0,2.0,2.0,0.0
+EMP10272,Sales,Marketing Specialist,29,Female,Divorced,3,2025-01-22,0.6,59600.0,No,No,0.6,4.0,3.0,20.0,1.0
+EMP10273,Operations,Supply Chain Specialist,35,Male,Married,3,2025-06-27,0.5,51500.0,No,No,0.5,1.0,2.0,5.0,1.0
+EMP10274,Research & Development,Software Engineer,40,Male,Divorced,3,2011-12-29,13.7,120500.0,Yes,No,13.7,4.0,3.0,5.0,0.0
+EMP10275,Research & Development,Research Director,36,Female,Single,3,2024-03-03,1.8,159300.0,No,No,1.8,1.0,3.0,3.0,0.0
+EMP10276,Marketing,Marketing Manager,34,Male,Married,3,2024-12-06,0.9,88500.0,No,No,0.9,2.0,4.0,5.0,1.0
+EMP10277,Human Resources,HR Specialist,30,Female,Married,5,2025-03-16,0.7,56300.0,Yes,No,0.7,3.0,3.0,6.0,0.0
+EMP10278,Finance,Financial Analyst,30,Male,Married,3,2022-01-30,3.9,83600.0,No,No,3.9,2.0,3.0,7.0,0.0
+EMP10279,Marketing,Marketing Specialist,30,Female,Single,3,2022-07-03,3.3,55200.0,No,No,3.3,2.0,3.0,4.0,0.0
+EMP10280,Operations,Operations Manager,39,Male,Married,3,2022-03-22,3.6,89900.0,No,No,3.6,2.0,3.0,1.0,0.0
+EMP10281,Research & Development,Research Scientist,27,Female,Married,4,2025-08-16,0.3,82500.0,No,No,0.3,4.0,2.0,6.0,0.0
+EMP10282,Research & Development,Software Engineer,39,Female,Married,4,2018-01-05,7.8,101100.0,No,No,7.8,3.0,2.0,10.0,0.0
+EMP10283,Sales,Sales Representative,48,Male,Married,4,2024-01-22,1.7,40600.0,No,No,1.7,3.0,4.0,4.0,1.0
+EMP10284,Research & Development,Laboratory Technician,38,Male,Single,3,2024-09-06,1.3,41800.0,Yes,No,1.3,3.0,3.0,4.0,1.0
+EMP10285,Sales,Sales Representative,32,Male,Married,4,2023-09-08,2.2,46400.0,No,No,2.2,4.0,3.0,9.0,0.0
+EMP10286,Research & Development,Software Engineer,24,Male,Single,1,2024-03-17,1.7,78000.0,No,No,1.7,3.0,3.0,6.0,1.0
+EMP10287,Research & Development,Research Director,50,Male,Divorced,4,2018-09-15,7.0,145100.0,Yes,No,7.0,2.0,3.0,5.0,0.0
+EMP10288,Sales,Sales Executive,25,Male,Married,3,2016-08-25,9.3,77100.0,No,No,9.3,1.0,3.0,11.0,0.0
+EMP10289,Research & Development,Research Scientist,43,Male,Single,3,2024-07-10,1.3,71400.0,No,Yes,1.3,2.0,3.0,5.0,0.0
+EMP10290,Sales,Sales Representative,41,Male,Divorced,3,2018-09-23,7.0,52700.0,No,No,7.0,2.0,2.0,6.0,0.0
+EMP10291,Sales,Sales Representative,33,Male,Married,4,2020-04-19,5.3,57900.0,Yes,No,5.3,2.0,3.0,6.0,0.0
+EMP10292,Marketing,Marketing Specialist,33,Female,Single,1,2016-06-14,9.3,59000.0,No,No,9.3,1.0,3.0,12.0,0.0
+EMP10293,Research & Development,Laboratory Technician,19,Male,Married,4,2024-09-28,1.0,44200.0,Yes,No,1.0,4.0,4.0,17.0,0.0
+EMP10294,Sales,Sales Executive,38,Male,Single,3,2022-07-17,3.0,64300.0,No,No,3.0,4.0,3.0,13.0,4.0
+EMP10295,Research & Development,Research Director,41,Male,Divorced,3,2024-10-16,1.1,150700.0,No,Yes,1.1,1.0,3.0,1.0,1.0
+EMP10296,Marketing,Marketing Manager,26,Male,Divorced,2,2019-06-04,6.1,85500.0,No,No,6.1,2.0,2.0,25.0,1.0
+EMP10297,Sales,Sales Executive,34,Male,Divorced,3,2025-12-28,0.0,52100.0,No,No,0.0,2.0,2.0,4.0,1.0
+EMP10298,Human Resources,HR Manager,36,Male,Married,3,2022-11-02,2.9,72900.0,Yes,No,2.9,2.0,4.0,7.0,0.0
+EMP10299,Sales,Sales Executive,41,Male,Married,3,2024-06-23,1.5,75100.0,No,Yes,1.5,2.0,3.0,14.0,1.0
+EMP10300,Sales,Sales Executive,36,Female,Married,4,2024-05-07,1.4,73400.0,No,Yes,1.4,4.0,3.0,14.0,1.0
+EMP10301,Research & Development,Laboratory Technician,21,Male,Single,3,2022-03-22,3.6,52800.0,No,No,3.6,1.0,3.0,4.0,1.0
+EMP10302,Research & Development,Research Director,31,Female,Married,5,2018-12-06,6.7,143500.0,No,No,6.7,2.0,2.0,12.0,1.0
+EMP10303,Human Resources,HR Specialist,38,Female,Married,3,2022-07-04,3.3,70500.0,Yes,No,3.3,1.0,3.0,6.0,1.0
+EMP10304,Finance,Financial Analyst,43,Female,Single,4,2018-11-29,6.7,76800.0,Yes,No,6.7,4.0,2.0,4.0,0.0
+EMP10305,Operations,Operations Analyst,30,Female,Married,2,2024-10-04,1.1,,Yes,No,1.1,4.0,4.0,7.0,0.0
+EMP10306,Research & Development,Research Director,55,Male,Divorced,3,2022-12-16,2.6,160700.0,No,No,2.6,3.0,3.0,14.0,0.0
+EMP10307,Research & Development,Research Director,19,Male,Divorced,3,2023-11-23,2.1,132000.0,Yes,No,2.1,3.0,3.0,5.0,0.0
+EMP10308,Marketing,Marketing Manager,30,Female,Single,3,2025-10-25,0.0,84800.0,Yes,Yes,0.0,2.0,4.0,16.0,1.0
+EMP10309,Sales,Sales Manager,35,Male,Single,4,2022-11-24,2.8,99700.0,No,No,2.8,2.0,4.0,6.0,0.0
+EMP10310,Research & Development,Laboratory Technician,34,Male,Single,2,2021-12-10,3.8,43100.0,No,No,3.8,3.0,3.0,6.0,0.0
+EMP10311,Sales,Sales Representative,24,Female,Divorced,2,2022-08-17,3.1,80080.0,No,No,3.1,4.0,4.0,6.0,0.0
+EMP10312,Sales,Sales Manager,40,Female,Single,4,2020-12-04,4.7,112000.0,No,No,4.7,2.0,4.0,4.0,1.0
+EMP10313,Operations,Operations Manager,39,Female,Married,3,2022-11-19,3.0,101600.0,No,No,3.0,2.0,3.0,4.0,0.0
+EMP10314,Marketing,Content Strategist,36,Female,Single,4,2025-06-23,0.2,53400.0,No,No,0.2,3.0,4.0,9.0,0.0
+EMP10315,Finance,Finance Manager,38,Female,Married,3,2025-04-20,0.4,116100.0,No,No,0.4,2.0,3.0,4.0,0.0
+EMP10316,Research & Development,Research Director,32,Male,Married,4,2022-05-14,3.2,146300.0,No,No,3.2,3.0,3.0,9.0,3.0
+EMP10317,Sales,Sales Manager,21,Female,Married,2,2024-10-11,1.1,91100.0,Yes,No,1.1,3.0,4.0,4.0,1.0
+EMP10318,Sales,Sales Representative,29,Male,Single,2,2025-08-22,0.3,55300.0,Yes,No,0.3,1.0,3.0,5.0,1.0
+EMP10319,Sales,Sales Executive,37,Male,Married,3,2023-09-18,2.0,69800.0,No,No,2.0,3.0,3.0,4.0,1.0
+EMP10320,Research & Development,Software Engineer,37,Female,Single,5,2022-10-03,2.8,86500.0,No,No,2.8,4.0,3.0,6.0,2.0
+EMP10321,Finance,Finance Manager,36,Male,Married,3,2024-04-05,1.4,99900.0,No,Yes,1.4,2.0,4.0,15.0,1.0
+EMP10322,Finance,Accountant,40,Male,Divorced,3,2021-04-05,4.5,60600.0,No,Yes,4.5,2.0,3.0,13.0,1.0
+EMP10323,Sales,Sales Executive,30,Male,Single,4,2022-02-19,3.6,53100.0,Yes,Yes,3.6,1.0,3.0,7.0,0.0
+EMP10324,Operations,Operations Manager,36,Female,Divorced,5,2024-05-26,1.4,94600.0,No,No,1.4,3.0,3.0,7.0,1.0
+EMP10325,Finance,Finance Manager,41,Male,Married,4,2020-10-17,4.9,113100.0,No,No,4.9,4.0,2.0,4.0,2.0
+EMP10326,Research & Development,Laboratory Technician,35,Female,Single,5,2021-12-23,3.7,47100.0,No,Yes,3.7,3.0,1.0,6.0,1.0
+EMP10327,Human Resources,HR Specialist,24,Male,Married,1,2022-03-04,3.6,36300.0,Yes,No,3.6,2.0,3.0,2.0,0.0
+EMP10328,Research & Development,Research Director,27,Female,Single,2,2023-02-02,2.8,136800.0,Yes,No,2.8,4.0,3.0,3.0,0.0
+EMP10329,Sales,Sales Representative,43,Female,Married,4,2025-10-05,0.0,54400.0,No,No,0.0,4.0,4.0,7.0,1.0
+EMP10330,Research & Development,Software Engineer,48,Male,Married,4,2021-05-31,4.2,100800.0,No,Yes,4.2,3.0,3.0,6.0,0.0
+EMP10331,Finance,Finance Manager,46,Male,Single,3,2023-12-13,1.7,107800.0,Yes,No,1.7,2.0,4.0,5.0,0.0
+EMP10332,Sales,Sales Representative,38,Male,Married,3,2015-08-24,10.0,53400.0,Yes,Yes,10.0,2.0,2.0,14.0,1.0
+EMP10333,Sales,Sales Representative,25,Female,Divorced,4,2019-07-14,6.0,50900.0,No,No,6.0,3.0,4.0,3.0,1.0
+EMP10334,Sales,Sales Representative,35,Female,Divorced,2,2022-08-15,3.1,44600.0,No,No,3.1,3.0,3.0,7.0,1.0
+EMP10335,Sales,Sales Manager,50,Female,Married,3,2024-09-30,1.0,97000.0,Yes,No,1.0,3.0,3.0,4.0,0.0
+EMP10336,Marketing,Content Strategist,41,Male,Divorced,3,2025-02-02,0.8,53600.0,No,Yes,0.8,1.0,3.0,7.0,1.0
+EMP10337,Finance,Finance Manager,34,Female,Married,3,2024-06-01,1.5,110800.0,No,No,1.5,3.0,3.0,6.0,0.0
+EMP10338,Research & Development,Research Scientist,41,Female,Married,4,2023-06-01,2.3,68100.0,No,No,2.3,4.0,2.0,4.0,0.0
+EMP10339,Sales,Sales Manager,24,Female,Divorced,3,2024-10-18,1.2,94000.0,No,Yes,1.2,4.0,,7.0,1.0
+EMP10340,Research & Development,Research Scientist,29,Female,Married,4,2023-06-24,2.5,175120.0,No,Yes,2.5,1.0,3.0,3.0,1.0
+EMP10341,Research & Development,Research Director,26,Male,Married,3,2024-12-07,0.6,133000.0,No,No,0.6,3.0,3.0,6.0,0.0
+EMP10342,Sales,Sales Representative,40,Male,Married,3,2012-05-21,13.3,52600.0,No,No,13.3,3.0,4.0,4.0,1.0
+EMP10343,Research & Development,Research Director,42,Female,Divorced,4,2025-02-18,0.4,141700.0,No,No,0.4,4.0,3.0,5.0,0.0
+EMP10344,Research & Development,Laboratory Technician,34,Female,Divorced,3,2016-05-01,9.4,47900.0,No,No,9.4,4.0,4.0,4.0,0.0
+EMP10345,Human Resources,HR Specialist,28,Male,Married,2,2017-02-08,8.6,57100.0,No,No,8.6,4.0,3.0,3.0,1.0
+EMP10346,Human Resources,HR Manager,35,Male,Married,2,2023-03-22,2.6,71300.0,No,No,2.6,4.0,2.0,5.0,0.0
+EMP10347,Sales,Sales Representative,31,Male,Married,3,2021-06-11,4.5,55100.0,Yes,No,4.5,2.0,3.0,5.0,1.0
+EMP10348,Research & Development,Software Engineer,28,Male,Married,3,2023-09-26,2.0,86000.0,No,No,2.0,4.0,4.0,5.0,0.0
+EMP10349,Human Resources,HR Manager,39,Male,Single,4,2022-03-29,3.5,86400.0,No,No,3.5,3.0,3.0,14.0,0.0
+EMP10350,Research & Development,Software Engineer,29,Female,Married,4,2024-06-27,1.5,86800.0,No,No,1.5,2.0,2.0,3.0,1.0
+EMP10351,Marketing,Marketing Manager,21,Female,Married,4,2024-09-01,1.3,94400.0,No,Yes,1.3,2.0,3.0,14.0,0.0
+EMP10352,Human Resources,HR Specialist,23,Male,Married,3,2022-12-12,3.0,65000.0,Yes,No,3.0,1.0,3.0,8.0,0.0
+EMP10353,Sales,Sales Representative,21,Male,Single,3,2023-06-12,2.4,41800.0,No,Yes,2.4,4.0,3.0,7.0,0.0
+EMP10354,Sales,Sales Executive,38,Male,Single,3,2022-09-04,3.0,64200.0,No,Yes,3.0,2.0,3.0,13.0,1.0
+EMP10355,Human Resources,HR Specialist,37,Male,Divorced,2,2024-05-17,1.2,39800.0,No,Yes,1.2,4.0,3.0,4.0,0.0
+EMP10356,Sales,Sales Representative,36,Female,Single,2,2024-01-28,1.6,40400.0,No,Yes,1.6,3.0,3.0,3.0,0.0
+EMP10357,Research & Development,Research Scientist,41,Female,Single,3,2025-05-01,0.3,71800.0,Yes,No,0.3,3.0,4.0,6.0,1.0
+EMP10358,Operations,Supply Chain Specialist,46,Male,Married,5,2025-08-04,0.2,60700.0,No,No,0.2,2.0,3.0,24.0,0.0
+EMP10359,Research & Development,Laboratory Technician,30,Female,Single,2,2024-09-25,1.0,39900.0,No,No,1.0,3.0,3.0,6.0,0.0
+EMP10360,Research & Development,Research Scientist,39,Female,Single,1,2025-07-18,0.3,69100.0,No,No,0.3,3.0,4.0,2.0,1.0
+EMP10361,Human Resources,HR Manager,21,Female,Married,4,2025-02-21,0.4,81300.0,No,No,0.4,2.0,3.0,5.0,1.0
+EMP10362,Research & Development,Software Engineer,48,Male,Married,3,2019-11-15,5.9,107700.0,No,No,5.9,4.0,3.0,17.0,0.0
+EMP10363,Research & Development,Laboratory Technician,24,Female,Married,4,2025-11-25,0.1,46600.0,No,No,0.1,3.0,4.0,5.0,0.0
+EMP10364,Operations,Operations Manager,29,Male,Married,4,2021-12-29,3.8,90800.0,Yes,Yes,3.8,1.0,2.0,13.0,0.0
+EMP10365,Research & Development,Research Scientist,30,Male,Married,5,2024-11-16,1.1,67000.0,No,Yes,1.1,4.0,3.0,15.0,1.0
+EMP10366,Operations,Supply Chain Specialist,22,Male,Divorced,3,2018-08-14,7.2,57100.0,No,No,7.2,1.0,2.0,6.0,0.0
+EMP10367,Operations,Supply Chain Specialist,36,Male,Married,4,2023-04-20,2.3,61000.0,No,No,2.3,3.0,2.0,3.0,1.0
+EMP10368,Sales,Sales Executive,37,Male,Single,3,2024-07-14,1.3,60300.0,No,Yes,1.3,3.0,1.0,1.0,0.0
+EMP10369,Sales,Sales Representative,34,Male,Single,4,2023-05-15,2.6,43100.0,No,No,2.6,1.0,1.0,5.0,0.0
+EMP10370,Sales,Sales Executive,22,Male,Married,3,2023-11-08,1.7,67200.0,No,No,1.7,3.0,3.0,3.0,1.0
+EMP10371,Sales,Sales Executive,53,Female,Married,2,2023-01-29,2.9,62700.0,No,No,2.9,3.0,4.0,4.0,0.0
+EMP10372,Sales,Sales Executive,40,Female,Single,3,2025-08-05,0.4,49100.0,No,No,0.4,3.0,3.0,4.0,1.0
+EMP10373,Finance,Finance Manager,59,Male,Married,3,2005-04-10,20.3,138000.0,Yes,Yes,20.3,2.0,3.0,27.0,0.0
+EMP10374,Sales,Sales Executive,28,Female,Single,4,2024-01-05,1.9,77000.0,No,No,1.9,2.0,3.0,4.0,1.0
+EMP10375,Sales,Sales Representative,44,Female,Married,4,2024-01-27,1.5,36500.0,No,No,1.5,2.0,4.0,1.0,1.0
+EMP10376,Marketing,Marketing Specialist,43,Female,Married,4,2021-04-03,4.3,60600.0,No,No,4.3,4.0,4.0,4.0,1.0
+EMP10377,Sales,Sales Manager,33,Male,Married,2,2024-04-23,1.6,85000.0,No,Yes,1.6,1.0,4.0,3.0,1.0
+EMP10378,Marketing,Marketing Specialist,48,Female,Married,4,2019-04-09,6.3,57700.0,No,No,6.3,3.0,4.0,6.0,0.0
+EMP10379,Sales,Sales Executive,32,Female,Single,3,2023-09-03,2.1,71400.0,No,No,2.1,4.0,2.0,2.0,0.0
+EMP10380,Sales,Sales Manager,32,Female,Married,4,2021-06-12,4.4,109800.0,Yes,No,4.4,4.0,3.0,6.0,0.0
+EMP10381,Finance,Finance Manager,19,Male,Single,5,2025-04-25,0.4,117800.0,No,Yes,0.4,4.0,3.0,8.0,1.0
+EMP10382,Human Resources,HR Manager,39,Male,Divorced,2,2018-12-28,6.6,84900.0,No,Yes,6.6,4.0,3.0,6.0,0.0
+EMP10383,Marketing,Marketing Manager,24,Female,Single,4,2021-04-13,4.7,106800.0,Yes,No,4.7,3.0,3.0,10.0,0.0
+EMP10384,Finance,Financial Analyst,31,Male,Divorced,1,2025-02-02,0.8,58100.0,No,Yes,0.8,2.0,2.0,6.0,1.0
+EMP10385,Marketing,Content Strategist,26,Male,Married,3,2025-02-01,0.5,47500.0,No,No,0.5,1.0,2.0,15.0,0.0
+EMP10386,Sales,Sales Representative,32,Male,Married,3,2024-08-20,1.3,28000.0,No,No,1.3,2.0,4.0,5.0,0.0
+EMP10387,Research & Development,Sales Executive,39,Female,Single,2,2012-10-24,13.1,77000.0,No,No,13.1,3.0,3.0,2.0,0.0
+EMP10388,Finance,Accountant,36,Female,Divorced,4,2024-12-24,1.0,63800.0,No,No,1.0,2.0,3.0,3.0,0.0
+EMP10389,Marketing,Marketing Manager,42,Male,Single,1,2023-07-24,2.1,86800.0,No,Yes,2.1,4.0,3.0,2.0,0.0
+EMP10390,Operations,Operations Manager,47,Female,Single,2,2025-08-04,0.1,84100.0,No,No,0.1,1.0,3.0,5.0,0.0
+EMP10391,Research & Development,Software Engineer,32,Male,Married,3,2023-12-01,1.8,,Yes,Yes,1.8,2.0,3.0,1.0,0.0
+EMP10392,Research & Development,Research Director,31,Female,Single,4,2022-10-01,3.0,146000.0,Yes,Yes,3.0,3.0,3.0,15.0,0.0
+EMP10393,Marketing,Content Strategist,44,Female,Single,5,2015-01-25,10.7,75000.0,Yes,Yes,10.7,2.0,2.0,4.0,0.0
+EMP10394,Research & Development,Research Director,45,Female,Divorced,4,2023-01-22,2.5,149900.0,Yes,No,2.5,4.0,2.0,3.0,2.0
+EMP10395,Operations,Supply Chain Specialist,42,Female,Divorced,4,2019-11-26,6.0,75600.0,Yes,No,6.0,4.0,3.0,5.0,0.0
+EMP10396,Marketing,Marketing Specialist,27,Male,Married,3,2022-12-15,2.8,58100.0,Yes,Yes,2.8,4.0,3.0,1.0,1.0
+EMP10397,Research & Development,Research Director,39,Female,Divorced,1,2025-07-30,0.1,139000.0,Yes,No,0.1,3.0,1.0,20.0,0.0
+EMP10398,Finance,Finance Manager,36,Male,Married,2,2024-04-07,1.3,102900.0,No,Yes,1.3,4.0,3.0,1.0,0.0
+EMP10399,Finance,Finance Manager,45,Female,Single,3,2022-09-23,3.0,104600.0,No,Yes,3.0,1.0,3.0,23.0,0.0
+EMP10400,Sales,Sales Executive,30,Female,Married,4,2015-03-15,10.5,84500.0,No,No,10.5,4.0,4.0,4.0,0.0
+EMP10401,Operations,Operations Manager,21,Female,Married,3,2018-08-14,6.9,112300.0,Yes,Yes,6.9,1.0,2.0,13.0,0.0
+EMP10402,Research & Development,Laboratory Technician,42,Male,Divorced,4,2025-01-10,0.9,37200.0,No,No,0.9,2.0,3.0,8.0,0.0
+EMP10403,Marketing,Content Strategist,19,Female,Single,3,2024-10-31,0.9,49100.0,No,No,0.9,4.0,4.0,5.0,0.0
+EMP10404,Research & Development,Laboratory Technician,29,Male,Married,2,2024-10-30,0.8,19910.0,Yes,Yes,0.8,3.0,4.0,15.0,1.0
+EMP10405,Operations,Operations Analyst,26,Male,Single,2,2016-11-23,9.0,71300.0,No,No,9.0,4.0,4.0,1.0,1.0
+EMP10406,Research & Development,Research Director,26,Female,Single,4,2018-12-26,6.7,153800.0,No,No,6.7,3.0,3.0,1.0,0.0
+EMP10407,Sales,Sales Manager,29,Male,Single,4,2020-09-28,5.2,111500.0,No,No,5.2,4.0,3.0,7.0,1.0
+EMP10408,Operations,Operations Analyst,46,Female,Divorced,4,2024-03-29,1.7,78800.0,No,No,1.7,4.0,3.0,5.0,1.0
+EMP10409,Sales,Sales Manager,43,Male,Divorced,2,2023-06-02,2.5,89900.0,No,No,2.5,3.0,3.0,6.0,0.0
+EMP10410,Sales,Sales Manager,33,Male,Married,5,2025-07-11,0.1,106000.0,No,No,0.1,3.0,3.0,16.0,0.0
+EMP10411,Operations,Operations Analyst,46,Female,Married,3,2024-10-12,1.0,61800.0,Yes,No,1.0,3.0,3.0,7.0,1.0
+EMP10412,Operations,Supply Chain Specialist,26,Male,Single,1,2023-01-22,2.5,51200.0,Yes,No,2.5,4.0,3.0,13.0,0.0
+EMP10413,Research & Development,Research Scientist,25,Male,Single,5,2025-08-19,0.1,83000.0,No,Yes,0.1,2.0,4.0,16.0,1.0
+EMP10414,Human Resources,HR Specialist,43,Female,Single,3,2025-05-01,0.5,46500.0,Yes,Yes,0.5,3.0,3.0,6.0,1.0
+EMP10415,Research & Development,Software Engineer,41,Male,Married,4,2018-04-23,7.6,99700.0,Yes,No,7.6,2.0,3.0,11.0,1.0
+EMP10416,Sales,Sales Representative,31,Female,Married,2,2020-11-07,4.9,34400.0,No,Yes,4.9,2.0,3.0,6.0,0.0
+EMP10417,Research & Development,Laboratory Technician,25,Male,Married,3,2025-03-21,0.3,34000.0,No,Yes,0.3,1.0,2.0,2.0,1.0
+EMP10418,Finance,Accountant,49,Female,Single,5,2023-05-19,2.5,72400.0,Yes,No,2.5,3.0,3.0,7.0,0.0
+EMP10419,Finance,Accountant,20,Female,Single,3,2024-04-30,1.6,65000.0,No,No,1.6,4.0,2.0,3.0,1.0
+EMP10420,Sales,Marketing Specialist,30,Female,Single,4,2020-11-14,4.7,62700.0,No,No,4.7,3.0,3.0,6.0,2.0
+EMP10421,Marketing,Content Strategist,38,Male,Married,2,2020-02-29,5.4,49900.0,No,No,5.4,3.0,3.0,5.0,1.0
+EMP10422,Sales,Sales Executive,52,Female,Divorced,4,2020-10-18,5.0,80600.0,Yes,No,5.0,3.0,2.0,8.0,1.0
+EMP10423,Research & Development,Research Scientist,39,Female,Married,3,2021-03-25,4.5,87300.0,No,Yes,4.5,3.0,3.0,3.0,1.0
+EMP10424,Sales,Sales Manager,40,Female,Divorced,3,2024-10-08,0.8,92700.0,No,No,0.8,4.0,3.0,12.0,1.0
+EMP10425,Research & Development,Software Engineer,30,Male,Married,3,2024-03-11,1.4,75000.0,No,No,1.4,3.0,3.0,5.0,0.0
+EMP10426,Research & Development,Software Engineer,41,Female,Married,2,2023-10-12,2.2,88200.0,Yes,Yes,2.2,2.0,3.0,9.0,1.0
+EMP10427,Operations,Operations Analyst,36,Female,Single,5,2024-04-02,1.4,73000.0,No,Yes,1.4,2.0,3.0,3.0,0.0
+EMP10428,Research & Development,Software Engineer,21,Male,Divorced,3,2020-12-14,4.9,95600.0,No,No,4.9,4.0,3.0,5.0,0.0
+EMP10429,Sales,Sales Representative,43,Male,Married,3,2024-02-24,1.4,56200.0,Yes,No,1.4,4.0,3.0,3.0,0.0
+EMP10430,Sales,Sales Manager,44,Female,Single,3,2025-04-07,0.5,108200.0,No,No,0.5,2.0,1.0,3.0,0.0
+EMP10431,Marketing,Marketing Manager,43,Male,Married,3,2024-02-26,1.8,87700.0,Yes,No,1.8,2.0,4.0,14.0,0.0
+EMP10432,Human Resources,HR Specialist,36,Female,Married,4,2012-03-13,13.7,69000.0,No,Yes,13.7,3.0,1.0,6.0,0.0
+EMP10433,Sales,Sales Executive,27,Female,Married,5,2024-10-19,0.9,68100.0,Yes,No,0.9,3.0,4.0,2.0,0.0
+EMP10434,Sales,Sales Manager,19,Female,Divorced,3,2022-07-04,3.3,90800.0,No,No,3.3,3.0,3.0,4.0,0.0
+EMP10435,Finance,Finance Manager,37,Male,Married,4,2023-10-29,2.0,102700.0,No,Yes,2.0,4.0,3.0,13.0,0.0
+EMP10436,Sales,Sales Executive,45,Male,Married,3,2025-04-06,0.3,71100.0,No,Yes,0.3,4.0,3.0,1.0,0.0
+EMP10437,Marketing,Content Strategist,44,Female,Single,2,2023-04-10,2.3,52200.0,No,No,2.3,4.0,4.0,3.0,1.0
+EMP10438,Finance,Accountant,43,Male,Single,4,2021-06-10,4.2,70200.0,Yes,No,4.2,3.0,4.0,4.0,1.0
+EMP10439,Sales,Sales Manager,35,Female,Single,3,2023-01-07,2.5,118300.0,No,No,2.5,2.0,3.0,4.0,0.0
+EMP10440,Sales,Sales Representative,45,Male,Single,4,2018-10-12,7.2,57600.0,No,No,7.2,3.0,2.0,4.0,0.0
+EMP10441,Operations,Operations Manager,44,Male,Married,4,2024-08-21,1.2,90100.0,Yes,Yes,1.2,3.0,4.0,9.0,1.0
+EMP10442,Research & Development,Research Director,32,Male,Married,3,2025-04-12,0.3,148600.0,No,Yes,0.3,2.0,1.0,11.0,1.0
+EMP10443,Research & Development,Research Scientist,42,Male,Single,5,2016-02-11,9.7,83200.0,Yes,Yes,9.7,2.0,4.0,4.0,0.0
+EMP10444,Marketing,Marketing Specialist,31,Female,Divorced,4,2023-11-17,1.7,71000.0,No,Yes,1.7,3.0,3.0,4.0,1.0
+EMP10445,Operations,Operations Manager,40,Male,Single,3,2022-07-13,3.0,79800.0,No,No,3.0,3.0,4.0,12.0,4.0
+EMP10446,Operations,Operations Analyst,24,Male,Single,4,2020-05-13,5.5,63200.0,Yes,No,5.5,3.0,4.0,5.0,0.0
+EMP10447,Finance,Finance Manager,25,Male,Single,3,2024-06-08,1.4,111700.0,No,Yes,1.4,1.0,2.0,6.0,0.0
+EMP10448,Research & Development,Research Director,45,Male,Married,5,2021-04-14,4.4,160700.0,No,No,4.4,3.0,3.0,13.0,1.0
+EMP10449,Sales,Sales Representative,44,Male,Single,4,2025-02-28,0.5,40200.0,No,Yes,0.5,2.0,2.0,14.0,0.0
+EMP10450,Marketing,Marketing Manager,41,Female,Married,1,2024-08-21,1.2,76600.0,No,Yes,1.2,3.0,2.0,22.0,1.0
+EMP10451,Research & Development,Research Director,36,Male,Married,3,2025-04-08,0.5,141800.0,Yes,Yes,0.5,3.0,3.0,6.0,1.0
+EMP10452,Research & Development,Research Scientist,19,Male,Divorced,4,2019-09-30,5.8,97200.0,No,Yes,5.8,4.0,2.0,8.0,1.0
+EMP10453,Operations,Operations Manager,35,Male,Single,2,2024-09-17,0.9,77800.0,No,Yes,0.9,4.0,3.0,16.0,1.0
+EMP10454,Sales,Sales Representative,40,Female,Single,1,2025-09-28,0.0,33500.0,Yes,Yes,0.0,4.0,4.0,6.0,0.0
+EMP10455,Research & Development,Research Director,31,Male,Single,3,2015-12-28,10.0,154100.0,No,No,10.0,3.0,3.0,6.0,0.0
+EMP10456,Sales,Sales Executive,29,Male,Married,3,2023-04-19,2.6,61800.0,Yes,No,2.6,3.0,3.0,5.0,1.0
+EMP10457,Research & Development,Laboratory Technician,48,Female,Single,3,2022-10-25,2.7,34800.0,Yes,Yes,2.7,1.0,4.0,2.0,0.0
+EMP10458,Sales,Sales Manager,35,Male,Divorced,3,2023-10-14,2.2,95800.0,No,No,2.2,3.0,4.0,2.0,0.0
+EMP10459,Sales,Sales Representative,40,Male,Married,2,2024-03-22,1.4,43000.0,No,No,1.4,3.0,3.0,1.0,0.0
+EMP10460,Sales,Sales Manager,42,Male,Married,4,2023-09-01,2.3,99200.0,No,No,2.3,3.0,3.0,5.0,0.0
+EMP10461,Human Resources,HR Specialist,26,Female,Married,3,2022-09-17,3.2,63600.0,No,No,3.2,3.0,4.0,3.0,0.0
+EMP10462,Finance,Financial Analyst,37,Male,Single,3,2010-10-12,14.9,90600.0,No,No,14.9,4.0,2.0,6.0,2.0
+EMP10463,Research & Development,Research Scientist,47,Female,Single,3,2015-11-08,9.7,86700.0,No,No,9.7,2.0,4.0,3.0,1.0
+EMP10464,Operations,Operations Analyst,52,Female,Single,3,2018-11-28,6.9,74500.0,No,Yes,6.9,2.0,4.0,13.0,1.0
+EMP10465,Research & Development,Laboratory Technician,36,Male,Married,2,2018-02-18,7.7,47400.0,No,No,7.7,4.0,4.0,16.0,1.0
+EMP10466,Sales,Sales Representative,33,Male,Single,2,2023-07-16,2.2,38100.0,No,Yes,2.2,4.0,3.0,8.0,0.0
+EMP10467,Marketing,Marketing Specialist,38,Male,Single,2,2022-04-10,3.7,51300.0,Yes,Yes,3.7,1.0,4.0,14.0,1.0
+EMP10468,Sales,Sales Executive,38,Female,Divorced,4,2017-10-06,7.9,68400.0,No,Yes,7.9,4.0,3.0,5.0,1.0
+EMP10469,Operations,Operations Analyst,48,Male,Single,4,2024-03-18,1.7,79100.0,No,No,1.7,2.0,3.0,4.0,0.0
+EMP10470,Sales,Sales Representative,27,Male,Divorced,4,2014-07-15,11.4,66100.0,No,No,11.4,3.0,4.0,6.0,1.0
+EMP10471,Operations,Operations Analyst,33,Male,Married,4,2023-09-11,1.9,42800.0,Yes,No,1.9,3.0,1.0,13.0,0.0
+EMP10472,Sales,Sales Executive,25,Female,Single,4,2022-10-03,3.2,82500.0,Yes,No,3.2,3.0,3.0,5.0,2.0
+EMP10473,Operations,Operations Analyst,26,Male,Single,3,2021-03-25,4.3,51400.0,No,No,4.3,3.0,4.0,3.0,2.0
+EMP10474,Research & Development,Research Director,39,Female,Single,4,2015-01-15,10.5,159800.0,No,No,10.5,2.0,4.0,7.0,1.0
+EMP10475,Operations,Operations Analyst,43,Male,Married,1,2024-08-08,1.0,35600.0,No,No,1.0,2.0,4.0,4.0,1.0
+EMP10476,Sales,Sales Manager,30,Male,Married,4,2021-02-07,4.8,100300.0,No,No,4.8,3.0,2.0,6.0,2.0
+EMP10477,Research & Development,Research Director,42,Male,Married,4,2023-01-13,2.6,156800.0,No,No,2.6,2.0,3.0,6.0,1.0
+EMP10478,Operations,Operations Analyst,46,Male,Divorced,3,2025-10-25,0.0,69200.0,Yes,No,0.0,4.0,2.0,13.0,1.0
+EMP10479,Research & Development,Software Engineer,53,Male,Married,3,2020-08-02,5.2,93700.0,No,No,5.2,3.0,4.0,4.0,1.0
+EMP10480,Human Resources,HR Manager,36,Male,Single,3,2022-12-21,2.8,87700.0,No,No,2.8,1.0,3.0,11.0,1.0
+EMP10481,Finance,Accountant,30,Female,Single,4,2022-01-15,3.8,51300.0,Yes,No,3.8,3.0,3.0,7.0,0.0
+EMP10482,Research & Development,Research Scientist,26,Female,Divorced,4,2024-06-22,1.4,81000.0,Yes,No,1.4,2.0,3.0,3.0,0.0
+EMP10483,Human Resources,HR Manager,26,Female,Single,4,2023-03-20,2.3,90600.0,No,No,2.3,2.0,4.0,12.0,0.0
+EMP10484,Research & Development,Laboratory Technician,47,Male,Single,3,2022-05-01,3.4,62600.0,No,No,3.4,3.0,3.0,24.0,1.0
+EMP10485,Operations,Operations Manager,22,Male,Married,4,2023-12-22,1.8,92200.0,Yes,Yes,1.8,4.0,3.0,21.0,1.0
+EMP10486,Sales,Sales Representative,46,Male,Married,3,2024-12-10,0.8,43100.0,No,No,0.8,3.0,3.0,7.0,1.0
+EMP10487,Sales,Sales Manager,28,Female,Divorced,4,2014-06-20,11.4,112300.0,Yes,No,11.4,3.0,3.0,4.0,0.0
+EMP10488,Operations,Operations Analyst,29,Female,Married,3,2023-04-18,2.5,,No,No,2.5,3.0,3.0,4.0,1.0
+EMP10489,Operations,Operations Analyst,34,Male,Single,3,2020-11-30,4.6,70600.0,Yes,Yes,4.6,1.0,1.0,6.0,1.0
+EMP10490,Research & Development,Software Engineer,29,Male,Divorced,3,2023-11-16,1.9,95800.0,No,No,1.9,2.0,3.0,18.0,0.0
+EMP10491,Human Resources,HR Specialist,44,Male,Single,4,2024-05-10,1.5,60700.0,Yes,Yes,1.5,4.0,4.0,4.0,0.0
+EMP10492,Sales,Sales Representative,52,Male,Married,5,2023-09-28,1.8,38300.0,No,No,1.8,4.0,3.0,7.0,1.0
+EMP10493,Sales,Sales Representative,30,Male,Married,2,2023-09-27,1.8,28000.0,No,No,1.8,2.0,3.0,19.0,0.0
+EMP10494,Research & Development,Research Scientist,32,Female,Single,2,2022-11-23,2.7,68100.0,Yes,No,2.7,3.0,3.0,5.0,2.0
+EMP10495,Research & Development,Laboratory Technician,34,Female,Married,5,2023-03-14,2.7,47000.0,No,No,2.7,4.0,4.0,6.0,0.0
+EMP10496,Research & Development,Research Scientist,40,Male,Single,3,2025-09-27,0.2,67300.0,Yes,No,0.2,2.0,3.0,12.0,0.0
+EMP10497,Sales,Sales Executive,34,Male,Married,4,2025-05-16,0.5,64900.0,No,No,0.5,2.0,4.0,4.0,1.0
+EMP10498,Operations,Operations Analyst,48,Female,Married,3,2023-04-18,2.4,58200.0,No,No,2.4,4.0,4.0,4.0,1.0
+EMP10499,Operations,Operations Analyst,46,Male,Married,2,2025-01-27,0.6,60300.0,No,No,0.6,3.0,3.0,8.0,0.0
+EMP10500,Research & Development,Financial Analyst,25,Male,Divorced,4,2025-01-23,0.5,63300.0,No,No,0.5,2.0,3.0,7.0,0.0
+EMP10501,Research & Development,Research Scientist,40,Male,Single,4,2016-04-05,9.4,85700.0,No,No,9.4,3.0,3.0,9.0,1.0
+EMP10502,Sales,Sales Executive,49,Male,Married,3,2022-08-05,3.3,68400.0,Yes,Yes,3.3,1.0,4.0,8.0,1.0
+EMP10503,Marketing,Marketing Manager,31,Male,Married,3,2021-10-09,3.8,97000.0,No,No,3.8,3.0,3.0,5.0,0.0
+EMP10504,Finance,Financial Analyst,33,Female,Single,4,2024-01-28,1.8,82500.0,No,No,1.8,4.0,3.0,5.0,0.0
+EMP10505,Sales,Sales Executive,31,Male,Married,2,2017-05-30,8.4,85600.0,No,Yes,8.4,3.0,2.0,8.0,0.0
+EMP10506,Operations,Operations Manager,31,Male,Married,4,2022-04-01,3.6,93400.0,Yes,No,3.6,3.0,3.0,9.0,1.0
+EMP10507,Marketing,Marketing Manager,20,Female,Single,3,2020-09-26,5.1,78100.0,No,No,5.1,2.0,3.0,6.0,0.0
+EMP10508,Operations,Operations Manager,24,Male,Married,3,2024-03-02,1.6,92000.0,No,No,1.6,2.0,3.0,8.0,0.0
+EMP10509,Finance,Financial Analyst,36,Female,Single,5,2014-07-22,11.3,74900.0,No,No,11.3,1.0,3.0,4.0,1.0
+EMP10510,Human Resources,HR Manager,49,Female,Married,4,2019-10-23,6.0,110100.0,No,No,6.0,4.0,2.0,3.0,0.0
+EMP10511,Research & Development,Research Director,30,Male,Single,3,2018-12-20,6.7,141100.0,Yes,No,6.7,3.0,3.0,4.0,1.0
+EMP10512,Operations,Supply Chain Specialist,30,Female,Divorced,4,2024-11-19,0.7,62400.0,No,No,0.7,2.0,2.0,6.0,1.0
+EMP10513,Marketing,Marketing Manager,51,Male,Married,3,2024-06-11,1.1,96800.0,Yes,No,1.1,3.0,1.0,18.0,0.0
+EMP10514,Sales,Sales Manager,26,Female,Married,3,2024-10-03,1.2,99200.0,No,No,1.2,4.0,4.0,15.0,1.0
+EMP10515,Sales,Sales Representative,21,Male,Married,5,2024-09-07,1.1,65900.0,Yes,Yes,1.1,3.0,3.0,6.0,0.0
+EMP10516,Research & Development,Software Engineer,28,Female,Divorced,4,2018-09-22,6.8,94500.0,No,No,6.8,2.0,3.0,7.0,0.0
+EMP10517,Marketing,Marketing Specialist,30,Female,Married,4,2025-10-18,0.1,48400.0,No,Yes,0.1,2.0,2.0,5.0,0.0
+EMP10518,Operations,Supply Chain Specialist,20,Male,Single,3,2025-04-24,0.3,47300.0,No,No,0.3,2.0,3.0,10.0,1.0
+EMP10519,Sales,Sales Executive,34,Male,Married,1,2024-11-09,1.1,66300.0,No,No,1.1,4.0,3.0,2.0,1.0
+EMP10520,Research & Development,Software Engineer,44,Female,Divorced,1,2025-02-08,0.8,78400.0,No,No,0.8,3.0,2.0,6.0,0.0
+EMP10521,Research & Development,Research Director,24,Female,Married,3,2025-01-05,0.9,134000.0,No,Yes,0.9,3.0,1.0,4.0,0.0
+EMP10522,Operations,Operations Analyst,36,Male,Married,4,2020-01-04,5.6,71300.0,Yes,Yes,5.6,4.0,4.0,8.0,0.0
+EMP10523,Marketing,Content Strategist,39,Female,Divorced,3,2022-09-03,2.9,59200.0,No,No,2.9,4.0,1.0,2.0,2.0
+EMP10524,Marketing,Marketing Specialist,35,Male,Divorced,4,2025-07-20,0.0,57200.0,No,No,0.0,2.0,2.0,4.0,1.0
+EMP10525,Research & Development,Software Engineer,37,Male,Divorced,1,2023-09-13,2.0,88600.0,No,No,2.0,2.0,4.0,4.0,0.0
+EMP10526,Research & Development,Software Engineer,37,Male,Single,3,2023-11-01,1.8,87900.0,No,No,1.8,3.0,3.0,17.0,0.0
+EMP10527,Sales,Sales Executive,28,Male,Married,3,2025-05-26,0.4,60700.0,No,No,0.4,1.0,3.0,8.0,1.0
+EMP10528,Sales,Sales Manager,49,Female,Married,3,2021-09-05,3.9,106200.0,No,Yes,3.9,4.0,2.0,5.0,1.0
+EMP10529,Marketing,Marketing Specialist,47,Male,Married,2,2021-07-15,4.2,46900.0,No,Yes,4.2,4.0,3.0,5.0,1.0
+EMP10530,Marketing,Marketing Specialist,46,Female,Married,5,2021-06-16,4.5,54400.0,No,No,4.5,3.0,3.0,4.0,0.0
+EMP10531,Operations,Operations Analyst,45,Male,Single,3,2020-12-05,4.6,72800.0,No,Yes,4.6,2.0,4.0,18.0,0.0
+EMP10532,Operations,Supply Chain Specialist,21,Male,Married,5,2025-12-09,0.0,57200.0,Yes,No,0.0,2.0,2.0,5.0,1.0
+EMP10533,Research & Development,Research Director,44,Male,Married,3,2025-05-25,0.2,153600.0,No,No,0.2,3.0,3.0,14.0,0.0
+EMP10534,Marketing,Marketing Specialist,41,Male,Single,5,2020-01-09,5.9,71900.0,No,No,5.9,4.0,1.0,6.0,0.0
+EMP10535,Operations,Operations Analyst,22,Male,Married,3,2017-10-09,8.2,64400.0,No,No,8.2,3.0,2.0,12.0,1.0
+EMP10536,Marketing,Content Strategist,34,Male,Single,5,2025-11-03,0.1,60000.0,No,No,0.1,1.0,4.0,6.0,1.0
+EMP10537,Sales,Sales Manager,38,Male,Married,1,2016-07-03,9.5,120600.0,No,No,9.5,2.0,2.0,7.0,1.0
+EMP10538,Research & Development,Software Engineer,50,Male,Single,4,2019-10-11,5.8,101000.0,No,No,5.8,4.0,4.0,4.0,1.0
+EMP10539,Sales,Sales Executive,42,Male,Married,5,2019-02-13,6.4,83300.0,No,No,6.4,3.0,2.0,7.0,1.0
+EMP10540,Operations,Operations Analyst,28,Male,Married,2,2025-07-03,0.3,50600.0,Yes,Yes,0.3,4.0,4.0,3.0,1.0
+EMP10541,Human Resources,HR Manager,51,Female,Married,2,2021-02-22,4.7,95400.0,No,No,4.7,4.0,3.0,7.0,0.0
+EMP10542,Sales,Sales Executive,36,Female,Married,3,2014-08-15,11.3,89100.0,Yes,No,11.3,3.0,4.0,12.0,1.0
+EMP10543,Finance,Finance Manager,33,Male,Divorced,5,2021-07-10,4.0,111100.0,Yes,No,4.0,2.0,2.0,3.0,1.0
+EMP10544,Human Resources,HR Specialist,33,Male,Single,3,2022-07-14,3.0,66600.0,No,No,3.0,3.0,4.0,5.0,0.0
+EMP10545,Research & Development,Laboratory Technician,21,Male,Single,3,2025-04-27,0.3,39700.0,No,Yes,0.3,3.0,3.0,14.0,1.0
+EMP10546,Sales,Sales Manager,35,Female,Divorced,2,2023-10-11,2.0,87700.0,Yes,No,2.0,4.0,3.0,5.0,0.0
+EMP10547,Finance,Accountant,40,Male,Single,1,2022-05-04,3.2,48100.0,No,Yes,3.2,2.0,4.0,6.0,0.0
+EMP10548,Research & Development,Research Director,32,Male,Divorced,4,2023-08-11,2.3,152800.0,No,No,2.3,2.0,3.0,14.0,0.0
+EMP10549,Marketing,Content Strategist,39,Male,Divorced,2,2016-05-25,9.5,51700.0,Yes,No,9.5,3.0,4.0,17.0,0.0
+EMP10550,Research & Development,Research Director,28,Male,Married,4,2025-05-27,0.3,134500.0,No,No,0.3,2.0,3.0,5.0,0.0
+EMP10551,Marketing,Content Strategist,34,Male,Divorced,5,2023-03-21,2.4,55400.0,No,No,2.4,3.0,,7.0,1.0
+EMP10552,Research & Development,Research Director,38,Female,Single,3,2021-10-19,4.1,142600.0,No,No,4.1,2.0,4.0,7.0,1.0
+EMP10553,Research & Development,Laboratory Technician,37,Male,Single,4,2020-01-23,5.5,42200.0,Yes,No,5.5,2.0,3.0,3.0,1.0
+EMP10554,Marketing,Marketing Specialist,21,Female,Married,2,2022-08-03,3.1,49100.0,Yes,No,3.1,3.0,3.0,4.0,1.0
+EMP10555,Research & Development,Research Scientist,32,Male,Married,4,2017-05-30,8.4,92400.0,No,No,8.4,3.0,4.0,7.0,1.0
+EMP10556,Sales,Sales Representative,51,Male,Divorced,2,2015-07-27,10.0,,No,No,10.0,3.0,3.0,6.0,0.0
+EMP10557,Human Resources,Sales Representative,31,Female,Single,4,2025-07-23,0.2,41100.0,No,No,0.2,2.0,3.0,5.0,1.0
+EMP10558,Finance,Finance Manager,36,Male,Married,3,2023-10-03,1.8,103700.0,No,No,1.8,4.0,3.0,3.0,1.0
+EMP10559,Human Resources,HR Manager,35,Female,Married,3,2025-07-08,0.1,77100.0,Yes,No,0.1,1.0,4.0,6.0,0.0
+EMP10560,Finance,Accountant,50,Male,Married,3,2024-06-14,1.4,56100.0,No,No,1.4,1.0,4.0,6.0,0.0
+EMP10561,Sales,Sales Executive,47,Male,Single,2,2022-10-30,2.7,64700.0,No,No,2.7,3.0,4.0,16.0,0.0
+EMP10562,Sales,Sales Manager,43,Female,Married,4,2017-03-28,8.5,115200.0,No,No,8.5,2.0,3.0,5.0,0.0
+EMP10563,Sales,Sales Executive,27,Male,Divorced,3,2019-04-13,6.6,74500.0,No,No,6.6,3.0,3.0,13.0,1.0
+EMP10564,Research & Development,Research Scientist,39,Female,Single,4,2025-03-25,0.5,77400.0,No,Yes,0.5,4.0,2.0,14.0,0.0
+EMP10565,Research & Development,Laboratory Technician,41,Male,Divorced,2,2025-05-24,0.3,46800.0,No,No,0.3,3.0,2.0,6.0,1.0
+EMP10566,Research & Development,Research Director,29,Female,Married,4,2022-08-08,3.1,161700.0,No,No,3.1,3.0,2.0,8.0,1.0
+EMP10567,Research & Development,Laboratory Technician,28,Male,Married,2,2022-11-01,2.7,28400.0,No,Yes,2.7,3.0,1.0,1.0,1.0
+EMP10568,Operations,Supply Chain Specialist,51,Male,Married,3,2024-06-05,1.1,42700.0,No,No,1.1,2.0,4.0,13.0,1.0
+EMP10569,Research & Development,Research Scientist,33,Female,Single,3,2017-10-21,8.0,78800.0,No,No,8.0,3.0,4.0,4.0,0.0
+EMP10570,Research & Development,Software Engineer,50,Female,Married,4,2016-08-15,9.2,105300.0,Yes,No,9.2,3.0,3.0,8.0,0.0
+EMP10571,Marketing,Marketing Manager,44,Female,Divorced,3,2024-02-13,1.8,93200.0,Yes,No,1.8,4.0,4.0,7.0,0.0
+EMP10572,Research & Development,Software Engineer,39,Female,Married,4,2017-12-19,7.7,105700.0,No,No,7.7,2.0,4.0,5.0,0.0
+EMP10573,Human Resources,HR Manager,40,Female,Divorced,4,2024-03-28,1.7,79900.0,No,No,1.7,3.0,3.0,9.0,1.0
+EMP10574,Marketing,Marketing Specialist,23,Male,Married,2,2021-03-21,4.7,39000.0,No,No,4.7,4.0,3.0,3.0,0.0
+EMP10575,Operations,Operations Analyst,37,Male,Single,4,2023-05-25,2.3,52800.0,Yes,No,2.3,4.0,2.0,9.0,0.0
+EMP10576,Sales,Sales Executive,48,Male,Married,2,2025-06-17,0.5,67100.0,No,No,0.5,4.0,3.0,7.0,0.0
+EMP10577,Operations,Operations Manager,42,Male,Divorced,3,2016-07-07,9.2,111500.0,Yes,No,9.2,3.0,2.0,5.0,1.0
+EMP10578,Research & Development,Research Director,37,Male,Single,4,2023-11-03,2.1,130300.0,No,No,2.1,2.0,3.0,18.0,0.0
+EMP10579,Sales,Sales Representative,51,Male,Divorced,4,2021-04-25,4.6,61800.0,No,Yes,4.6,4.0,4.0,4.0,1.0
+EMP10580,Research & Development,Research Director,34,Male,Divorced,4,2024-01-20,1.6,148600.0,No,No,1.6,2.0,3.0,6.0,1.0
+EMP10581,Operations,Operations Manager,30,Female,Married,3,2025-10-05,0.1,91600.0,No,No,0.1,2.0,2.0,14.0,0.0
+EMP10582,Research & Development,Laboratory Technician,37,Male,Single,3,2025-06-21,0.4,33500.0,No,Yes,0.4,3.0,3.0,5.0,1.0
+EMP10583,Research & Development,Research Scientist,42,Male,Married,2,2023-05-14,2.4,84600.0,No,No,2.4,3.0,3.0,14.0,0.0
+EMP10584,Human Resources,HR Manager,20,Male,Single,4,2021-07-31,4.1,93100.0,No,No,4.1,4.0,2.0,4.0,4.0
+EMP10585,Sales,Sales Manager,38,Female,Married,3,2024-07-02,1.4,100600.0,Yes,Yes,1.4,4.0,2.0,12.0,0.0
+EMP10586,Sales,Sales Representative,43,Female,Married,4,2021-06-13,4.2,44200.0,No,Yes,4.2,4.0,4.0,6.0,0.0
+EMP10587,Sales,Sales Representative,33,Female,Married,3,2021-08-13,4.2,60000.0,No,No,4.2,1.0,3.0,18.0,0.0
+EMP10588,Sales,Sales Executive,45,Male,Married,3,2021-06-25,4.3,70400.0,No,No,4.3,3.0,4.0,5.0,0.0
+EMP10589,Sales,Sales Executive,41,Male,Married,3,2023-04-13,2.4,70300.0,No,No,2.4,4.0,3.0,9.0,0.0
+EMP10590,Sales,Sales Manager,55,Male,Married,1,2017-04-06,8.6,99900.0,No,No,8.6,4.0,3.0,5.0,0.0
+EMP10591,Human Resources,HR Manager,29,Male,Married,3,2023-06-20,2.4,74800.0,No,No,2.4,3.0,3.0,2.0,0.0
+EMP10592,Sales,Sales Representative,43,Male,Married,4,2023-06-23,2.1,50100.0,No,No,2.1,2.0,4.0,4.0,1.0
+EMP10593,Research & Development,Research Director,26,Male,Married,4,2024-12-31,0.8,149500.0,No,No,0.8,4.0,4.0,5.0,0.0
+EMP10594,Operations,Operations Manager,21,Male,Divorced,3,2024-05-31,1.3,90000.0,No,No,1.3,2.0,3.0,11.0,1.0
+EMP10595,Research & Development,Research Director,19,Female,Married,3,2025-08-31,0.2,142100.0,No,No,0.2,3.0,2.0,5.0,0.0
+EMP10596,Finance,Financial Analyst,40,Female,Married,1,2022-06-18,3.5,66700.0,No,No,3.5,3.0,2.0,4.0,0.0
+EMP10597,Sales,Sales Representative,37,Male,Married,4,2024-10-06,1.0,53500.0,No,Yes,1.0,3.0,4.0,6.0,0.0
+EMP10598,Sales,Sales Manager,31,Male,Single,1,2024-06-12,1.3,88200.0,No,No,1.3,4.0,3.0,4.0,0.0
+EMP10599,Sales,Sales Executive,20,Male,Single,5,2020-08-12,5.2,79100.0,Yes,No,5.2,3.0,2.0,13.0,2.0
+EMP10600,Sales,Sales Executive,29,Male,Divorced,3,2024-02-19,1.4,70200.0,No,Yes,1.4,3.0,3.0,5.0,0.0
+EMP10601,Sales,Sales Manager,36,Female,Married,3,2024-09-23,1.0,93600.0,No,Yes,1.0,1.0,3.0,4.0,0.0
+EMP10602,Sales,Sales Representative,43,Male,Married,5,2025-01-03,0.6,42100.0,No,No,0.6,2.0,4.0,10.0,0.0
+EMP10603,Sales,Sales Representative,35,Female,Married,1,2020-09-23,5.2,36900.0,No,Yes,5.2,2.0,3.0,3.0,0.0
+EMP10604,Sales,Sales Executive,38,Male,Single,3,2025-01-30,0.5,68900.0,No,No,0.5,4.0,2.0,4.0,1.0
+EMP10605,Research & Development,Laboratory Technician,32,Female,Married,3,2023-09-02,2.1,38600.0,No,No,2.1,2.0,2.0,4.0,2.0
+EMP10606,Sales,Sales Representative,51,Male,Married,3,2023-03-08,2.5,43000.0,No,Yes,2.5,3.0,3.0,14.0,0.0
+EMP10607,Research & Development,Software Engineer,26,Female,Married,3,2021-11-16,4.1,94800.0,No,Yes,4.1,3.0,2.0,7.0,0.0
+EMP10608,Research & Development,Laboratory Technician,29,Male,Married,4,2022-02-25,3.5,53400.0,No,No,3.5,3.0,4.0,14.0,1.0
+EMP10609,Finance,Financial Analyst,31,Female,Single,4,2020-01-07,5.8,87500.0,Yes,Yes,5.8,3.0,3.0,15.0,0.0
+EMP10610,Sales,Sales Manager,40,Male,Single,1,2025-05-02,0.2,84300.0,No,Yes,0.2,3.0,3.0,5.0,1.0
+EMP10611,Marketing,Marketing Manager,26,Male,Divorced,5,2024-04-29,1.2,102800.0,Yes,No,1.2,3.0,3.0,4.0,0.0
+EMP10612,Human Resources,HR Specialist,37,Female,Married,2,2024-07-07,1.2,63100.0,No,No,1.2,3.0,3.0,9.0,1.0
+EMP10613,Sales,Sales Executive,37,Female,Married,3,2025-04-21,0.6,66700.0,No,No,0.6,1.0,3.0,7.0,0.0
+EMP10614,Marketing,Content Strategist,29,Female,Single,3,2024-08-15,1.2,50900.0,No,No,1.2,4.0,4.0,3.0,1.0
+EMP10615,Operations,Operations Manager,38,Female,Single,1,2024-05-03,1.3,85300.0,Yes,No,1.3,4.0,3.0,6.0,1.0
+EMP10616,Sales,Sales Representative,26,Female,Married,2,2022-12-24,2.6,33600.0,Yes,No,2.6,3.0,4.0,10.0,1.0
+EMP10617,Sales,Sales Manager,25,Male,Married,5,2021-11-11,3.8,112300.0,No,Yes,3.8,3.0,3.0,10.0,0.0
+EMP10618,Marketing,Content Strategist,36,Male,Married,3,2023-11-19,1.7,51500.0,No,No,1.7,4.0,2.0,12.0,0.0
+EMP10619,Finance,Financial Analyst,21,Male,Single,2,2021-03-21,4.4,69100.0,No,Yes,4.4,2.0,2.0,17.0,0.0
+EMP10620,Sales,Sales Executive,19,Female,Married,2,2024-05-25,1.4,69200.0,Yes,No,1.4,4.0,4.0,4.0,0.0
+EMP10621,Sales,Sales Manager,40,Male,Single,4,2024-05-27,1.2,105700.0,Yes,No,1.2,1.0,4.0,7.0,0.0
+EMP10622,Research & Development,Laboratory Technician,45,Male,Single,4,2023-03-15,2.7,39400.0,No,Yes,2.7,3.0,3.0,12.0,0.0
+EMP10623,Research & Development,Research Scientist,31,Male,Married,3,2025-11-20,0.1,67500.0,Yes,No,0.1,4.0,3.0,15.0,0.0
+EMP10624,Human Resources,HR Specialist,29,Female,Single,1,2025-05-11,0.3,37400.0,No,No,0.3,3.0,3.0,4.0,1.0
+EMP10625,Research & Development,Laboratory Technician,45,Male,Single,3,2023-11-08,1.9,57200.0,No,Yes,1.9,3.0,3.0,3.0,1.0
+EMP10626,Research & Development,Research Scientist,25,Male,Married,2,2015-12-07,10.0,92800.0,Yes,No,10.0,4.0,4.0,15.0,0.0
+EMP10627,Finance,Finance Manager,23,Male,Married,2,2021-04-06,4.5,113100.0,Yes,Yes,4.5,3.0,4.0,13.0,0.0
+EMP10628,Sales,Sales Representative,42,Male,Divorced,3,2025-09-09,0.3,39400.0,Yes,Yes,0.3,3.0,3.0,5.0,1.0
+EMP10629,Sales,Sales Representative,36,Male,Married,3,2019-02-07,6.6,47900.0,No,No,6.6,3.0,3.0,15.0,0.0
+EMP10630,Finance,Accountant,45,Female,Single,3,2021-02-10,4.6,63400.0,No,Yes,4.6,3.0,3.0,4.0,0.0
+EMP10631,Operations,Supply Chain Specialist,19,Female,Single,3,2022-08-01,3.3,75600.0,No,No,3.3,4.0,3.0,26.0,0.0
+EMP10632,Research & Development,Software Engineer,23,Female,Divorced,5,2019-09-13,6.0,100500.0,No,Yes,6.0,4.0,3.0,4.0,0.0
+EMP10633,Research & Development,Software Engineer,36,Male,Married,5,2024-03-13,1.8,97200.0,No,Yes,1.8,4.0,3.0,4.0,1.0
+EMP10634,Sales,Sales Manager,39,Female,Married,3,2024-08-14,0.9,75700.0,Yes,No,0.9,3.0,1.0,5.0,1.0
+EMP10635,Research & Development,Software Engineer,43,Male,Single,3,2023-04-05,2.5,90100.0,No,Yes,2.5,2.0,4.0,15.0,0.0
+EMP10636,Research & Development,Laboratory Technician,37,Male,Married,3,2022-11-22,2.8,30200.0,No,No,2.8,4.0,3.0,5.0,0.0
+EMP10637,Sales,Sales Representative,37,Female,Single,3,2023-02-18,2.7,41300.0,No,Yes,2.7,4.0,4.0,14.0,1.0
+EMP10638,Sales,Sales Manager,32,Male,Married,4,2022-11-08,2.9,101900.0,No,Yes,2.9,4.0,4.0,2.0,1.0
+EMP10639,Research & Development,Research Scientist,50,Male,Divorced,3,2015-06-02,10.4,82100.0,No,Yes,10.4,2.0,3.0,5.0,1.0
+EMP10640,Sales,Sales Representative,26,Female,Divorced,4,2017-11-24,8.1,49600.0,Yes,Yes,8.1,4.0,4.0,4.0,0.0
+EMP10641,Research & Development,Software Engineer,39,Male,Married,5,2018-04-11,7.3,94700.0,No,No,7.3,1.0,3.0,7.0,1.0
+EMP10642,Sales,Sales Executive,27,Female,Married,3,2020-02-25,5.7,70200.0,No,Yes,5.7,2.0,4.0,9.0,1.0
+EMP10643,Research & Development,Research Scientist,40,Male,Divorced,3,2015-10-13,10.1,82100.0,No,No,10.1,3.0,2.0,4.0,0.0
+EMP10644,Sales,Sales Representative,26,Female,Married,2,2025-03-15,0.4,39600.0,No,No,0.4,3.0,4.0,8.0,0.0
+EMP10645,Operations,Operations Manager,42,Male,Single,3,2024-08-10,1.1,92900.0,No,No,1.1,2.0,3.0,5.0,0.0
+EMP10646,Research & Development,Research Scientist,37,Male,Married,3,2023-05-06,2.4,85100.0,No,No,2.4,3.0,2.0,7.0,1.0
+EMP10647,Finance,Financial Analyst,51,Female,Single,3,2019-04-15,6.6,59500.0,No,No,6.6,3.0,3.0,2.0,0.0
+EMP10648,Marketing,Content Strategist,33,Male,Married,4,2023-01-05,2.5,58000.0,Yes,Yes,2.5,1.0,3.0,3.0,1.0
+EMP10649,Research & Development,Software Engineer,39,Male,Married,2,2020-09-20,4.8,88300.0,No,Yes,4.8,2.0,3.0,4.0,1.0
+EMP10650,Sales,Sales Manager,28,Male,Married,3,2025-01-26,0.5,94500.0,No,No,0.5,4.0,3.0,10.0,0.0
+EMP10651,Research & Development,Laboratory Technician,33,Male,Married,4,2024-07-05,1.0,36600.0,No,Yes,1.0,2.0,4.0,7.0,1.0
+EMP10652,Research & Development,Research Director,36,Male,Single,4,2021-04-22,4.6,147300.0,No,Yes,4.6,1.0,3.0,7.0,0.0
+EMP10653,Finance,Accountant,22,Male,Married,3,2025-03-25,0.6,42700.0,No,Yes,0.6,3.0,3.0,4.0,1.0
+EMP10654,Research & Development,Research Director,23,Female,Divorced,4,2024-06-21,1.5,146500.0,No,No,1.5,3.0,3.0,7.0,0.0
+EMP10655,Sales,Sales Manager,41,Male,Married,3,2024-11-09,1.1,99400.0,No,No,1.1,4.0,3.0,3.0,0.0
+EMP10656,Sales,Sales Executive,34,Male,Married,3,2025-09-16,0.2,59600.0,No,Yes,0.2,4.0,3.0,5.0,1.0
+EMP10657,Research & Development,Laboratory Technician,30,Male,Divorced,2,2021-04-12,4.3,55700.0,No,No,4.3,4.0,3.0,14.0,0.0
+EMP10658,Human Resources,HR Specialist,29,Male,Divorced,3,2024-01-16,1.6,49000.0,Yes,Yes,1.6,2.0,4.0,2.0,0.0
+EMP10659,Research & Development,Research Scientist,29,Female,Single,4,2022-12-09,2.8,78700.0,No,No,2.8,3.0,,5.0,0.0
+EMP10660,Research & Development,Research Scientist,37,Male,Single,4,2025-06-23,0.4,86200.0,No,Yes,0.4,3.0,4.0,11.0,0.0
+EMP10661,Operations,Operations Analyst,40,Female,Married,4,2020-04-08,5.7,85000.0,No,No,5.7,2.0,3.0,16.0,0.0
+EMP10662,Human Resources,HR Manager,19,Male,Divorced,3,2024-05-14,1.6,70900.0,No,Yes,1.6,1.0,4.0,10.0,1.0
+EMP10663,Sales,Sales Manager,48,Female,Divorced,2,2022-03-04,3.7,91800.0,Yes,No,3.7,3.0,2.0,16.0,1.0
+EMP10664,Sales,Sales Manager,48,Male,Divorced,1,2021-01-07,4.5,93600.0,No,No,4.5,1.0,3.0,9.0,0.0
+EMP10665,Sales,Sales Representative,19,Female,Married,3,2025-01-07,0.8,37000.0,Yes,Yes,0.8,4.0,3.0,5.0,0.0
+EMP10666,Sales,Sales Manager,45,Male,Married,4,2018-05-08,7.6,113900.0,No,No,7.6,4.0,4.0,3.0,0.0
+EMP10667,Sales,Sales Manager,45,Male,Single,4,2022-06-19,3.4,95300.0,No,No,3.4,2.0,2.0,6.0,0.0
+EMP10668,Sales,Sales Executive,36,Male,Single,3,2023-11-25,2.0,77500.0,No,No,2.0,2.0,4.0,6.0,1.0
+EMP10669,Sales,Sales Representative,24,Male,Married,3,2024-12-23,0.7,47800.0,No,Yes,0.7,4.0,2.0,3.0,0.0
+EMP10670,Sales,Sales Manager,45,Female,Married,3,2015-12-09,10.0,116300.0,No,Yes,10.0,3.0,2.0,14.0,0.0
+EMP10671,Operations,Supply Chain Specialist,33,Male,Married,3,2021-02-02,4.9,53100.0,No,Yes,4.9,4.0,2.0,17.0,1.0
+EMP10672,Sales,Sales Executive,40,Male,Married,3,2025-02-25,0.8,62900.0,Yes,Yes,0.8,3.0,3.0,1.0,1.0
+EMP10673,Research & Development,Software Engineer,55,Female,Single,2,2024-04-17,1.4,90900.0,No,No,1.4,4.0,4.0,3.0,0.0
+EMP10674,Research & Development,Research Scientist,38,Male,Married,2,2019-11-03,5.8,81700.0,No,No,5.8,3.0,3.0,12.0,0.0
+EMP10675,Operations,Supply Chain Specialist,27,Female,Single,2,2021-05-05,4.2,53700.0,Yes,Yes,4.2,1.0,3.0,4.0,0.0
+EMP10676,Sales,Sales Representative,32,Female,Married,2,2020-10-01,5.1,44000.0,No,No,5.1,2.0,2.0,4.0,0.0
+EMP10677,Research & Development,Laboratory Technician,28,Male,Married,1,2023-07-08,2.0,30900.0,No,No,2.0,3.0,3.0,7.0,0.0
+EMP10678,Operations,Operations Analyst,39,Female,Married,4,2021-07-15,4.4,64900.0,Yes,No,4.4,4.0,2.0,8.0,0.0
+EMP10679,Marketing,Marketing Specialist,28,Male,Divorced,3,2024-03-04,1.7,46300.0,No,No,1.7,1.0,3.0,13.0,0.0
+EMP10680,Marketing,Content Strategist,31,Male,Single,5,2025-02-19,0.8,47900.0,Yes,No,0.8,3.0,3.0,5.0,1.0
+EMP10681,Sales,Sales Executive,24,Male,Married,2,2022-01-27,3.5,74200.0,No,Yes,3.5,2.0,3.0,2.0,0.0
+EMP10682,Sales,Sales Manager,34,Male,Married,3,2012-09-03,13.1,109100.0,No,No,13.1,4.0,2.0,5.0,1.0
+EMP10683,Finance,Finance Manager,37,Female,Married,3,2024-07-31,1.3,115800.0,No,No,1.3,4.0,2.0,5.0,0.0
+EMP10684,Operations,Operations Manager,19,Female,Divorced,1,2023-09-08,2.2,93400.0,No,No,2.2,3.0,3.0,20.0,0.0
+EMP10685,Research & Development,Research Director,38,Male,Married,4,2021-11-28,3.9,150200.0,Yes,Yes,3.9,2.0,4.0,4.0,0.0
+EMP10686,Research & Development,Research Scientist,35,Male,Divorced,1,2023-02-11,2.7,63600.0,No,No,2.7,1.0,4.0,4.0,0.0
+EMP10687,Sales,Sales Representative,29,Female,Single,5,2019-06-02,6.5,46100.0,Yes,No,6.5,3.0,4.0,25.0,1.0
+EMP10688,Marketing,Marketing Specialist,54,Male,Divorced,4,2020-09-27,5.0,57300.0,Yes,No,5.0,3.0,4.0,4.0,0.0
+EMP10689,Sales,Sales Representative,44,Male,Single,3,2025-09-05,0.2,54500.0,No,No,0.2,2.0,3.0,4.0,0.0
+EMP10690,Research & Development,Research Director,26,Male,Divorced,3,2003-05-26,22.6,174200.0,Yes,Yes,22.6,4.0,3.0,4.0,2.0
+EMP10691,Research & Development,Research Director,43,Female,Married,4,2020-10-25,4.9,144500.0,No,No,4.9,3.0,1.0,2.0,0.0
+EMP10692,Research & Development,Research Director,47,Male,Single,3,2025-08-08,0.0,136400.0,No,No,0.0,4.0,3.0,4.0,1.0
+EMP10693,Sales,Sales Representative,37,Female,Married,4,2022-02-11,3.7,42000.0,Yes,Yes,3.7,2.0,3.0,5.0,2.0
+EMP10694,Sales,Sales Executive,39,Female,Divorced,1,2019-01-31,6.8,54800.0,No,No,6.8,1.0,4.0,6.0,1.0
+EMP10695,Human Resources,HR Manager,39,Male,Single,2,2025-07-02,0.4,76300.0,No,No,0.4,3.0,3.0,6.0,0.0
+EMP10696,Sales,Sales Executive,19,Male,Married,3,2024-02-05,1.5,80600.0,No,Yes,1.5,3.0,3.0,6.0,1.0
+EMP10697,Research & Development,Research Scientist,34,Female,Divorced,3,2018-03-28,7.3,94700.0,No,Yes,7.3,3.0,3.0,5.0,1.0
+EMP10698,Sales,Sales Representative,33,Male,Married,4,2024-10-08,0.8,50800.0,Yes,No,0.8,4.0,3.0,6.0,1.0
+EMP10699,Research & Development,Laboratory Technician,48,Female,Single,2,2025-04-28,0.3,30500.0,No,No,0.3,3.0,3.0,13.0,0.0
+EMP10700,Research & Development,Laboratory Technician,39,Female,Married,4,2020-08-01,5.4,35900.0,No,No,5.4,2.0,4.0,17.0,0.0
+EMP10701,Sales,Sales Representative,33,Female,Married,3,2019-05-06,6.3,57900.0,Yes,No,6.3,4.0,2.0,5.0,1.0
+EMP10702,Research & Development,Laboratory Technician,35,Female,Divorced,3,2025-05-19,0.6,42300.0,No,No,0.6,3.0,4.0,14.0,0.0
+EMP10703,Sales,Sales Executive,45,Female,Married,3,2019-04-18,6.7,70500.0,Yes,No,6.7,2.0,4.0,4.0,0.0
+EMP10704,Sales,Sales Representative,34,Female,Married,3,2021-11-17,4.1,43100.0,Yes,Yes,4.1,,3.0,8.0,2.0
+EMP10705,Operations,Operations Manager,29,Male,Divorced,2,2023-05-13,2.6,96900.0,No,No,2.6,4.0,3.0,14.0,1.0
+EMP10706,Research & Development,Research Scientist,33,Male,Married,3,2019-08-27,6.2,72800.0,No,No,6.2,4.0,3.0,4.0,1.0
+EMP10707,Marketing,Marketing Manager,44,Male,Single,4,2023-10-17,1.9,95200.0,Yes,No,1.9,1.0,3.0,3.0,0.0
+EMP10708,Sales,Sales Executive,40,Female,Single,3,2025-01-19,0.8,56200.0,No,Yes,0.8,3.0,1.0,6.0,0.0
+EMP10709,Finance,Financial Analyst,36,Male,Married,3,2024-06-11,1.2,,No,No,1.2,4.0,4.0,3.0,0.0
+EMP10710,Marketing,Content Strategist,37,Female,Single,4,2023-05-24,2.5,50500.0,Yes,No,2.5,4.0,3.0,4.0,1.0
+EMP10711,Research & Development,Software Engineer,30,Male,Divorced,4,2022-12-05,2.7,96400.0,No,No,2.7,3.0,3.0,3.0,2.0
+EMP10712,Research & Development,Research Director,34,Female,Married,3,2019-12-09,5.7,137300.0,No,Yes,5.7,4.0,3.0,4.0,1.0
+EMP10713,Research & Development,Research Director,30,Male,Single,3,2020-03-11,5.5,145300.0,No,No,5.5,3.0,3.0,3.0,0.0
+EMP10714,Human Resources,Research Director,33,Female,Married,4,2022-10-31,3.0,153700.0,No,No,3.0,2.0,3.0,3.0,0.0
+EMP10715,Operations,Operations Manager,48,Male,Married,3,2020-06-19,5.3,107200.0,No,No,5.3,1.0,3.0,4.0,0.0
+EMP10716,Marketing,Content Strategist,26,Male,Divorced,3,2024-11-18,0.7,56900.0,Yes,Yes,0.7,2.0,3.0,2.0,0.0
+EMP10717,Operations,Operations Analyst,29,Male,Divorced,3,2025-09-16,0.2,57100.0,No,No,0.2,3.0,3.0,9.0,0.0
+EMP10718,Sales,Sales Representative,24,Female,Married,4,2018-06-22,7.2,48300.0,Yes,No,7.2,4.0,4.0,12.0,1.0
+EMP10719,Finance,Accountant,22,Male,Married,1,2025-03-31,0.3,40700.0,No,No,0.3,2.0,4.0,5.0,1.0
+EMP10720,Operations,Operations Analyst,34,Male,Married,5,2024-09-23,1.0,77200.0,Yes,No,1.0,3.0,1.0,5.0,0.0
+EMP10721,Sales,Sales Representative,30,Female,Married,2,2021-07-06,4.2,44900.0,No,Yes,4.2,1.0,2.0,17.0,0.0
+EMP10722,Sales,Sales Representative,51,Female,Single,4,2023-10-13,1.8,49500.0,No,No,1.8,4.0,3.0,15.0,0.0
+EMP10723,Finance,Accountant,33,Female,Single,3,2018-07-16,7.3,73100.0,Yes,Yes,7.3,4.0,3.0,7.0,0.0
+EMP10724,Research & Development,Laboratory Technician,47,Male,Married,3,2024-06-04,1.2,44100.0,No,Yes,1.2,2.0,4.0,5.0,1.0
+EMP10725,Marketing,Marketing Specialist,44,Male,Single,4,2025-09-23,0.0,54000.0,Yes,Yes,0.0,3.0,3.0,3.0,0.0
+EMP10726,Sales,Sales Representative,34,Female,Single,3,2024-07-22,1.3,49500.0,No,No,1.3,2.0,3.0,2.0,1.0
+EMP10727,Marketing,Marketing Specialist,54,Male,Married,3,2022-07-27,3.0,50600.0,No,No,3.0,3.0,3.0,5.0,1.0
+EMP10728,Sales,Sales Representative,38,Female,Single,1,2024-03-14,1.7,28000.0,No,No,1.7,,4.0,7.0,0.0
+EMP10729,Sales,Sales Manager,49,Male,Married,1,2022-12-29,2.7,103500.0,No,No,2.7,3.0,4.0,6.0,0.0
+EMP10730,Sales,Sales Executive,48,Male,Married,3,2018-08-22,7.3,69400.0,No,Yes,7.3,4.0,3.0,4.0,1.0
+EMP10731,Marketing,Marketing Manager,39,Male,Divorced,4,2017-05-01,8.5,98800.0,Yes,No,8.5,3.0,3.0,7.0,0.0
+EMP10732,Finance,Finance Manager,42,Male,Married,2,2024-08-18,1.1,101600.0,No,Yes,1.1,2.0,2.0,14.0,1.0
+EMP10733,Research & Development,Laboratory Technician,41,Male,Single,2,2023-04-26,2.2,32800.0,No,No,2.2,3.0,3.0,26.0,1.0
+EMP10734,Research & Development,Software Engineer,25,Male,Married,3,2022-10-16,2.8,97200.0,No,No,2.8,3.0,2.0,4.0,0.0
+EMP10735,Marketing,Marketing Specialist,36,Female,Divorced,4,2015-03-09,10.4,70500.0,No,No,10.4,3.0,4.0,7.0,1.0
+EMP10736,Research & Development,Research Scientist,45,Male,Divorced,4,2002-07-13,23.0,100200.0,No,No,23.0,2.0,3.0,15.0,0.0
+EMP10737,Marketing,Marketing Specialist,49,Female,Married,2,2024-08-13,0.9,39900.0,No,Yes,0.9,4.0,4.0,4.0,0.0
+EMP10738,Research & Development,Research Director,29,Female,Married,2,2021-02-11,4.5,144800.0,Yes,Yes,4.5,3.0,4.0,4.0,3.0
+EMP10739,Research & Development,Research Director,40,Male,Divorced,5,2024-04-04,1.7,128400.0,Yes,No,1.7,2.0,2.0,7.0,1.0
+EMP10740,Research & Development,Software Engineer,37,Male,Single,3,2025-12-03,0.0,86900.0,No,No,0.0,2.0,3.0,4.0,1.0
+EMP10741,Sales,Sales Executive,34,Female,Married,4,2025-12-27,0.0,78700.0,Yes,No,0.0,4.0,4.0,6.0,1.0
+EMP10742,Finance,Finance Manager,39,Female,Married,4,2023-10-10,2.2,111200.0,Yes,Yes,2.2,2.0,3.0,13.0,0.0
+EMP10743,Research & Development,Research Director,37,Female,Single,4,2023-03-19,2.3,155400.0,Yes,No,2.3,4.0,3.0,8.0,1.0
+EMP10744,Sales,Sales Executive,40,Female,Married,2,2025-06-17,0.1,52300.0,Yes,Yes,0.1,3.0,3.0,13.0,0.0
+EMP10745,Operations,Operations Manager,48,Female,Single,4,2021-09-07,4.1,116200.0,No,No,4.1,3.0,3.0,4.0,1.0
+EMP10746,Research & Development,Research Director,43,Male,Married,4,2024-09-17,1.2,153200.0,No,No,1.2,3.0,3.0,3.0,0.0
+EMP10747,Research & Development,Software Engineer,38,Male,Divorced,3,2022-12-21,2.9,92300.0,No,No,2.9,1.0,3.0,6.0,1.0
+EMP10748,Operations,Operations Manager,52,Female,Single,3,2024-05-16,1.3,88800.0,No,Yes,1.3,2.0,2.0,6.0,1.0
+EMP10749,Human Resources,HR Manager,45,Male,Divorced,3,2024-12-19,0.6,72600.0,No,No,0.6,2.0,1.0,4.0,0.0
+EMP10750,Sales,Sales Representative,35,Female,Single,2,2024-02-26,1.8,40600.0,No,Yes,1.8,4.0,2.0,14.0,0.0
+EMP10751,Operations,Operations Manager,25,Male,Married,3,2024-10-15,0.9,102700.0,No,No,0.9,3.0,2.0,3.0,0.0
+EMP10752,Human Resources,HR Manager,27,Male,Single,3,2023-04-17,2.7,70700.0,No,No,2.7,3.0,3.0,5.0,1.0
+EMP10753,Research & Development,Research Director,44,Female,Divorced,3,2024-10-08,0.8,141000.0,No,Yes,0.8,2.0,1.0,4.0,0.0
+EMP10754,Sales,Sales Manager,30,Male,Married,3,2023-05-20,2.5,103900.0,No,No,2.5,3.0,2.0,14.0,1.0
+EMP10755,Marketing,Content Strategist,26,Male,Married,3,2025-01-27,0.6,58200.0,Yes,No,0.6,2.0,4.0,4.0,0.0
+EMP10756,Human Resources,HR Specialist,29,Male,Divorced,4,2021-10-03,3.9,61500.0,Yes,No,3.9,2.0,4.0,3.0,1.0
+EMP10757,Research & Development,Research Director,29,Female,Married,5,2021-01-01,4.9,140500.0,No,Yes,4.9,2.0,4.0,5.0,1.0
+EMP10758,Operations,Operations Manager,43,Male,Divorced,2,2025-04-21,0.4,98500.0,No,No,0.4,3.0,4.0,3.0,1.0
+EMP10759,Marketing,Content Strategist,34,Female,Married,3,2023-07-17,2.2,53200.0,No,No,2.2,3.0,2.0,4.0,0.0
+EMP10760,Sales,Sales Representative,23,Male,Divorced,2,2025-06-12,0.3,30700.0,No,No,0.3,3.0,2.0,17.0,1.0
+EMP10761,Sales,Sales Executive,36,Female,Married,4,2022-09-22,3.2,71600.0,No,No,3.2,3.0,3.0,1.0,0.0
+EMP10762,Sales,Sales Representative,38,Female,Single,4,2024-06-15,1.1,30700.0,No,No,1.1,4.0,4.0,5.0,0.0
+EMP10763,Finance,Finance Manager,31,Male,Married,5,2023-01-11,2.6,118700.0,No,No,2.6,4.0,4.0,15.0,3.0
+EMP10764,Sales,Sales Representative,46,Male,Single,3,2023-05-05,2.6,44100.0,No,No,2.6,3.0,3.0,16.0,0.0
+EMP10765,Research & Development,Research Scientist,32,Male,Married,5,2016-08-25,9.0,78600.0,No,No,9.0,4.0,2.0,4.0,1.0
+EMP10766,Marketing,Content Strategist,45,Female,Married,2,2022-12-21,2.8,48000.0,Yes,No,2.8,4.0,3.0,3.0,4.0
+EMP10767,Marketing,Content Strategist,41,Male,Married,4,2022-06-12,3.1,51100.0,No,No,3.1,3.0,3.0,25.0,2.0
+EMP10768,Research & Development,Software Engineer,44,Female,Single,2,2024-01-17,1.8,79000.0,No,No,1.8,3.0,3.0,6.0,1.0
+EMP10769,Human Resources,Marketing Specialist,26,Male,Single,4,2015-03-05,10.4,49400.0,No,No,10.4,1.0,4.0,15.0,0.0
+EMP10770,Sales,Sales Representative,36,Male,Married,3,2020-09-04,5.3,35000.0,No,Yes,5.3,4.0,3.0,3.0,0.0
+EMP10771,Marketing,Content Strategist,35,Male,Divorced,4,2024-09-08,1.2,52600.0,No,No,1.2,2.0,4.0,8.0,0.0
+EMP10772,Sales,Sales Executive,23,Male,Married,4,2019-02-24,6.5,72600.0,Yes,Yes,6.5,1.0,3.0,7.0,0.0
+EMP10773,Research & Development,Research Director,45,Male,Married,2,2023-12-19,2.0,147200.0,No,Yes,2.0,3.0,,16.0,0.0
+EMP10774,Human Resources,Marketing Specialist,28,Female,Married,1,2019-09-06,6.2,48400.0,No,No,6.2,4.0,4.0,21.0,1.0
+EMP10775,Sales,Sales Representative,30,Female,Married,4,2019-07-04,6.1,48100.0,Yes,No,6.1,3.0,3.0,2.0,1.0
+EMP10776,Sales,Sales Manager,26,Male,Single,3,2024-12-18,0.7,92000.0,No,No,0.7,4.0,3.0,1.0,1.0
+EMP10777,Finance,Financial Analyst,42,Female,Married,2,2021-08-22,4.2,68500.0,No,No,4.2,4.0,3.0,4.0,1.0
+EMP10778,Finance,Accountant,22,Female,Single,3,2024-05-14,1.2,57200.0,No,No,1.2,3.0,4.0,11.0,1.0
+EMP10779,Research & Development,HR Manager,41,Female,Divorced,3,2024-09-14,1.2,76200.0,No,No,1.2,3.0,2.0,3.0,0.0
+EMP10780,Finance,Accountant,45,Male,Single,1,2024-05-13,1.2,55000.0,Yes,Yes,1.2,3.0,3.0,16.0,0.0
+EMP10781,Research & Development,Research Director,40,Male,Married,3,2021-06-08,4.5,163800.0,No,No,4.5,4.0,3.0,2.0,0.0
+EMP10782,Sales,Sales Manager,42,Male,Single,1,2024-12-04,0.9,83500.0,No,No,0.9,4.0,4.0,7.0,0.0
+EMP10783,Research & Development,Research Scientist,42,Female,Single,3,2025-08-24,0.0,75100.0,No,No,0.0,4.0,4.0,8.0,0.0
+EMP10784,Sales,Sales Representative,27,Male,Married,4,2021-05-31,4.4,50500.0,No,No,4.4,2.0,2.0,3.0,1.0
+EMP10785,Operations,Operations Analyst,48,Male,Single,5,2024-12-16,0.7,73200.0,Yes,No,0.7,2.0,2.0,7.0,1.0
+EMP10786,Research & Development,Research Scientist,31,Male,Single,4,2025-02-16,0.4,77100.0,No,Yes,0.4,1.0,4.0,14.0,0.0
+EMP10787,Research & Development,Research Scientist,35,Male,Married,2,2024-09-07,0.9,64300.0,No,No,0.9,3.0,3.0,5.0,1.0
+EMP10788,Research & Development,Laboratory Technician,33,Female,Single,5,2024-03-12,1.7,36700.0,No,Yes,1.7,4.0,3.0,10.0,0.0
+EMP10789,Operations,Supply Chain Specialist,40,Male,Single,3,2023-04-22,2.3,61600.0,No,Yes,2.3,2.0,1.0,16.0,1.0
+EMP10790,Sales,Sales Manager,31,Male,Divorced,2,2025-07-02,0.2,83600.0,No,No,0.2,2.0,3.0,16.0,1.0
+EMP10791,Research & Development,Research Director,36,Female,Married,5,2013-06-11,12.3,170200.0,No,No,12.3,1.0,3.0,2.0,1.0
+EMP10792,Research & Development,Laboratory Technician,24,Female,Divorced,4,2021-07-28,4.4,50700.0,No,Yes,4.4,3.0,3.0,4.0,1.0
+EMP10793,Human Resources,HR Specialist,46,Female,Divorced,4,2024-07-16,1.4,53400.0,No,No,1.4,2.0,3.0,9.0,0.0
+EMP10794,Sales,Sales Representative,42,Female,Married,4,2024-03-27,1.3,36100.0,Yes,Yes,1.3,3.0,4.0,6.0,0.0
+EMP10795,Marketing,Content Strategist,33,Female,Single,3,2025-08-13,0.3,55800.0,No,No,0.3,4.0,2.0,2.0,0.0
+EMP10796,Operations,Supply Chain Specialist,31,Male,Married,3,2022-04-17,3.4,71000.0,No,No,3.4,3.0,2.0,5.0,0.0
+EMP10797,Research & Development,Research Scientist,41,Male,Divorced,4,2025-04-10,0.6,72300.0,No,Yes,0.6,3.0,4.0,6.0,0.0
+EMP10798,Finance,Finance Manager,29,Female,Married,3,2024-10-30,0.7,99900.0,No,Yes,0.7,3.0,4.0,14.0,1.0
+EMP10799,Operations,Operations Analyst,37,Female,Married,3,2019-01-05,6.9,65500.0,No,No,6.9,3.0,3.0,8.0,2.0
+EMP10800,Finance,Financial Analyst,46,Female,Single,4,2024-09-01,1.0,75900.0,No,No,1.0,2.0,3.0,15.0,1.0
+EMP10801,Sales,Sales Executive,28,Male,Divorced,4,2023-12-15,1.7,65800.0,Yes,No,1.7,4.0,3.0,12.0,0.0
+EMP10802,Research & Development,Laboratory Technician,39,Male,Married,3,2018-06-07,7.2,53800.0,No,No,7.2,3.0,3.0,3.0,0.0
+EMP10803,Human Resources,HR Manager,38,Male,Divorced,4,2022-03-06,3.8,100800.0,No,No,3.8,2.0,2.0,7.0,1.0
+EMP10804,Research & Development,Research Director,35,Male,Single,4,2024-04-29,1.5,147400.0,No,No,1.5,2.0,3.0,4.0,0.0
+EMP10805,Finance,Financial Analyst,31,Male,Single,4,2021-09-26,4.0,73200.0,No,No,4.0,2.0,2.0,5.0,0.0
+EMP10806,Operations,Supply Chain Specialist,46,Female,Single,3,2025-09-04,0.3,57900.0,No,No,0.3,4.0,4.0,6.0,1.0
+EMP10807,Operations,Operations Analyst,30,Male,Married,3,2020-11-26,4.7,73100.0,No,No,4.7,3.0,3.0,11.0,0.0
+EMP10808,Research & Development,Laboratory Technician,19,Male,Single,3,2023-05-29,2.3,42000.0,Yes,Yes,2.3,3.0,3.0,17.0,0.0
+EMP10809,Sales,Sales Representative,41,Male,Single,2,2019-08-15,5.9,50000.0,No,Yes,5.9,2.0,1.0,7.0,1.0
+EMP10810,Operations,Operations Manager,25,Female,Divorced,3,2015-01-09,10.8,110600.0,No,No,10.8,4.0,2.0,18.0,0.0
+EMP10811,Marketing,Marketing Specialist,42,Male,Single,3,2016-08-16,9.1,55900.0,No,No,9.1,4.0,3.0,5.0,0.0
+EMP10812,Sales,Sales Representative,48,Male,Divorced,3,2017-08-05,8.4,55800.0,Yes,No,8.4,3.0,4.0,11.0,0.0
+EMP10813,Operations,Operations Analyst,41,Male,Married,5,2023-01-28,2.5,56300.0,No,Yes,2.5,3.0,3.0,7.0,0.0
+EMP10814,Marketing,Content Strategist,45,Male,Divorced,2,2024-02-01,1.6,43700.0,No,No,1.6,,3.0,3.0,1.0
+EMP10815,Research & Development,Research Scientist,54,Female,Married,4,2023-10-16,2.2,86800.0,Yes,No,2.2,4.0,2.0,6.0,1.0
+EMP10816,Research & Development,Research Director,44,Female,Divorced,4,2021-09-28,4.1,154900.0,No,No,4.1,3.0,3.0,3.0,0.0
+EMP10817,Research & Development,Research Scientist,38,Male,Divorced,2,2018-05-01,7.5,75800.0,Yes,No,7.5,1.0,2.0,4.0,0.0
+EMP10818,Sales,Sales Manager,50,Male,Single,5,2024-11-08,0.8,115600.0,No,No,0.8,4.0,2.0,15.0,1.0
+EMP10819,Research & Development,Laboratory Technician,51,Female,Single,3,2017-02-17,8.8,38100.0,No,No,8.8,2.0,4.0,11.0,1.0
+EMP10820,Marketing,Content Strategist,51,Male,Single,3,2025-05-17,0.4,48800.0,No,No,0.4,1.0,4.0,5.0,0.0
+EMP10821,Sales,Sales Representative,31,Male,Married,4,2012-02-28,13.5,63400.0,No,No,13.5,4.0,3.0,13.0,0.0
+EMP10822,Research & Development,Laboratory Technician,23,Male,Divorced,3,2018-07-12,7.4,28000.0,Yes,No,7.4,3.0,4.0,5.0,0.0
+EMP10823,Research & Development,Research Director,31,Female,Married,4,2024-05-31,1.1,143100.0,No,No,1.1,4.0,4.0,7.0,0.0
+EMP10824,Research & Development,Research Scientist,42,Male,Married,1,2025-02-25,0.4,57500.0,No,No,0.4,3.0,2.0,9.0,0.0
+EMP10825,Operations,Operations Analyst,37,Male,Single,4,2025-03-01,0.4,52700.0,No,Yes,0.4,4.0,4.0,11.0,0.0
+EMP10826,Research & Development,Software Engineer,34,Female,Divorced,3,2024-08-17,1.2,84300.0,No,No,1.2,3.0,3.0,5.0,1.0
+EMP10827,Research & Development,Research Scientist,41,Male,Divorced,4,2022-04-26,3.3,64400.0,No,No,3.3,4.0,4.0,7.0,0.0
+EMP10828,Finance,Financial Analyst,22,Male,Single,3,2020-03-21,5.7,68400.0,Yes,No,5.7,2.0,3.0,3.0,0.0
+EMP10829,Research & Development,Research Scientist,37,Female,Married,4,2017-12-25,8.0,70200.0,Yes,No,8.0,1.0,3.0,5.0,1.0
+EMP10830,Sales,Sales Representative,46,Male,Single,4,2022-03-23,3.4,50100.0,Yes,No,3.4,3.0,3.0,13.0,3.0
+EMP10831,Research & Development,Software Engineer,40,Female,Married,3,2025-07-09,0.0,85800.0,No,No,0.0,4.0,3.0,7.0,1.0
+EMP10832,Sales,Sales Executive,42,Male,Married,4,2025-02-10,0.4,65700.0,No,Yes,0.4,2.0,4.0,17.0,0.0
+EMP10833,Sales,Sales Representative,50,Male,Single,3,2025-03-29,0.4,50500.0,No,No,0.4,3.0,2.0,6.0,1.0
+EMP10834,Research & Development,Laboratory Technician,35,Male,Married,4,2025-10-16,0.1,38800.0,No,Yes,0.1,2.0,3.0,17.0,1.0
+EMP10835,Research & Development,Software Engineer,30,Male,Married,3,2023-07-15,2.4,87700.0,No,Yes,2.4,1.0,1.0,14.0,0.0
+EMP10836,Operations,Operations Manager,46,Male,Married,4,2025-05-28,0.2,88000.0,No,No,0.2,3.0,3.0,3.0,1.0
+EMP10837,Research & Development,Research Director,46,Female,Married,4,2024-01-10,1.5,126400.0,Yes,No,1.5,4.0,3.0,16.0,0.0
+EMP10838,Research & Development,Research Director,41,Male,Single,3,2025-04-13,0.7,139700.0,No,No,0.7,2.0,1.0,1.0,0.0
+EMP10839,Human Resources,HR Manager,34,Male,Married,3,2022-03-31,3.6,80100.0,Yes,No,3.6,3.0,3.0,2.0,0.0
+EMP10840,Sales,Sales Manager,36,Male,Married,3,2023-07-04,2.2,111300.0,No,No,2.2,4.0,3.0,5.0,1.0
+EMP10841,Finance,Financial Analyst,24,Female,Married,4,2023-04-02,2.4,79200.0,No,No,2.4,3.0,2.0,26.0,0.0
+EMP10842,Sales,Sales Executive,46,Male,Single,3,2023-12-31,2.0,64100.0,Yes,No,2.0,3.0,3.0,14.0,0.0
+EMP10843,Operations,Operations Manager,45,Male,Married,3,2015-01-31,10.9,106200.0,No,Yes,10.9,2.0,4.0,4.0,0.0
+EMP10844,Sales,Sales Executive,24,Male,Divorced,4,2024-12-14,0.8,76200.0,Yes,No,0.8,3.0,2.0,9.0,1.0
+EMP10845,Research & Development,Laboratory Technician,43,Male,Single,3,2023-03-09,2.5,45100.0,No,No,2.5,3.0,3.0,9.0,1.0
+EMP10846,Sales,Sales Representative,39,Male,Married,4,2020-11-18,4.7,64000.0,No,Yes,4.7,3.0,1.0,2.0,0.0
+EMP10847,Operations,Operations Analyst,26,Female,Single,3,2022-10-27,2.8,55000.0,No,No,2.8,4.0,2.0,6.0,1.0
+EMP10848,Research & Development,Research Director,25,Male,Married,2,2016-07-15,9.3,156000.0,No,No,9.3,3.0,3.0,8.0,0.0
+EMP10849,Research & Development,Software Engineer,39,Male,Single,4,2024-04-10,1.7,86700.0,No,No,1.7,1.0,3.0,7.0,0.0
+EMP10850,Sales,Sales Executive,32,Male,Married,2,2023-06-01,2.2,66200.0,No,No,2.2,4.0,3.0,16.0,0.0
+EMP10851,Finance,Financial Analyst,52,Female,Married,3,2025-03-29,0.5,,Yes,Yes,0.5,3.0,2.0,5.0,0.0
+EMP10852,Research & Development,Sales Representative,44,Male,Married,4,2022-05-14,3.3,47800.0,Yes,Yes,3.3,4.0,3.0,14.0,1.0
+EMP10853,Operations,Operations Manager,40,Male,Married,3,2024-07-19,1.2,95100.0,Yes,No,1.2,3.0,4.0,7.0,0.0
+EMP10854,Sales,Sales Representative,40,Male,Married,5,2025-02-14,0.6,53500.0,No,Yes,0.6,,2.0,18.0,1.0
+EMP10855,Sales,Sales Representative,47,Male,Married,5,2022-12-09,2.8,51900.0,No,No,2.8,3.0,1.0,3.0,0.0
+EMP10856,Sales,Sales Manager,43,Male,Single,3,2023-03-27,2.7,78400.0,No,No,2.7,3.0,2.0,2.0,0.0
+EMP10857,Research & Development,Research Director,40,Male,Single,1,2025-08-06,0.3,133700.0,No,No,0.3,2.0,3.0,3.0,0.0
+EMP10858,Research & Development,Research Director,27,Male,Divorced,4,2021-07-21,4.2,159800.0,Yes,No,4.2,3.0,2.0,16.0,0.0
+EMP10859,Sales,Sales Representative,60,Male,Single,3,2022-03-06,3.4,45400.0,Yes,No,3.4,3.0,3.0,8.0,0.0
+EMP10860,Marketing,Marketing Manager,26,Male,Married,2,2024-11-27,0.7,97800.0,No,No,0.7,3.0,2.0,8.0,0.0
+EMP10861,Research & Development,Software Engineer,33,Male,Divorced,4,2023-05-09,2.2,89700.0,Yes,No,2.2,2.0,2.0,5.0,0.0
+EMP10862,Research & Development,Software Engineer,21,Male,Single,1,2021-03-18,4.5,71800.0,No,No,4.5,3.0,1.0,4.0,0.0
+EMP10863,Research & Development,Laboratory Technician,40,Female,Married,4,2022-12-24,2.6,40700.0,No,Yes,2.6,2.0,3.0,4.0,0.0
+EMP10864,Research & Development,Research Director,37,Female,Married,2,2023-12-30,1.8,134700.0,No,No,1.8,3.0,2.0,3.0,0.0
+EMP10865,Research & Development,Laboratory Technician,42,Female,Divorced,2,2024-06-03,1.4,34800.0,No,Yes,1.4,2.0,3.0,6.0,0.0
+EMP10866,Sales,Sales Executive,20,Female,Divorced,2,2022-05-16,3.3,56500.0,No,No,3.3,1.0,3.0,10.0,3.0
+EMP10867,Sales,Sales Executive,46,Female,Married,5,2015-09-24,9.8,82700.0,No,No,9.8,2.0,3.0,10.0,1.0
+EMP10868,Marketing,Marketing Manager,28,Female,Single,4,2021-10-20,3.9,93100.0,Yes,No,3.9,2.0,3.0,14.0,0.0
+EMP10869,Operations,Operations Analyst,34,Male,Married,4,2025-04-05,0.3,71700.0,No,No,0.3,3.0,3.0,4.0,1.0
+EMP10870,Research & Development,Research Scientist,44,Female,Married,3,2023-10-03,2.2,65000.0,Yes,No,2.2,4.0,3.0,5.0,0.0
+EMP10871,Sales,Sales Manager,38,Male,Married,3,2018-02-10,7.8,106300.0,Yes,No,7.8,3.0,4.0,3.0,0.0
+EMP10872,Human Resources,HR Manager,38,Male,Single,3,2025-08-27,0.3,81600.0,No,No,0.3,3.0,3.0,5.0,0.0
+EMP10873,Research & Development,Laboratory Technician,43,Female,Single,3,2009-11-14,15.7,63000.0,No,No,15.7,4.0,2.0,6.0,2.0
+EMP10874,Sales,Sales Representative,39,Male,Married,3,2015-03-03,10.4,51600.0,Yes,No,10.4,4.0,3.0,4.0,1.0
+EMP10875,Sales,Sales Manager,32,Male,Married,4,2025-05-09,0.3,100100.0,Yes,Yes,0.3,4.0,3.0,14.0,1.0
+EMP10876,Finance,Financial Analyst,34,Female,Single,3,2016-02-29,9.5,82200.0,Yes,Yes,9.5,1.0,3.0,15.0,0.0
+EMP10877,Human Resources,HR Specialist,37,Male,Married,5,2024-03-04,1.6,42700.0,No,Yes,1.6,3.0,1.0,14.0,0.0
+EMP10878,Sales,Sales Representative,27,Male,Divorced,2,2019-05-23,6.5,44200.0,No,No,6.5,4.0,3.0,4.0,1.0
+EMP10879,Sales,Sales Executive,44,Female,Married,5,2023-11-18,1.9,73000.0,Yes,Yes,1.9,4.0,4.0,5.0,1.0
+EMP10880,Sales,Sales Manager,38,Female,Single,1,2023-12-06,2.0,92100.0,No,No,2.0,3.0,3.0,14.0,1.0
+EMP10881,Finance,Accountant,36,Male,Single,3,2022-05-17,3.5,59800.0,No,No,3.5,1.0,4.0,2.0,0.0
+EMP10882,Sales,Sales Representative,46,Male,Single,3,2020-08-13,5.2,51700.0,No,Yes,5.2,4.0,3.0,4.0,0.0
+EMP10883,Sales,Sales Manager,34,Male,Divorced,3,2025-06-29,0.1,110600.0,No,No,0.1,3.0,2.0,2.0,0.0
+EMP10884,Marketing,Content Strategist,34,Female,Married,3,2022-06-18,3.1,49000.0,No,No,3.1,3.0,3.0,5.0,0.0
+EMP10885,Sales,Sales Representative,31,Male,Married,3,2024-11-01,0.7,45900.0,No,No,0.7,3.0,3.0,10.0,1.0
+EMP10886,Human Resources,HR Manager,39,Male,Married,3,2024-03-09,1.5,90200.0,No,No,1.5,3.0,3.0,1.0,0.0
+EMP10887,Sales,Sales Manager,38,Male,Married,4,2024-03-01,1.5,85400.0,Yes,Yes,1.5,2.0,3.0,4.0,0.0
+EMP10888,Sales,Sales Manager,30,Male,Divorced,4,2023-10-05,2.2,102800.0,No,No,2.2,2.0,3.0,2.0,0.0
+EMP10889,Sales,Sales Manager,34,Female,Married,4,2024-04-05,1.4,86200.0,No,No,1.4,4.0,1.0,4.0,0.0
+EMP10890,Finance,Financial Analyst,30,Male,Single,3,2025-07-25,0.4,86000.0,Yes,No,0.4,3.0,3.0,2.0,1.0
+EMP10891,Marketing,Marketing Manager,29,Female,Single,4,2025-04-18,0.6,95900.0,Yes,No,0.6,3.0,3.0,3.0,0.0
+EMP10892,Marketing,Marketing Manager,20,Male,Married,3,2025-08-10,0.1,91200.0,Yes,Yes,0.1,4.0,4.0,18.0,1.0
+EMP10893,Research & Development,Software Engineer,33,Female,Divorced,3,2023-10-09,2.2,72700.0,No,No,2.2,3.0,3.0,5.0,1.0
+EMP10894,Finance,Finance Manager,20,Female,Single,3,2014-12-11,10.8,113900.0,Yes,No,10.8,2.0,4.0,2.0,0.0
+EMP10895,Sales,Sales Executive,31,Male,Divorced,3,2025-06-14,0.4,61500.0,No,No,0.4,3.0,3.0,4.0,1.0
+EMP10896,Sales,Sales Executive,30,Male,Married,2,2015-06-12,10.2,88400.0,No,Yes,10.2,1.0,2.0,3.0,0.0
+EMP10897,Operations,Operations Manager,45,Male,Single,3,2021-04-19,4.6,103400.0,No,Yes,4.6,2.0,3.0,7.0,1.0
+EMP10898,Sales,Sales Executive,26,Female,Single,2,2022-02-26,3.6,53100.0,No,No,3.6,3.0,3.0,10.0,0.0
+EMP10899,Sales,Sales Representative,29,Male,Single,4,2022-05-15,3.6,53100.0,No,Yes,3.6,4.0,4.0,17.0,1.0
+EMP10900,Sales,Sales Executive,32,Female,Married,4,2025-07-07,0.3,56300.0,Yes,Yes,0.3,4.0,3.0,6.0,0.0
+EMP10901,Sales,Sales Manager,30,Female,Single,5,2025-03-09,0.4,88400.0,No,Yes,0.4,1.0,4.0,1.0,1.0
+EMP10902,Sales,Sales Manager,48,Female,Married,4,2023-01-11,2.5,104600.0,Yes,No,2.5,3.0,4.0,4.0,0.0
+EMP10903,Research & Development,Laboratory Technician,25,Female,Married,2,2021-07-17,4.2,46000.0,No,Yes,4.2,1.0,3.0,4.0,1.0
+EMP10904,Research & Development,Research Scientist,32,Male,Married,4,2022-06-08,3.1,82400.0,No,No,3.1,3.0,3.0,8.0,0.0
+EMP10905,Operations,Operations Analyst,38,Male,Single,4,2019-09-05,6.3,83600.0,No,No,6.3,2.0,3.0,8.0,0.0
+EMP10906,Marketing,Content Strategist,43,Male,Married,3,2025-05-19,0.3,53300.0,No,No,0.3,4.0,3.0,14.0,1.0
+EMP10907,Research & Development,Research Director,32,Female,Married,3,2021-09-27,4.1,146300.0,Yes,No,4.1,1.0,3.0,13.0,0.0
+EMP10908,Sales,Sales Executive,19,Female,Married,5,2023-03-17,2.7,64500.0,No,No,2.7,1.0,3.0,6.0,1.0
+EMP10909,Research & Development,Research Scientist,34,Female,Divorced,3,2023-12-05,1.7,80900.0,No,No,1.7,3.0,3.0,2.0,0.0
+EMP10910,Research & Development,Software Engineer,48,Male,Single,5,2024-02-25,1.5,79600.0,Yes,Yes,1.5,2.0,1.0,2.0,1.0
+EMP10911,Sales,Sales Executive,38,Male,Divorced,2,2022-06-07,3.4,82200.0,No,No,3.4,4.0,3.0,4.0,0.0
+EMP10912,Human Resources,HR Specialist,38,Female,Married,2,2017-10-28,7.8,61300.0,No,No,7.8,4.0,4.0,4.0,0.0
+EMP10913,Research & Development,Research Scientist,26,Male,Married,3,2023-08-04,2.4,97200.0,No,Yes,2.4,1.0,3.0,9.0,1.0
+EMP10914,Research & Development,Research Scientist,25,Male,Married,3,2019-09-11,6.1,82400.0,No,No,6.1,3.0,3.0,5.0,2.0
+EMP10915,Research & Development,Laboratory Technician,36,Female,Married,4,2024-02-08,1.8,50500.0,Yes,No,1.8,4.0,3.0,17.0,1.0
+EMP10916,Sales,Sales Executive,23,Male,Single,5,2025-03-16,0.4,69300.0,No,Yes,0.4,4.0,4.0,5.0,0.0
+EMP10917,Operations,Supply Chain Specialist,43,Male,Married,3,2025-05-23,0.2,53900.0,No,No,0.2,4.0,3.0,2.0,1.0
+EMP10918,Marketing,Marketing Manager,28,Male,Married,1,2025-05-14,0.2,73800.0,Yes,No,0.2,2.0,4.0,7.0,1.0
+EMP10919,Sales,Sales Executive,35,Male,Married,4,2023-11-19,1.7,58500.0,No,No,1.7,2.0,4.0,3.0,1.0
+EMP10920,Marketing,Content Strategist,19,Female,Married,4,2024-07-27,1.4,56200.0,Yes,No,1.4,2.0,4.0,9.0,1.0
+EMP10921,Research & Development,Laboratory Technician,32,Male,Divorced,2,2021-06-07,4.4,39900.0,No,Yes,4.4,2.0,2.0,6.0,1.0
+EMP10922,Operations,Supply Chain Specialist,25,Male,Married,3,2021-03-05,4.8,51200.0,Yes,No,4.8,4.0,3.0,4.0,1.0
+EMP10923,Marketing,Marketing Specialist,19,Male,Single,4,2025-08-12,0.2,48100.0,No,No,0.2,2.0,4.0,5.0,1.0
+EMP10924,Research & Development,Research Scientist,40,Female,Married,4,2024-10-28,0.9,76300.0,No,No,0.9,3.0,4.0,3.0,1.0
+EMP10925,Sales,Sales Executive,50,Male,Married,3,2024-10-25,1.1,57600.0,No,No,1.1,2.0,4.0,3.0,0.0
+EMP10926,Sales,Sales Executive,46,Male,Married,3,2023-03-07,2.8,71200.0,Yes,No,2.8,4.0,3.0,6.0,0.0
+EMP10927,Research & Development,Laboratory Technician,42,Male,Married,5,2025-03-17,0.5,36100.0,No,No,0.5,1.0,3.0,2.0,1.0
+EMP10928,Human Resources,HR Manager,32,Male,Divorced,4,2025-05-10,0.5,83600.0,No,No,0.5,2.0,2.0,7.0,0.0
+EMP10929,Sales,Sales Representative,43,Male,Single,3,2015-09-08,10.1,44900.0,Yes,Yes,10.1,3.0,4.0,9.0,0.0
+EMP10930,Sales,Sales Manager,47,Female,Married,3,2020-01-26,5.7,92700.0,No,No,5.7,1.0,3.0,4.0,0.0
+EMP10931,Marketing,Marketing Specialist,37,Female,Divorced,4,2025-01-29,0.7,36900.0,No,No,0.7,3.0,2.0,5.0,0.0
+EMP10932,Operations,Supply Chain Specialist,25,Male,Divorced,3,2024-02-09,1.8,54900.0,No,Yes,1.8,3.0,3.0,1.0,1.0
+EMP10933,Research & Development,Laboratory Technician,31,Male,Married,2,2024-04-27,1.5,48400.0,Yes,Yes,1.5,4.0,3.0,18.0,0.0
+EMP10934,Sales,Sales Executive,51,Female,Divorced,3,2020-04-30,5.5,82800.0,No,No,5.5,3.0,3.0,2.0,0.0
+EMP10935,Sales,Sales Executive,35,Male,Single,3,2023-06-17,2.5,70600.0,Yes,No,2.5,3.0,2.0,5.0,1.0
+EMP10936,Sales,Sales Representative,19,Female,Divorced,4,2025-05-22,0.5,29600.0,No,Yes,0.5,4.0,3.0,5.0,1.0
+EMP10937,Operations,Operations Manager,22,Male,Married,2,2020-12-22,4.7,101400.0,Yes,Yes,4.7,4.0,2.0,15.0,0.0
+EMP10938,Sales,Sales Representative,32,Female,Single,4,2023-11-15,1.8,49000.0,No,No,1.8,3.0,3.0,12.0,0.0
+EMP10939,Research & Development,Laboratory Technician,45,Female,Single,3,2024-07-10,1.1,36100.0,No,No,1.1,3.0,4.0,2.0,0.0
+EMP10940,Sales,Sales Representative,33,Female,Married,1,2024-03-10,1.6,47600.0,Yes,No,1.6,3.0,3.0,2.0,0.0
+EMP10941,Research & Development,Research Scientist,45,Female,Single,2,2023-07-12,2.4,76800.0,No,No,2.4,3.0,3.0,6.0,0.0
+EMP10942,Human Resources,HR Manager,31,Male,Married,5,2024-05-25,1.5,101500.0,No,No,1.5,4.0,4.0,7.0,0.0
+EMP10943,Marketing,Marketing Specialist,19,Female,Single,4,2024-09-23,1.0,45000.0,Yes,Yes,1.0,3.0,3.0,14.0,0.0
+EMP10944,Sales,Sales Executive,31,Male,Single,3,2024-03-04,1.8,56500.0,No,Yes,1.8,2.0,4.0,4.0,0.0
+EMP10945,Sales,Sales Representative,39,Male,Married,4,2025-08-03,0.1,35800.0,No,Yes,0.1,1.0,4.0,6.0,1.0
+EMP10946,Sales,Sales Representative,38,Female,Married,4,2020-06-26,5.2,49000.0,No,No,5.2,1.0,3.0,5.0,1.0
+EMP10947,Operations,Operations Analyst,24,Female,Married,5,2024-11-04,0.7,77500.0,No,No,0.7,2.0,3.0,6.0,0.0
+EMP10948,Marketing,Marketing Manager,32,Female,Married,3,2025-06-10,0.2,83300.0,No,Yes,0.2,2.0,3.0,4.0,1.0
+EMP10949,Research & Development,Laboratory Technician,60,Male,Divorced,4,2022-02-17,3.7,40600.0,No,No,3.7,3.0,4.0,6.0,0.0
+EMP10950,Human Resources,HR Manager,24,Female,Married,2,2020-04-28,5.2,84600.0,No,No,5.2,2.0,2.0,7.0,0.0
+EMP10951,Finance,Accountant,41,Female,Married,3,2019-11-18,5.9,68800.0,No,Yes,5.9,3.0,3.0,4.0,1.0
+EMP10952,Sales,Sales Executive,19,Male,Married,5,2023-03-03,2.4,56000.0,No,No,2.4,2.0,4.0,3.0,0.0
+EMP10953,Operations,Supply Chain Specialist,43,Male,Single,3,2025-03-13,0.8,63300.0,No,No,0.8,2.0,4.0,5.0,0.0
+EMP10954,Research & Development,Laboratory Technician,27,Male,Single,3,2021-03-10,4.7,38400.0,No,No,4.7,3.0,3.0,4.0,0.0
+EMP10955,Research & Development,Software Engineer,39,Male,Married,2,2021-09-10,4.2,86200.0,No,No,4.2,4.0,3.0,4.0,0.0
+EMP10956,Research & Development,Software Engineer,24,Female,Divorced,4,2024-11-02,1.0,100500.0,Yes,No,1.0,3.0,3.0,7.0,1.0
+EMP10957,Sales,Sales Manager,38,Female,Single,4,2017-07-03,8.2,106100.0,Yes,No,8.2,3.0,3.0,9.0,0.0
+EMP10958,Sales,Sales Representative,27,Female,Single,3,2025-02-15,0.4,30200.0,No,No,0.4,3.0,4.0,0.0,0.0
+EMP10959,Finance,Accountant,29,Female,Single,5,2011-09-14,14.2,66200.0,Yes,No,14.2,2.0,2.0,2.0,0.0
+EMP10960,Sales,Sales Representative,39,Male,Divorced,1,2018-12-12,6.9,44000.0,No,Yes,6.9,3.0,3.0,14.0,0.0
+EMP10961,Human Resources,HR Specialist,32,Female,Married,3,2021-10-13,4.1,50200.0,Yes,No,4.1,2.0,4.0,4.0,3.0
+EMP10962,Sales,Sales Manager,39,Male,Single,5,2016-02-04,9.8,113200.0,Yes,Yes,9.8,3.0,3.0,3.0,3.0
+EMP10963,Research & Development,Research Director,34,Female,Married,3,2021-03-07,4.5,142200.0,Yes,No,4.5,3.0,4.0,2.0,2.0
+EMP10964,Sales,Sales Executive,36,Male,Married,3,2024-11-23,0.7,75800.0,No,Yes,0.7,3.0,3.0,8.0,0.0
+EMP10965,Research & Development,Software Engineer,40,Female,Married,3,2023-08-24,2.0,87600.0,Yes,No,2.0,2.0,4.0,8.0,1.0
+EMP10966,Finance,Accountant,32,Male,Single,4,2025-04-28,0.3,44300.0,No,No,0.3,4.0,4.0,3.0,1.0
+EMP10967,Sales,Sales Executive,27,Male,Divorced,2,2024-03-28,1.7,70600.0,No,No,1.7,2.0,3.0,15.0,0.0
+EMP10968,Research & Development,Software Engineer,31,Female,Single,5,2021-03-03,4.7,111900.0,No,No,4.7,2.0,4.0,6.0,0.0
+EMP10969,Research & Development,Laboratory Technician,46,Male,Married,4,2024-01-24,1.7,44300.0,No,No,1.7,3.0,4.0,14.0,0.0
+EMP10970,Finance,Accountant,37,Female,Single,2,2024-07-19,1.4,55500.0,No,No,1.4,3.0,4.0,4.0,0.0
+EMP10971,Operations,Operations Manager,28,Male,Married,4,2022-05-21,3.2,92600.0,No,No,3.2,2.0,3.0,4.0,1.0
+EMP10972,Finance,Finance Manager,39,Female,Married,3,2018-06-12,7.2,111700.0,No,No,7.2,3.0,3.0,6.0,0.0
+EMP10973,Sales,Sales Manager,40,Male,Married,3,2025-06-17,0.2,99300.0,No,No,0.2,4.0,3.0,6.0,0.0
+EMP10974,Sales,Sales Executive,40,Male,Single,4,2024-03-09,1.7,79100.0,No,Yes,1.7,2.0,3.0,5.0,1.0
+EMP10975,Sales,Sales Manager,27,Male,Married,5,2024-12-03,0.6,105300.0,No,No,0.6,3.0,3.0,2.0,1.0
+EMP10976,Research & Development,Laboratory Technician,29,Male,Single,2,2021-09-28,4.2,54600.0,No,Yes,4.2,2.0,3.0,1.0,0.0
+EMP10977,Sales,Sales Representative,29,Male,Married,3,2025-07-18,0.4,43300.0,No,No,0.4,3.0,3.0,15.0,1.0
+EMP10978,Research & Development,Research Director,32,Male,Divorced,3,2021-09-18,3.8,135600.0,No,Yes,3.8,1.0,3.0,2.0,0.0
+EMP10979,Research & Development,Research Scientist,40,Male,Married,3,2024-05-30,1.2,64700.0,Yes,No,1.2,4.0,4.0,7.0,1.0
+EMP10980,Research & Development,Research Scientist,38,Male,Married,3,2025-01-16,0.8,82800.0,No,No,0.8,3.0,4.0,7.0,0.0
+EMP10981,Marketing,Marketing Manager,39,Male,Married,2,2016-05-03,9.6,104600.0,No,No,9.6,4.0,3.0,13.0,2.0
+EMP10982,Sales,Sales Representative,48,Female,Married,4,2025-09-28,0.1,32000.0,No,Yes,0.1,2.0,3.0,20.0,1.0
+EMP10983,Sales,Sales Executive,42,Male,Divorced,3,2023-10-04,2.0,65700.0,No,No,2.0,4.0,4.0,8.0,0.0
+EMP10984,Finance,Accountant,34,Male,Single,2,2025-10-12,0.1,50700.0,No,No,0.1,4.0,2.0,6.0,1.0
+EMP10985,Research & Development,Laboratory Technician,25,Female,Married,4,2023-04-05,2.3,37700.0,No,Yes,2.3,3.0,1.0,2.0,4.0
+EMP10986,Finance,Financial Analyst,29,Male,Married,4,2023-05-07,2.4,62600.0,No,No,2.4,4.0,4.0,5.0,1.0
+EMP10987,Research & Development,Software Engineer,33,Female,Married,3,2024-04-21,1.4,80500.0,No,Yes,1.4,2.0,2.0,9.0,0.0
+EMP10988,Sales,Sales Representative,43,Male,Single,3,2025-04-30,0.5,35000.0,No,No,0.5,3.0,4.0,5.0,1.0
+EMP10989,Marketing,Content Strategist,35,Male,Married,4,2024-01-28,1.7,43900.0,No,No,1.7,3.0,4.0,16.0,1.0
+EMP10990,Marketing,Marketing Specialist,30,Male,Divorced,3,2021-11-23,3.9,63300.0,No,No,3.9,3.0,3.0,21.0,1.0
+EMP10991,Finance,Finance Manager,29,Female,Divorced,3,2020-08-19,5.3,113600.0,Yes,No,5.3,4.0,,3.0,2.0
+EMP10992,Sales,Sales Manager,35,Female,Married,4,2023-03-02,2.6,97400.0,Yes,No,2.6,2.0,3.0,7.0,0.0
+EMP10993,Research & Development,Laboratory Technician,44,Male,Married,1,2022-06-21,3.1,28000.0,No,Yes,3.1,2.0,4.0,6.0,1.0
+EMP10994,Research & Development,Research Director,50,Male,Divorced,2,2025-03-03,0.8,135600.0,No,No,0.8,2.0,4.0,11.0,1.0
+EMP10995,Sales,Sales Manager,34,Female,Single,1,2024-07-10,1.2,94600.0,No,No,1.2,4.0,2.0,15.0,0.0
+EMP10996,Operations,Operations Analyst,35,Male,Single,2,2025-04-12,0.6,49800.0,Yes,No,0.6,4.0,3.0,8.0,0.0
+EMP10997,Sales,Sales Manager,25,Male,Married,2,2024-08-26,1.0,84000.0,No,No,1.0,3.0,3.0,4.0,0.0
+EMP10998,Operations,Operations Manager,53,Female,Divorced,5,2025-01-06,0.9,98100.0,No,Yes,0.9,3.0,1.0,6.0,1.0
+EMP10999,Research & Development,Research Director,23,Female,Divorced,3,2023-04-04,2.6,145800.0,Yes,No,2.6,3.0,4.0,13.0,1.0
+EMP11000,Sales,Sales Manager,46,Male,Married,2,2022-10-18,2.9,79500.0,Yes,No,2.9,3.0,3.0,6.0,1.0
+EMP11001,Research & Development,Research Scientist,32,Female,Single,3,2015-08-06,10.1,95000.0,Yes,No,10.1,2.0,3.0,8.0,0.0
+EMP11002,Marketing,Content Strategist,30,Female,Married,5,2025-02-11,0.8,47000.0,Yes,No,0.8,3.0,2.0,2.0,1.0
+EMP11003,Finance,Accountant,26,Male,Single,3,2022-01-05,3.6,55900.0,No,No,3.6,3.0,3.0,4.0,0.0
+EMP11004,Marketing,Marketing Manager,57,Male,Single,3,2019-10-28,5.9,104500.0,No,Yes,5.9,3.0,4.0,3.0,0.0
+EMP11005,Human Resources,HR Manager,37,Male,Married,4,2022-12-15,2.9,85500.0,Yes,No,2.9,1.0,3.0,4.0,0.0
+EMP11006,Finance,Financial Analyst,36,Female,Single,3,2024-11-21,1.0,78000.0,Yes,Yes,1.0,4.0,4.0,18.0,1.0
+EMP11007,Marketing,Marketing Specialist,43,Female,Divorced,3,2024-07-22,1.1,65700.0,No,Yes,1.1,4.0,3.0,18.0,0.0
+EMP11008,Sales,Sales Executive,30,Male,Married,3,2025-10-17,0.1,53400.0,No,No,0.1,3.0,3.0,1.0,0.0
+EMP11009,Research & Development,Software Engineer,36,Female,Married,3,2025-05-28,0.4,92700.0,No,No,0.4,4.0,3.0,4.0,0.0
+EMP11010,Sales,Sales Manager,36,Male,Single,3,2020-11-22,4.8,111400.0,No,No,4.8,3.0,2.0,7.0,1.0
+EMP11011,Operations,Operations Analyst,31,Male,Married,4,2025-04-26,0.2,58200.0,No,No,0.2,3.0,1.0,6.0,0.0
+EMP11012,Operations,Supply Chain Specialist,46,Male,Single,3,2024-12-31,0.9,52700.0,No,No,0.9,3.0,2.0,9.0,0.0
+EMP11013,Sales,Sales Manager,34,Male,Divorced,3,2021-07-21,4.3,84900.0,No,Yes,4.3,4.0,4.0,7.0,0.0
+EMP11014,Finance,Finance Manager,22,Female,Divorced,2,2020-08-12,5.3,114600.0,No,No,5.3,3.0,4.0,10.0,2.0
+EMP11015,Operations,Operations Manager,33,Male,Married,2,2023-07-21,2.1,71200.0,Yes,No,2.1,3.0,2.0,6.0,0.0
+EMP11016,Sales,Sales Representative,38,Female,Single,3,2021-10-11,4.2,54800.0,Yes,No,4.2,3.0,3.0,12.0,2.0
+EMP11017,Research & Development,Software Engineer,27,Male,Divorced,5,2023-11-05,1.7,81700.0,Yes,Yes,1.7,3.0,2.0,8.0,0.0
+EMP11018,Operations,Operations Manager,28,Male,Married,3,2025-05-11,0.6,103800.0,No,No,0.6,4.0,4.0,3.0,1.0
+EMP11019,Sales,Sales Representative,31,Female,Single,4,2023-09-23,1.8,50300.0,Yes,No,1.8,3.0,3.0,3.0,0.0
+EMP11020,Finance,Accountant,46,Male,Married,3,2022-08-03,3.0,66700.0,Yes,No,3.0,4.0,3.0,8.0,3.0
+EMP11021,Sales,Sales Manager,31,Male,Divorced,2,2015-07-28,10.4,98000.0,No,No,10.4,3.0,3.0,12.0,0.0
+EMP11022,Operations,Operations Analyst,48,Male,Single,2,2025-07-22,0.2,44600.0,No,No,0.2,4.0,,4.0,0.0
+EMP11023,Operations,Supply Chain Specialist,30,Female,Single,3,2023-01-18,2.5,42900.0,Yes,Yes,2.5,,3.0,4.0,2.0
+EMP11024,Operations,Supply Chain Specialist,38,Male,Divorced,2,2024-07-22,1.4,61400.0,No,Yes,1.4,2.0,2.0,5.0,1.0
+EMP11025,Research & Development,Laboratory Technician,31,Male,Single,2,2023-04-11,2.5,43300.0,Yes,Yes,2.5,4.0,1.0,6.0,0.0
+EMP11026,Marketing,Content Strategist,42,Male,Single,4,2025-06-10,0.1,58700.0,No,No,0.1,3.0,3.0,4.0,0.0
+EMP11027,Marketing,Marketing Manager,25,Male,Married,1,2024-07-20,1.3,85900.0,No,No,1.3,4.0,4.0,27.0,0.0
+EMP11028,Sales,Sales Executive,42,Female,Divorced,3,2019-07-23,6.0,76600.0,No,No,6.0,3.0,3.0,7.0,0.0
+EMP11029,Marketing,Marketing Specialist,37,Male,Married,3,2022-10-16,2.8,53000.0,No,No,2.8,1.0,2.0,6.0,1.0
+EMP11030,Sales,Sales Manager,30,Male,Divorced,3,2023-08-29,2.1,100500.0,No,No,2.1,3.0,4.0,3.0,2.0
+EMP11031,Research & Development,Software Engineer,34,Male,Married,3,2024-09-21,1.2,79600.0,Yes,No,1.2,3.0,2.0,16.0,0.0
+EMP11032,Sales,Sales Executive,49,Male,Single,3,2024-09-28,1.2,63700.0,No,No,1.2,4.0,2.0,4.0,0.0
+EMP11033,Sales,Sales Manager,37,Female,Divorced,3,2024-04-10,1.7,121400.0,Yes,No,1.7,4.0,4.0,5.0,0.0
+EMP11034,Sales,Sales Executive,29,Male,Married,4,2019-08-06,6.3,75900.0,Yes,Yes,6.3,3.0,3.0,4.0,1.0
+EMP11035,Finance,Finance Manager,25,Female,Single,4,2013-07-11,12.0,106600.0,No,No,12.0,3.0,3.0,5.0,1.0
+EMP11036,Research & Development,Laboratory Technician,40,Male,Married,2,2023-08-16,2.0,34100.0,No,No,2.0,3.0,4.0,6.0,0.0
+EMP11037,Finance,Finance Manager,37,Male,Single,2,2024-02-29,1.7,95600.0,No,No,1.7,2.0,3.0,3.0,1.0
+EMP11038,Sales,Sales Representative,42,Female,Single,4,2019-03-23,6.6,54200.0,No,Yes,6.6,2.0,1.0,5.0,0.0
+EMP11039,Sales,Sales Manager,22,Male,Single,3,2023-11-15,1.9,90200.0,No,No,1.9,3.0,3.0,3.0,1.0
+EMP11040,Research & Development,Software Engineer,25,Female,Married,3,2023-01-01,2.8,86700.0,No,No,2.8,2.0,3.0,2.0,1.0
+EMP11041,Marketing,Marketing Specialist,46,Female,Divorced,3,2024-09-24,0.9,47200.0,Yes,Yes,0.9,2.0,4.0,5.0,0.0
+EMP11042,Sales,Sales Manager,38,Male,Married,2,2020-10-08,4.8,99300.0,No,Yes,4.8,1.0,4.0,8.0,0.0
+EMP11043,Human Resources,HR Manager,40,Male,Divorced,3,2022-12-20,2.7,76200.0,Yes,No,2.7,4.0,3.0,4.0,2.0
+EMP11044,Operations,Supply Chain Specialist,27,Female,Single,3,2020-03-10,5.8,63800.0,No,No,5.8,2.0,3.0,14.0,1.0
+EMP11045,Human Resources,HR Manager,27,Male,Single,3,2020-06-26,5.3,99900.0,No,No,5.3,2.0,2.0,6.0,0.0
+EMP11046,Sales,Sales Executive,44,Male,Single,3,2025-03-02,0.8,56700.0,No,Yes,0.8,2.0,2.0,0.0,0.0
+EMP11047,Sales,Sales Manager,45,Male,Single,4,2021-08-03,4.4,109100.0,No,No,4.4,3.0,3.0,4.0,0.0
+EMP11048,Marketing,Marketing Specialist,26,Male,Single,3,2019-12-26,5.6,39100.0,No,Yes,5.6,3.0,3.0,3.0,0.0
+EMP11049,Sales,Sales Manager,24,Female,Married,2,2024-03-04,1.5,91900.0,No,No,1.5,2.0,3.0,4.0,0.0
+EMP11050,Marketing,Marketing Specialist,35,Male,Divorced,3,2025-03-07,0.7,54700.0,No,Yes,0.7,3.0,3.0,4.0,1.0
+EMP11051,Research & Development,Research Scientist,28,Male,Divorced,4,2025-09-17,0.0,69000.0,No,No,0.0,4.0,4.0,7.0,1.0
+EMP11052,Operations,Operations Manager,28,Female,Single,4,2023-11-01,2.1,83200.0,No,Yes,2.1,3.0,4.0,6.0,0.0
+EMP11053,Marketing,Marketing Specialist,24,Male,Divorced,4,2024-06-29,1.5,56500.0,No,No,1.5,3.0,3.0,6.0,1.0
+EMP11054,Operations,Operations Manager,31,Male,Married,2,2023-02-08,2.8,104600.0,No,No,2.8,3.0,2.0,4.0,0.0
+EMP11055,Research & Development,Software Engineer,25,Female,Single,4,2025-03-31,0.7,87700.0,No,No,0.7,2.0,4.0,5.0,0.0
+EMP11056,Marketing,Marketing Manager,26,Male,Divorced,4,2019-01-12,6.9,103700.0,No,No,6.9,4.0,4.0,4.0,1.0
+EMP11057,Research & Development,Laboratory Technician,38,Female,Married,1,2024-11-30,1.0,42200.0,No,No,1.0,4.0,2.0,10.0,1.0
+EMP11058,Research & Development,Research Director,35,Female,Single,3,2024-10-27,0.9,160900.0,No,No,0.9,3.0,3.0,5.0,0.0
+EMP11059,Human Resources,HR Specialist,40,Male,Married,3,2023-04-07,2.3,42300.0,No,Yes,2.3,2.0,4.0,16.0,1.0
+EMP11060,Marketing,Content Strategist,21,Male,Single,4,2023-07-14,2.4,48300.0,No,No,2.4,4.0,3.0,11.0,0.0
+EMP11061,Operations,Supply Chain Specialist,36,Male,Married,3,2024-10-21,0.8,52600.0,Yes,No,0.8,3.0,3.0,2.0,0.0
+EMP11062,Marketing,Marketing Specialist,54,Male,Married,3,2024-08-02,1.1,58200.0,No,No,1.1,2.0,2.0,12.0,1.0
+EMP11063,Research & Development,Research Scientist,32,Female,Divorced,5,2025-06-13,0.3,59800.0,No,Yes,0.3,3.0,3.0,3.0,0.0
+EMP11064,Research & Development,Research Director,43,Female,Single,4,2021-07-10,4.4,153500.0,No,No,4.4,3.0,3.0,6.0,1.0
+EMP11065,Finance,Financial Analyst,43,Male,Married,5,2020-07-29,5.1,81300.0,Yes,Yes,5.1,4.0,2.0,6.0,0.0
+EMP11066,Sales,Sales Executive,43,Female,Married,5,2023-10-16,2.2,69400.0,No,No,2.2,3.0,3.0,14.0,1.0
+EMP11067,Sales,Sales Representative,37,Female,Married,1,2021-04-13,4.4,44700.0,No,No,4.4,2.0,2.0,3.0,0.0
+EMP11068,Research & Development,Laboratory Technician,41,Female,Single,4,2021-04-16,4.7,53800.0,No,No,4.7,3.0,3.0,8.0,2.0
+EMP11069,Sales,Sales Representative,42,Male,Married,3,2025-03-19,0.5,50800.0,No,No,0.5,4.0,4.0,3.0,1.0
+EMP11070,Sales,Sales Representative,41,Male,Divorced,4,2013-10-09,11.9,59400.0,No,No,11.9,2.0,3.0,16.0,0.0
+EMP11071,Sales,Sales Executive,25,Male,Divorced,3,2019-08-18,6.0,74800.0,No,No,6.0,4.0,3.0,5.0,1.0
+EMP11072,Sales,Sales Manager,20,Female,Divorced,5,2025-01-04,0.8,104300.0,No,No,0.8,3.0,3.0,3.0,1.0
+EMP11073,Sales,Sales Executive,22,Male,Divorced,4,2024-12-04,0.7,78700.0,No,No,0.7,4.0,2.0,5.0,0.0
+EMP11074,Operations,Operations Analyst,33,Male,Married,4,2025-03-19,0.5,64600.0,No,No,0.5,3.0,4.0,5.0,0.0
+EMP11075,Research & Development,Research Scientist,41,Male,Divorced,2,2025-05-20,0.5,74800.0,Yes,No,0.5,3.0,2.0,3.0,0.0
+EMP11076,Research & Development,Software Engineer,26,Male,Single,2,2021-01-19,4.8,94900.0,No,No,4.8,3.0,2.0,3.0,1.0
+EMP11077,Finance,Finance Manager,44,Male,Married,4,2023-06-11,2.2,126300.0,No,No,2.2,4.0,3.0,5.0,1.0
+EMP11078,Sales,Sales Representative,31,Female,Single,1,2020-09-02,5.3,37700.0,No,No,5.3,2.0,3.0,6.0,2.0
+EMP11079,Operations,Operations Manager,31,Male,Married,4,2020-11-14,4.8,113800.0,No,No,4.8,3.0,3.0,5.0,1.0
+EMP11080,Marketing,Content Strategist,28,Male,Single,1,2022-10-02,3.2,67600.0,No,No,3.2,2.0,2.0,4.0,2.0
+EMP11081,Sales,Sales Executive,19,Male,Divorced,4,2021-08-29,4.1,68700.0,Yes,No,4.1,2.0,4.0,13.0,0.0
+EMP11082,Research & Development,Research Director,38,Male,Single,3,2025-11-17,0.1,138400.0,Yes,No,0.1,4.0,3.0,6.0,1.0
+EMP11083,Marketing,Marketing Manager,51,Male,Single,4,2024-07-30,1.3,89100.0,No,No,1.3,2.0,2.0,14.0,1.0
+EMP11084,Operations,Supply Chain Specialist,35,Male,Married,4,2022-04-02,3.6,66600.0,No,No,3.6,4.0,3.0,8.0,1.0
+EMP11085,Research & Development,Software Engineer,19,Male,Single,3,2025-10-19,0.0,70100.0,No,Yes,0.0,3.0,3.0,5.0,0.0
+EMP11086,Human Resources,HR Manager,43,Male,Single,2,2025-10-17,0.1,71100.0,No,No,0.1,4.0,3.0,8.0,0.0
+EMP11087,Sales,Sales Executive,21,Male,Single,2,2019-02-15,6.7,67900.0,No,No,6.7,2.0,3.0,3.0,0.0
+EMP11088,Operations,Operations Analyst,25,Male,Married,3,2021-09-11,4.0,59900.0,No,No,4.0,1.0,4.0,6.0,0.0
+EMP11089,Sales,Sales Representative,33,Female,Married,3,2024-09-04,1.1,40400.0,Yes,No,1.1,1.0,3.0,5.0,0.0
+EMP11090,Operations,Operations Manager,37,Female,Married,4,2021-09-26,4.1,96000.0,No,No,4.1,4.0,2.0,4.0,2.0
+EMP11091,Human Resources,HR Specialist,26,Male,Married,3,2020-01-12,5.5,60800.0,No,No,5.5,3.0,1.0,6.0,2.0
+EMP11092,Human Resources,HR Manager,33,Male,Married,3,2024-05-03,1.3,46145.0,Yes,Yes,1.3,1.0,3.0,4.0,1.0
+EMP11093,Research & Development,Software Engineer,42,Female,Married,3,2025-10-28,0.1,98700.0,No,No,0.1,4.0,1.0,14.0,0.0
+EMP11094,Sales,Sales Representative,43,Male,Single,1,2016-07-22,9.4,53500.0,Yes,Yes,9.4,4.0,3.0,14.0,0.0
+EMP11095,Sales,Sales Representative,47,Female,Married,3,2024-03-11,1.5,35000.0,No,No,1.5,4.0,2.0,3.0,1.0
+EMP11096,Sales,Sales Executive,53,Female,Single,5,2025-04-22,0.4,70100.0,No,No,0.4,2.0,3.0,6.0,0.0
+EMP11097,Sales,Sales Representative,43,Male,Single,4,2023-03-19,2.4,45700.0,No,No,2.4,3.0,3.0,6.0,0.0
+EMP11098,Marketing,Marketing Manager,34,Male,Married,3,2020-10-01,5.1,96200.0,No,No,5.1,4.0,2.0,4.0,2.0
+EMP11099,Research & Development,Research Scientist,43,Female,Married,3,2024-12-31,0.9,81800.0,No,Yes,0.9,3.0,3.0,7.0,1.0
+EMP11100,Sales,Sales Executive,40,Male,Single,4,2024-11-05,1.1,70800.0,Yes,Yes,1.1,2.0,3.0,5.0,0.0
+EMP11101,Operations,Supply Chain Specialist,40,Male,Single,3,2024-11-11,1.0,56700.0,No,Yes,1.0,2.0,3.0,17.0,1.0
+EMP11102,Operations,Operations Manager,37,Male,Divorced,1,2025-06-12,0.1,86200.0,No,No,0.1,4.0,,1.0,1.0
+EMP11103,Operations,Operations Analyst,27,Male,Divorced,2,2025-02-23,0.8,62400.0,No,No,0.8,2.0,2.0,6.0,1.0
+EMP11104,Operations,Supply Chain Specialist,26,Female,Married,3,2022-12-31,3.0,53000.0,No,No,3.0,4.0,3.0,6.0,0.0
+EMP11105,Sales,Sales Manager,35,Female,Married,5,2016-10-27,9.1,100300.0,No,No,9.1,3.0,3.0,6.0,0.0
+EMP11106,Research & Development,Laboratory Technician,37,Female,Married,4,2025-02-05,0.6,46900.0,No,No,0.6,4.0,4.0,4.0,1.0
+EMP11107,Finance,Finance Manager,29,Male,Divorced,2,2013-05-11,12.4,119900.0,No,No,12.4,3.0,4.0,17.0,1.0
+EMP11108,Finance,Accountant,39,Male,Divorced,2,2015-05-08,10.3,74900.0,No,No,10.3,3.0,1.0,27.0,0.0
+EMP11109,Sales,Sales Executive,54,Male,Single,4,2018-05-22,7.6,57700.0,No,Yes,7.6,3.0,3.0,14.0,0.0
+EMP11110,Marketing,Content Strategist,20,Male,Divorced,4,2025-03-12,0.8,53200.0,Yes,Yes,0.8,4.0,3.0,16.0,1.0
+EMP11111,Sales,Sales Representative,41,Male,Single,4,2022-06-09,3.5,50100.0,No,No,3.5,2.0,2.0,23.0,1.0
+EMP11112,Sales,Sales Executive,35,Female,Single,4,2020-09-12,5.0,61900.0,Yes,Yes,5.0,4.0,1.0,13.0,0.0
+EMP11113,Research & Development,Research Scientist,40,Female,Married,1,2011-02-02,14.9,83200.0,No,Yes,14.9,3.0,4.0,9.0,1.0
+EMP11114,Research & Development,Software Engineer,32,Male,Married,4,2025-03-26,0.7,98300.0,No,No,0.7,3.0,3.0,6.0,0.0
+EMP11115,Research & Development,Research Director,34,Female,Divorced,4,2020-09-24,5.1,165800.0,No,No,5.1,3.0,4.0,4.0,0.0
+EMP11116,Sales,Sales Representative,37,Male,Single,3,2024-07-22,1.4,51500.0,No,Yes,1.4,2.0,3.0,1.0,1.0
+EMP11117,Marketing,Content Strategist,33,Male,Married,4,2025-01-20,0.7,51200.0,No,No,0.7,3.0,2.0,10.0,0.0
+EMP11118,Sales,Sales Manager,22,Female,Divorced,3,2024-02-06,1.9,107400.0,No,No,1.9,1.0,4.0,1.0,1.0
+EMP11119,Sales,Sales Manager,33,Male,Divorced,1,2020-07-03,5.5,102900.0,No,Yes,5.5,4.0,4.0,4.0,0.0
+EMP11120,Operations,Operations Analyst,23,Female,Single,3,2023-09-03,2.2,56800.0,Yes,No,2.2,4.0,4.0,5.0,2.0
+EMP11121,Operations,Operations Analyst,41,Female,Married,2,2025-04-23,0.4,50800.0,No,Yes,0.4,2.0,3.0,6.0,0.0
+EMP11122,Marketing,Marketing Manager,19,Male,Married,3,2006-11-13,18.7,109100.0,No,Yes,18.7,1.0,3.0,2.0,0.0
+EMP11123,Marketing,Marketing Manager,45,Female,Single,3,2023-12-31,1.8,81800.0,No,Yes,1.8,3.0,2.0,2.0,0.0
+EMP11124,Human Resources,HR Specialist,39,Male,Divorced,3,2022-08-20,3.3,49500.0,No,No,3.3,4.0,3.0,2.0,1.0
+EMP11125,Research & Development,Software Engineer,39,Male,Divorced,3,2024-05-21,1.6,90800.0,No,Yes,1.6,3.0,3.0,9.0,0.0
+EMP11126,Sales,Sales Manager,19,Male,Single,3,2024-03-26,1.7,105300.0,No,Yes,1.7,3.0,4.0,6.0,0.0
+EMP11127,Research & Development,Research Director,33,Male,Single,1,2021-09-08,4.2,136000.0,Yes,No,4.2,3.0,3.0,5.0,0.0
+EMP11128,Research & Development,Laboratory Technician,46,Female,Single,4,2015-12-23,9.7,63700.0,No,No,9.7,2.0,4.0,5.0,0.0
+EMP11129,Sales,Sales Executive,31,Male,Divorced,3,2022-12-14,2.7,73400.0,Yes,No,2.7,3.0,3.0,4.0,2.0
+EMP11130,Finance,Financial Analyst,26,Female,Single,3,2020-11-18,5.1,79700.0,No,No,5.1,2.0,3.0,7.0,1.0
+EMP11131,Research & Development,Software Engineer,30,Male,Married,4,2025-08-18,0.3,81000.0,No,No,0.3,3.0,4.0,7.0,0.0
+EMP11132,Sales,Sales Manager,35,Male,Married,4,2025-01-03,0.8,113400.0,Yes,No,0.8,2.0,3.0,5.0,1.0
+EMP11133,Sales,Sales Manager,28,Female,Married,4,2023-04-14,2.4,105300.0,No,Yes,2.4,3.0,3.0,6.0,3.0
+EMP11134,Finance,Accountant,47,Male,Single,3,2025-07-31,0.1,52500.0,No,No,0.1,4.0,3.0,10.0,0.0
+EMP11135,Sales,Sales Manager,35,Male,Single,2,2024-12-29,1.0,89100.0,No,No,1.0,3.0,3.0,12.0,1.0
+EMP11136,Marketing,Marketing Manager,30,Male,Divorced,4,2023-02-24,2.5,91500.0,No,No,2.5,3.0,4.0,3.0,1.0
+EMP11137,Research & Development,Research Scientist,24,Male,Divorced,3,2025-07-25,0.1,64000.0,No,No,0.1,1.0,3.0,7.0,1.0
+EMP11138,Research & Development,Research Director,40,Male,Married,3,2024-09-13,1.1,149200.0,Yes,Yes,1.1,3.0,2.0,20.0,1.0
+EMP11139,Research & Development,Laboratory Technician,40,Female,Single,2,2023-04-14,2.5,30700.0,No,No,2.5,1.0,3.0,16.0,2.0
+EMP11140,Marketing,Content Strategist,28,Male,Married,4,2022-07-27,3.0,58900.0,No,No,3.0,3.0,3.0,1.0,1.0
+EMP11141,Research & Development,Research Director,19,Male,Married,2,2016-09-24,9.1,144300.0,Yes,Yes,9.1,2.0,3.0,15.0,0.0
+EMP11142,Finance,Financial Analyst,39,Female,Single,5,2022-01-26,3.6,83700.0,No,No,3.6,2.0,2.0,17.0,1.0
+EMP11143,Research & Development,Research Director,34,Male,Divorced,4,2025-03-15,0.4,149900.0,No,No,0.4,1.0,4.0,1.0,0.0
+EMP11144,Sales,Sales Executive,39,Female,Married,3,2016-05-05,9.3,71000.0,Yes,Yes,9.3,2.0,4.0,8.0,1.0
+EMP11145,Marketing,Marketing Specialist,53,Male,Single,4,2020-04-29,5.4,61200.0,No,No,5.4,3.0,2.0,7.0,2.0
+EMP11146,Marketing,Marketing Specialist,35,Male,Divorced,4,2025-02-01,0.8,44400.0,No,No,0.8,3.0,2.0,6.0,1.0
+EMP11147,Human Resources,HR Manager,31,Female,Divorced,4,2025-03-14,0.5,95200.0,Yes,No,0.5,1.0,3.0,4.0,1.0
+EMP11148,Marketing,Marketing Manager,25,Male,Single,3,2021-10-27,3.9,101200.0,No,No,3.9,3.0,4.0,5.0,1.0
+EMP11149,Marketing,Marketing Specialist,33,Female,Married,4,2023-02-04,2.9,47300.0,No,No,2.9,3.0,3.0,13.0,1.0
+EMP11150,Finance,Accountant,37,Male,Single,3,2020-03-27,5.5,54700.0,No,No,5.5,3.0,2.0,3.0,0.0
+EMP11151,Marketing,Marketing Specialist,36,Male,Married,5,2020-12-11,4.7,62600.0,No,No,4.7,4.0,3.0,12.0,2.0
+EMP11152,Finance,Accountant,51,Male,Single,3,2022-06-05,3.4,59400.0,Yes,No,3.4,3.0,3.0,3.0,1.0
+EMP11153,Finance,Financial Analyst,40,Male,Married,3,2010-11-25,15.0,80500.0,No,No,15.0,2.0,3.0,6.0,1.0
+EMP11154,Human Resources,HR Specialist,34,Female,Divorced,4,2022-11-02,2.7,45100.0,No,Yes,2.7,,3.0,15.0,0.0
+EMP11155,Finance,Finance Manager,29,Male,Married,4,2025-03-14,0.4,111600.0,No,No,0.4,4.0,4.0,3.0,1.0
+EMP11156,Sales,Sales Manager,38,Female,Single,3,2019-05-26,6.2,116400.0,No,No,6.2,3.0,2.0,3.0,0.0
+EMP11157,Operations,Operations Analyst,27,Female,Married,2,2024-07-27,1.0,56600.0,Yes,No,1.0,4.0,3.0,16.0,0.0
+EMP11158,Marketing,Marketing Manager,37,Male,Married,3,2020-05-22,5.3,92000.0,Yes,No,5.3,4.0,2.0,3.0,1.0
+EMP11159,Sales,Sales Manager,40,Male,Divorced,5,2014-08-22,11.0,111000.0,Yes,No,11.0,3.0,3.0,4.0,0.0
+EMP11160,Marketing,Content Strategist,34,Female,Married,4,2021-08-18,4.2,49300.0,No,No,4.2,3.0,2.0,4.0,0.0
+EMP11161,Sales,Sales Manager,30,Female,Single,4,2022-10-19,3.2,96500.0,Yes,No,3.2,3.0,3.0,5.0,0.0
+EMP11162,Research & Development,Research Director,19,Male,Single,1,2023-06-28,2.2,145700.0,Yes,No,2.2,3.0,4.0,7.0,2.0
+EMP11163,Finance,Accountant,46,Male,Married,3,2024-01-20,1.6,40400.0,No,No,1.6,3.0,3.0,11.0,0.0
+EMP11164,Sales,Sales Representative,39,Male,Single,4,2024-04-15,1.5,47400.0,No,No,1.5,3.0,3.0,10.0,1.0
+EMP11165,Marketing,Marketing Manager,39,Female,Married,4,2022-03-25,3.5,95400.0,No,No,3.5,3.0,1.0,11.0,1.0
+EMP11166,Marketing,Marketing Manager,21,Male,Single,1,2020-10-12,4.9,88800.0,Yes,No,4.9,1.0,3.0,5.0,0.0
+EMP11167,Research & Development,Laboratory Technician,48,Female,Married,4,2021-10-20,4.0,51600.0,No,No,4.0,4.0,2.0,2.0,0.0
+EMP11168,Sales,Sales Executive,31,Male,Married,3,2025-03-06,0.8,66400.0,Yes,No,0.8,3.0,3.0,2.0,1.0
+EMP11169,Sales,Sales Representative,33,Male,Divorced,2,2023-07-17,2.4,38200.0,No,No,2.4,4.0,3.0,1.0,1.0
+EMP11170,Human Resources,HR Specialist,26,Male,Divorced,3,2020-06-20,5.5,49300.0,No,Yes,5.5,3.0,4.0,25.0,0.0
+EMP11171,Operations,Supply Chain Specialist,19,Male,Single,3,2023-07-23,2.3,67100.0,No,No,2.3,1.0,2.0,3.0,0.0
+EMP11172,Human Resources,HR Manager,46,Male,Married,3,2022-12-19,2.7,89600.0,Yes,No,2.7,2.0,3.0,3.0,1.0
+EMP11173,Sales,Sales Manager,47,Male,Single,2,2020-09-06,5.2,121300.0,No,No,5.2,4.0,1.0,5.0,0.0
+EMP11174,Human Resources,HR Manager,34,Male,Married,2,2022-02-28,3.8,77300.0,No,Yes,3.8,1.0,3.0,4.0,0.0
+EMP11175,Research & Development,Research Director,29,Male,Married,4,2023-12-04,1.8,140100.0,No,No,1.8,4.0,3.0,15.0,1.0
+EMP11176,Sales,Marketing Specialist,32,Male,Divorced,2,2017-11-06,7.9,62100.0,No,No,7.9,2.0,4.0,16.0,0.0
+EMP11177,Sales,Sales Executive,32,Female,Divorced,3,2025-02-07,0.6,69200.0,No,No,0.6,4.0,3.0,4.0,0.0
+EMP11178,Marketing,Marketing Manager,25,Male,Married,3,2006-09-29,18.9,115800.0,No,No,18.9,4.0,3.0,13.0,0.0
+EMP11179,Research & Development,Laboratory Technician,33,Male,Married,3,2025-07-14,0.4,45300.0,No,No,0.4,4.0,3.0,7.0,1.0
+EMP11180,Operations,Operations Manager,37,Male,Divorced,4,2025-06-10,0.1,100100.0,No,No,0.1,2.0,2.0,2.0,1.0
+EMP11181,Research & Development,Research Director,45,Female,Divorced,3,2018-02-20,7.7,157800.0,Yes,No,7.7,3.0,3.0,7.0,0.0
+EMP11182,Human Resources,HR Manager,36,Male,Single,4,2024-10-16,1.0,91900.0,No,No,1.0,1.0,4.0,6.0,0.0
+EMP11183,Operations,Operations Analyst,21,Female,Married,4,2021-01-03,4.6,76300.0,Yes,No,4.6,2.0,3.0,6.0,2.0
+EMP11184,Sales,Sales Manager,39,Female,Married,2,2020-01-26,5.8,80900.0,No,No,5.8,2.0,3.0,12.0,0.0
+EMP11185,Research & Development,Operations Manager,33,Female,Single,2,2018-08-24,6.9,99100.0,Yes,No,6.9,4.0,3.0,1.0,2.0
+EMP11186,Finance,Accountant,48,Male,Single,3,2009-03-22,16.7,67700.0,No,No,16.7,1.0,3.0,4.0,1.0
+EMP11187,Sales,Sales Manager,48,Female,Single,3,2024-07-12,1.2,104900.0,No,Yes,1.2,4.0,3.0,8.0,1.0
+EMP11188,Sales,Sales Representative,49,Male,Married,4,2021-05-24,4.3,31900.0,No,No,4.3,1.0,2.0,5.0,1.0
+EMP11189,Finance,Accountant,30,Male,Single,3,2025-05-19,0.4,67200.0,No,No,0.4,3.0,3.0,8.0,0.0
+EMP11190,Sales,Sales Executive,53,Female,Single,3,2024-03-03,1.8,60200.0,No,Yes,1.8,1.0,4.0,6.0,1.0
+EMP11191,Research & Development,Software Engineer,39,Male,Single,2,2019-03-13,6.6,81200.0,No,No,6.6,4.0,3.0,2.0,0.0
+EMP11192,Research & Development,Software Engineer,50,Female,Divorced,3,2024-03-13,1.6,89800.0,No,Yes,1.6,2.0,3.0,2.0,1.0
+EMP11193,Human Resources,HR Specialist,31,Male,Divorced,3,2022-06-10,3.1,48700.0,No,No,3.1,4.0,4.0,6.0,0.0
+EMP11194,Sales,Sales Manager,33,Female,Married,3,2023-05-10,2.5,112200.0,Yes,No,2.5,3.0,3.0,2.0,3.0
+EMP11195,Marketing,Marketing Manager,38,Male,Married,3,2022-02-25,3.6,103200.0,No,No,3.6,4.0,4.0,6.0,2.0
+EMP11196,Operations,Supply Chain Specialist,37,Male,Divorced,2,2012-12-02,12.6,62000.0,No,Yes,12.6,2.0,3.0,3.0,0.0
+EMP11197,Operations,Operations Analyst,47,Male,Single,4,2025-07-24,0.2,69600.0,No,No,0.2,3.0,3.0,12.0,1.0
+EMP11198,Finance,Accountant,33,Female,Single,4,2022-12-24,3.0,57200.0,No,No,3.0,3.0,3.0,7.0,0.0
+EMP11199,Sales,Sales Manager,46,Male,Single,3,2018-12-31,7.0,99000.0,No,No,7.0,4.0,2.0,3.0,2.0
+EMP11200,Finance,Financial Analyst,42,Male,Single,3,2023-05-20,2.3,76500.0,No,No,2.3,3.0,3.0,6.0,0.0
+EMP11201,Sales,Sales Manager,34,Male,Married,5,2025-05-01,0.3,113000.0,No,No,0.3,,4.0,5.0,0.0
+EMP11202,Sales,Sales Manager,41,Female,Divorced,3,2023-01-09,2.9,95000.0,No,No,2.9,1.0,3.0,7.0,0.0
+EMP11203,Research & Development,Software Engineer,31,Male,Married,3,2024-06-03,1.4,83800.0,Yes,Yes,1.4,3.0,2.0,4.0,0.0
+EMP11204,Research & Development,Laboratory Technician,57,Male,Married,2,2025-04-02,0.6,38100.0,No,No,0.6,3.0,3.0,9.0,1.0
+EMP11205,Marketing,Marketing Manager,19,Male,Divorced,4,2018-12-18,6.6,91800.0,No,No,6.6,1.0,3.0,4.0,0.0
+EMP11206,Finance,Financial Analyst,42,Male,Single,2,2023-01-25,2.6,80600.0,No,Yes,2.6,3.0,3.0,17.0,2.0
+EMP11207,Research & Development,Research Scientist,20,Male,Single,5,2016-05-23,9.5,82200.0,No,No,9.5,4.0,3.0,3.0,0.0
+EMP11208,Sales,Sales Executive,33,Male,Married,4,2019-11-18,5.7,69800.0,Yes,No,5.7,4.0,3.0,14.0,0.0
+EMP11209,Operations,Operations Manager,35,Female,Married,4,2021-06-15,4.1,114100.0,No,No,4.1,3.0,3.0,10.0,1.0
+EMP11210,Research & Development,Research Scientist,49,Male,Single,4,2025-07-27,0.0,76700.0,No,No,0.0,4.0,4.0,7.0,1.0
+EMP11211,Research & Development,Software Engineer,29,Male,Married,3,2023-10-23,2.0,102900.0,Yes,No,2.0,3.0,3.0,12.0,0.0
+EMP11212,Sales,Sales Executive,47,Male,Married,3,2025-01-12,0.8,64200.0,No,No,0.8,3.0,4.0,7.0,1.0
+EMP11213,Marketing,Marketing Specialist,25,Female,Married,4,2017-03-17,8.5,85400.0,No,No,8.5,1.0,3.0,19.0,0.0
+EMP11214,Finance,Finance Manager,48,Female,Married,5,2025-03-23,0.7,116800.0,No,No,0.7,3.0,2.0,6.0,0.0
+EMP11215,Sales,Sales Manager,31,Female,Married,3,2024-06-27,1.2,90400.0,Yes,Yes,1.2,1.0,4.0,6.0,1.0
+EMP11216,Sales,Sales Executive,36,Male,Single,5,2023-07-02,2.5,67900.0,Yes,No,2.5,2.0,3.0,5.0,1.0
+EMP11217,Finance,Accountant,32,Male,Married,3,2024-08-28,1.1,44700.0,No,No,1.1,3.0,4.0,3.0,1.0
+EMP11218,Human Resources,HR Specialist,47,Male,Single,3,2024-11-30,0.8,38200.0,No,No,0.8,4.0,3.0,7.0,0.0
+EMP11219,Sales,Sales Manager,45,Male,Divorced,3,2022-08-25,3.2,93600.0,No,No,3.2,3.0,4.0,15.0,0.0
+EMP11220,Operations,Operations Manager,39,Male,Married,3,2025-08-03,0.3,84400.0,Yes,Yes,0.3,4.0,2.0,14.0,1.0
+EMP11221,Sales,Sales Representative,25,Female,Single,1,2025-09-01,0.2,28000.0,No,No,0.2,4.0,1.0,6.0,1.0
+EMP11222,Research & Development,Research Scientist,29,Female,Married,3,2024-05-09,1.6,80700.0,No,No,1.6,2.0,3.0,2.0,1.0
+EMP11223,Operations,Supply Chain Specialist,26,Female,Married,3,2021-06-07,4.5,65600.0,Yes,No,4.5,3.0,4.0,6.0,0.0
+EMP11224,Research & Development,Software Engineer,19,Male,Single,3,2022-11-19,2.8,90800.0,No,No,2.8,3.0,3.0,14.0,1.0
+EMP11225,Human Resources,HR Manager,47,Female,Divorced,3,2023-12-16,1.9,71200.0,No,No,1.9,4.0,3.0,3.0,0.0
+EMP11226,Research & Development,Software Engineer,33,Male,Divorced,5,2022-09-09,2.9,107700.0,Yes,No,2.9,4.0,3.0,14.0,0.0
+EMP11227,Sales,Sales Representative,32,Male,Married,3,2023-12-17,1.6,42500.0,Yes,Yes,1.6,4.0,2.0,5.0,1.0
+EMP11228,Operations,Operations Analyst,49,Female,Single,3,2015-12-31,9.6,62900.0,No,No,9.6,3.0,3.0,4.0,0.0
+EMP11229,Research & Development,Research Scientist,31,Male,Married,2,2025-08-18,0.2,71100.0,Yes,No,0.2,4.0,3.0,8.0,1.0
+EMP11230,Operations,Operations Manager,28,Male,Married,1,2021-08-28,3.9,92100.0,Yes,No,3.9,2.0,3.0,6.0,1.0
+EMP11231,Sales,Sales Representative,33,Male,Single,4,2017-12-15,7.8,34300.0,No,Yes,7.8,2.0,3.0,6.0,1.0
+EMP11232,Sales,Sales Executive,25,Female,Single,3,2025-04-10,0.5,65400.0,Yes,No,0.5,3.0,4.0,4.0,1.0
+EMP11233,Sales,Sales Manager,39,Female,Divorced,4,2025-02-19,0.7,99800.0,No,No,0.7,4.0,2.0,2.0,0.0
+EMP11234,Human Resources,HR Specialist,32,Male,Single,2,2024-07-30,1.2,43400.0,Yes,No,1.2,4.0,3.0,6.0,0.0
+EMP11235,Research & Development,Research Director,31,Female,Married,3,2021-06-28,4.4,134700.0,No,No,4.4,3.0,3.0,3.0,0.0
+EMP11236,Marketing,Marketing Specialist,30,Male,Married,3,2025-06-10,0.3,42000.0,No,No,0.3,4.0,3.0,2.0,0.0
+EMP11237,Research & Development,Laboratory Technician,35,Male,Married,3,2019-10-07,5.8,49100.0,No,No,5.8,4.0,3.0,7.0,1.0
+EMP11238,Operations,Operations Analyst,36,Female,Single,1,2021-05-27,4.4,63400.0,No,Yes,4.4,3.0,4.0,6.0,0.0
+EMP11239,Sales,Sales Representative,31,Female,Divorced,2,2021-01-12,4.6,40900.0,Yes,Yes,4.6,3.0,3.0,5.0,0.0
+EMP11240,Marketing,Content Strategist,32,Female,Married,3,2025-04-11,0.4,53500.0,No,No,0.4,3.0,1.0,5.0,0.0
+EMP11241,Marketing,Content Strategist,35,Male,Married,2,2021-07-15,4.4,48600.0,Yes,Yes,4.4,3.0,2.0,3.0,0.0
+EMP11242,Marketing,Marketing Manager,34,Female,Married,5,2021-08-14,4.0,92000.0,Yes,Yes,4.0,3.0,4.0,20.0,0.0
+EMP11243,Marketing,Marketing Manager,36,Female,Married,3,2019-09-05,6.2,97200.0,No,No,6.2,3.0,3.0,6.0,0.0
+EMP11244,Marketing,Marketing Specialist,29,Female,Divorced,2,2025-07-27,0.1,39900.0,No,No,0.1,4.0,2.0,15.0,1.0
+EMP11245,Human Resources,HR Specialist,45,Male,Married,2,2025-06-06,0.1,60300.0,No,No,0.1,2.0,2.0,12.0,1.0
+EMP11246,Sales,Sales Executive,36,Female,Married,3,2024-01-15,1.6,55400.0,Yes,No,1.6,3.0,3.0,3.0,0.0
+EMP11247,Sales,Sales Executive,31,Male,Divorced,2,2025-04-26,0.6,65000.0,No,Yes,0.6,3.0,3.0,7.0,0.0
+EMP11248,Operations,Operations Analyst,39,Male,Married,4,2022-09-02,2.9,65700.0,Yes,No,2.9,2.0,2.0,7.0,0.0
+EMP11249,Human Resources,HR Specialist,35,Male,Single,5,2017-01-15,8.7,64900.0,No,Yes,8.7,4.0,3.0,1.0,1.0
+EMP11250,Marketing,Marketing Specialist,20,Male,Single,3,2023-11-04,1.7,65900.0,No,No,1.7,2.0,3.0,4.0,0.0
+EMP11251,Research & Development,Research Scientist,39,Male,Divorced,3,2019-03-12,6.5,58300.0,No,No,6.5,3.0,4.0,4.0,0.0
+EMP11252,Sales,Sales Executive,26,Female,Married,1,2025-07-11,0.0,62300.0,No,No,0.0,4.0,3.0,7.0,0.0
+EMP11253,Sales,Sales Executive,44,Male,Married,4,2025-04-05,0.6,66500.0,No,Yes,0.6,1.0,3.0,14.0,0.0
+EMP11254,Finance,Financial Analyst,33,Female,Married,3,2025-08-11,0.1,72800.0,No,Yes,0.1,4.0,3.0,4.0,0.0
+EMP11255,Research & Development,Research Scientist,43,Male,Single,3,2024-05-15,1.4,74100.0,No,No,1.4,3.0,1.0,5.0,0.0
+EMP11256,Sales,Sales Manager,30,Male,Married,3,2017-03-30,8.4,104500.0,No,No,8.4,1.0,3.0,3.0,1.0
+EMP11257,Research & Development,Research Scientist,36,Male,Single,4,2025-07-27,0.4,65800.0,No,No,0.4,4.0,2.0,8.0,1.0
+EMP11258,Sales,Sales Representative,46,Male,Married,3,2022-08-25,3.3,40600.0,No,Yes,3.3,1.0,3.0,5.0,0.0
+EMP11259,Research & Development,Software Engineer,33,Male,Married,2,2023-11-18,2.1,109600.0,No,No,2.1,3.0,3.0,7.0,0.0
+EMP11260,Sales,Sales Executive,30,Male,Married,4,2015-12-15,9.8,84500.0,Yes,No,9.8,1.0,1.0,7.0,1.0
+EMP11261,Marketing,Marketing Specialist,41,Male,Married,3,2025-04-03,0.5,61000.0,No,No,0.5,1.0,3.0,2.0,0.0
+EMP11262,Sales,Sales Manager,41,Male,Divorced,4,2024-10-21,0.8,96100.0,No,No,0.8,4.0,4.0,2.0,0.0
+EMP11263,Research & Development,Research Director,31,Male,Married,2,2025-08-14,0.1,130300.0,No,Yes,0.1,4.0,3.0,8.0,1.0
+EMP11264,Sales,Sales Representative,19,Male,Single,4,2023-08-03,2.0,53600.0,Yes,No,2.0,2.0,3.0,3.0,0.0
+EMP11265,Sales,Sales Representative,30,Male,Single,4,2024-06-24,1.1,31100.0,Yes,No,1.1,3.0,3.0,5.0,0.0
+EMP11266,Research & Development,Research Director,42,Female,Married,2,2018-07-15,7.1,140300.0,No,Yes,7.1,4.0,4.0,5.0,0.0
+EMP11267,Research & Development,Research Director,29,Female,Divorced,4,2022-03-27,3.3,144100.0,No,No,3.3,4.0,3.0,2.0,2.0
+EMP11268,Human Resources,HR Specialist,35,Female,Divorced,3,2022-07-15,3.3,59500.0,No,No,3.3,3.0,3.0,4.0,1.0
+EMP11269,Sales,Sales Manager,30,Male,Divorced,5,2023-03-24,2.7,107500.0,Yes,No,2.7,4.0,2.0,8.0,0.0
+EMP11270,Finance,Finance Manager,19,Female,Single,2,2025-06-23,0.3,98600.0,No,Yes,0.3,3.0,1.0,14.0,0.0
+EMP11271,Marketing,Marketing Specialist,29,Female,Married,4,2023-09-14,2.1,60500.0,Yes,No,2.1,3.0,3.0,15.0,0.0
+EMP11272,Marketing,Marketing Manager,42,Female,Married,3,1999-01-02,26.6,117500.0,Yes,No,26.6,4.0,3.0,7.0,0.0
+EMP11273,Sales,Sales Executive,19,Male,Single,5,2019-08-13,6.3,87100.0,Yes,No,6.3,2.0,3.0,4.0,1.0
+EMP11274,Research & Development,Research Director,38,Female,Single,3,2018-01-16,7.8,151200.0,No,Yes,7.8,2.0,3.0,3.0,0.0
+EMP11275,Sales,Sales Representative,25,Female,Divorced,5,2019-08-16,6.1,69200.0,No,No,6.1,3.0,3.0,8.0,2.0
+EMP11276,Sales,Sales Executive,41,Male,Single,5,2025-03-02,0.4,69300.0,No,Yes,0.4,2.0,3.0,6.0,1.0
+EMP11277,Operations,Operations Analyst,42,Female,Single,3,2024-10-15,0.9,68900.0,No,No,0.9,2.0,2.0,4.0,1.0
+EMP11278,Sales,Sales Manager,34,Male,Single,4,2025-08-22,0.0,98700.0,No,No,0.0,4.0,2.0,5.0,0.0
+EMP11279,Research & Development,Software Engineer,34,Male,Divorced,5,2024-04-30,1.3,87000.0,No,No,1.3,3.0,4.0,4.0,0.0
+EMP11280,Human Resources,HR Specialist,28,Male,Married,3,2025-05-10,0.4,69300.0,No,No,0.4,3.0,3.0,2.0,0.0
+EMP11281,Finance,Accountant,23,Female,Married,3,2023-08-05,2.2,68100.0,No,Yes,2.2,3.0,3.0,7.0,0.0
+EMP11282,Research & Development,Software Engineer,51,Male,Divorced,3,2021-09-03,4.0,91700.0,No,No,4.0,2.0,3.0,9.0,1.0
+EMP11283,Sales,Sales Representative,28,Male,Married,3,2018-09-15,7.3,56900.0,No,No,7.3,3.0,3.0,7.0,0.0
+EMP11284,Research & Development,Software Engineer,50,Male,Married,1,2021-01-02,4.8,76100.0,No,No,4.8,3.0,2.0,6.0,0.0
+EMP11285,Research & Development,Research Scientist,28,Male,Single,3,2015-10-10,9.8,75400.0,No,No,9.8,2.0,4.0,15.0,0.0
+EMP11286,Sales,Sales Manager,40,Male,Single,3,2025-07-24,0.2,104200.0,No,Yes,0.2,4.0,3.0,10.0,1.0
+EMP11287,Research & Development,Laboratory Technician,25,Female,Divorced,3,2025-11-17,0.0,38000.0,Yes,No,0.0,3.0,2.0,3.0,1.0
+EMP11288,Sales,Sales Representative,40,Female,Married,2,2022-01-15,3.8,42300.0,No,No,3.8,4.0,4.0,4.0,0.0
+EMP11289,Sales,Sales Representative,33,Male,Married,4,2024-07-26,1.2,44100.0,No,Yes,1.2,2.0,3.0,6.0,1.0
+EMP11290,Research & Development,Research Director,33,Male,Married,4,2024-09-20,1.0,145400.0,Yes,No,1.0,4.0,4.0,15.0,0.0
+EMP11291,Sales,Sales Manager,41,Male,Married,2,2024-05-14,1.4,91600.0,No,No,1.4,3.0,1.0,16.0,0.0
+EMP11292,Research & Development,Research Scientist,31,Female,Single,4,2024-07-30,1.1,60100.0,No,No,1.1,4.0,1.0,9.0,1.0
+EMP11293,Finance,Financial Analyst,23,Male,Single,4,2023-05-23,2.5,85300.0,No,Yes,2.5,3.0,2.0,4.0,0.0
+EMP11294,Marketing,Content Strategist,42,Male,Single,5,2023-07-31,2.0,57500.0,No,Yes,2.0,4.0,3.0,2.0,1.0
+EMP11295,Sales,Sales Representative,25,Male,Single,1,2023-04-14,2.5,53700.0,No,No,2.5,3.0,4.0,7.0,0.0
+EMP11296,Sales,Sales Representative,40,Female,Divorced,3,2021-08-30,3.9,32600.0,Yes,Yes,3.9,4.0,3.0,18.0,0.0
+EMP11297,Sales,Sales Representative,44,Female,Single,5,2024-04-11,1.7,35900.0,No,Yes,1.7,4.0,3.0,7.0,0.0
+EMP11298,Human Resources,HR Specialist,32,Female,Single,5,2024-08-31,1.0,53000.0,Yes,Yes,1.0,3.0,4.0,5.0,0.0
+EMP11299,Finance,Finance Manager,46,Female,Married,4,2025-02-05,0.6,256300.0,Yes,Yes,0.6,3.0,3.0,4.0,0.0
+EMP11300,Research & Development,Sales Executive,40,Male,Divorced,4,2024-06-08,1.5,60000.0,Yes,Yes,1.5,2.0,4.0,4.0,1.0
+EMP11301,Operations,Operations Analyst,29,Male,Single,2,2021-04-19,4.7,50600.0,Yes,No,4.7,4.0,4.0,4.0,0.0
+EMP11302,Sales,Sales Representative,48,Male,Single,3,2020-08-30,4.9,50900.0,No,No,4.9,3.0,3.0,3.0,1.0
+EMP11303,Research & Development,Laboratory Technician,25,Male,Married,3,2022-01-04,3.8,40100.0,No,No,3.8,3.0,2.0,2.0,1.0
+EMP11304,Finance,Accountant,32,Male,Married,2,2025-01-10,0.9,57400.0,No,Yes,0.9,1.0,3.0,8.0,1.0
+EMP11305,Marketing,Content Strategist,34,Male,Married,4,2022-07-13,3.1,54400.0,No,No,3.1,3.0,3.0,12.0,1.0
+EMP11306,Finance,Finance Manager,41,Male,Divorced,2,2022-12-22,3.0,108700.0,No,No,3.0,3.0,4.0,13.0,2.0
+EMP11307,Marketing,Marketing Specialist,46,Female,Divorced,3,2023-06-14,2.3,65700.0,No,No,2.3,3.0,2.0,10.0,1.0
+EMP11308,Research & Development,Research Scientist,45,Female,Married,5,2022-11-19,2.8,71600.0,No,Yes,2.8,3.0,3.0,3.0,1.0
+EMP11309,Marketing,Marketing Specialist,38,Female,Married,2,2023-04-07,2.4,61400.0,No,No,2.4,2.0,3.0,3.0,0.0
+EMP11310,Sales,Sales Executive,33,Female,Married,5,2022-08-25,2.9,60800.0,No,No,2.9,2.0,2.0,7.0,0.0
+EMP11311,Operations,Operations Analyst,19,Male,Single,5,2021-05-08,4.4,74200.0,Yes,No,4.4,3.0,3.0,3.0,0.0
+EMP11312,Research & Development,Research Director,24,Female,Divorced,3,2025-03-20,0.4,151800.0,No,No,0.4,2.0,2.0,7.0,1.0
+EMP11313,Marketing,Marketing Manager,51,Male,Married,2,2020-12-07,4.8,86600.0,No,No,4.8,3.0,3.0,16.0,0.0
+EMP11314,Research & Development,Research Director,19,Female,Single,3,2025-06-22,0.5,145800.0,No,Yes,0.5,3.0,4.0,4.0,1.0
+EMP11315,Human Resources,HR Manager,28,Male,Married,3,2025-09-15,0.2,74300.0,No,No,0.2,4.0,3.0,5.0,0.0
+EMP11316,Research & Development,Research Scientist,46,Female,Single,3,2012-11-21,13.1,92400.0,Yes,No,13.1,1.0,4.0,4.0,1.0
+EMP11317,Finance,Financial Analyst,37,Male,Married,3,2014-12-28,11.0,63100.0,Yes,Yes,11.0,1.0,2.0,14.0,1.0
+EMP11318,Sales,Sales Executive,44,Male,Married,5,2025-08-12,0.2,72500.0,No,No,0.2,3.0,3.0,5.0,0.0
+EMP11319,Sales,Sales Executive,40,Female,Married,2,2023-10-24,2.0,67600.0,No,No,2.0,3.0,4.0,15.0,2.0
+EMP11320,Sales,Sales Representative,49,Male,Divorced,4,2024-12-27,0.7,56600.0,No,No,0.7,1.0,3.0,4.0,1.0
+EMP11321,Sales,Sales Executive,38,Female,Single,1,2025-04-06,0.4,66900.0,No,No,0.4,4.0,4.0,8.0,0.0
+EMP11322,Marketing,Marketing Manager,41,Female,Married,3,2019-05-12,6.2,94200.0,Yes,No,6.2,3.0,3.0,5.0,2.0
+EMP11323,Sales,Sales Executive,29,Female,Married,5,2015-06-25,10.5,85700.0,No,No,10.5,3.0,3.0,9.0,0.0
+EMP11324,Operations,Operations Manager,41,Female,Married,3,2022-01-19,3.5,84600.0,No,No,3.5,2.0,4.0,3.0,1.0
+EMP11325,Research & Development,Software Engineer,32,Female,Married,2,2024-04-03,1.5,97000.0,No,Yes,1.5,4.0,1.0,2.0,0.0
+EMP11326,Sales,Sales Manager,31,Male,Married,4,2022-07-28,3.2,107400.0,Yes,No,3.2,2.0,1.0,6.0,0.0
+EMP11327,Marketing,Marketing Specialist,44,Female,Married,4,2024-07-27,1.3,41700.0,No,No,1.3,2.0,3.0,5.0,1.0
+EMP11328,Human Resources,HR Manager,44,Female,Single,4,2017-07-06,8.4,93000.0,No,No,8.4,2.0,4.0,8.0,0.0
+EMP11329,Research & Development,Research Director,51,Female,Divorced,3,2018-05-18,7.2,151200.0,Yes,No,7.2,3.0,4.0,4.0,1.0
+EMP11330,Research & Development,Research Scientist,50,Male,Married,3,2022-11-12,2.9,69300.0,No,No,2.9,4.0,2.0,8.0,1.0
+EMP11331,Finance,Financial Analyst,44,Female,Married,5,2024-02-22,1.4,76500.0,No,No,1.4,2.0,4.0,17.0,1.0
+EMP11332,Sales,Sales Executive,20,Female,Single,5,2024-07-03,1.2,65400.0,No,Yes,1.2,2.0,3.0,3.0,0.0
+EMP11333,Operations,Operations Manager,52,Female,Single,3,2025-07-15,0.1,80900.0,No,No,0.1,2.0,4.0,6.0,1.0
+EMP11334,Operations,Operations Manager,44,Male,Married,4,2020-01-30,5.9,97200.0,No,No,5.9,3.0,3.0,8.0,0.0
+EMP11335,Human Resources,HR Specialist,29,Male,Divorced,3,2023-09-04,2.1,51900.0,No,Yes,2.1,,3.0,7.0,0.0
+EMP11336,Sales,Sales Representative,42,Male,Married,3,2024-05-16,1.4,51100.0,No,No,1.4,4.0,4.0,1.0,0.0
+EMP11337,Finance,Finance Manager,26,Female,Divorced,2,2023-05-23,2.2,105200.0,No,No,2.2,1.0,3.0,5.0,0.0
+EMP11338,Sales,Sales Executive,41,Female,Married,3,2019-07-13,6.0,79700.0,Yes,No,6.0,1.0,4.0,5.0,0.0
+EMP11339,Sales,Sales Executive,24,Male,Married,3,2025-02-13,0.5,70800.0,No,Yes,0.5,1.0,3.0,2.0,0.0
+EMP11340,Sales,Sales Executive,28,Male,Single,1,2019-01-21,6.8,58900.0,No,No,6.8,4.0,3.0,8.0,0.0
+EMP11341,Research & Development,Research Scientist,42,Male,Divorced,3,2017-08-15,8.0,86700.0,Yes,No,8.0,3.0,4.0,5.0,0.0
+EMP11342,Marketing,Marketing Specialist,45,Male,Single,4,2015-07-05,10.3,72700.0,No,No,10.3,4.0,4.0,2.0,0.0
+EMP11343,Finance,Financial Analyst,38,Female,Divorced,4,2023-11-01,1.8,87100.0,Yes,Yes,1.8,2.0,3.0,3.0,0.0
+EMP11344,Finance,Financial Analyst,33,Female,Divorced,4,2024-09-20,0.9,75400.0,No,No,0.9,2.0,2.0,6.0,1.0
+EMP11345,Research & Development,Research Director,19,Male,Divorced,5,2024-03-27,1.6,138000.0,No,No,1.6,3.0,4.0,18.0,0.0
+EMP11346,Research & Development,Research Director,34,Male,Married,1,2024-03-09,1.4,131200.0,No,No,1.4,3.0,4.0,5.0,0.0
+EMP11347,Research & Development,Research Director,40,Male,Married,3,2024-12-12,0.7,126000.0,No,Yes,0.7,3.0,3.0,7.0,0.0
+EMP11348,Operations,Supply Chain Specialist,33,Female,Married,4,2022-08-20,3.3,65000.0,No,No,3.3,3.0,3.0,12.0,1.0
+EMP11349,Sales,Sales Executive,35,Male,Single,3,2023-03-20,2.3,81000.0,Yes,No,2.3,1.0,4.0,15.0,0.0
+EMP11350,Marketing,Content Strategist,34,Male,Married,3,2018-10-26,7.0,39300.0,Yes,Yes,7.0,1.0,2.0,4.0,1.0
+EMP11351,Research & Development,Research Scientist,33,Male,Single,2,2025-09-25,0.1,82700.0,Yes,Yes,0.1,3.0,4.0,15.0,1.0
+EMP11352,Research & Development,Software Engineer,36,Female,Married,4,2021-12-12,3.6,96300.0,No,No,3.6,3.0,3.0,5.0,0.0
+EMP11353,Finance,Accountant,33,Female,Single,3,2020-09-08,5.0,52400.0,No,No,5.0,4.0,3.0,13.0,0.0
+EMP11354,Research & Development,Laboratory Technician,48,Female,Single,4,2020-09-09,5.0,49100.0,No,Yes,5.0,2.0,3.0,6.0,1.0
+EMP11355,Marketing,Content Strategist,19,Male,Married,3,2025-06-03,0.2,41900.0,No,No,0.2,4.0,3.0,12.0,1.0
+EMP11356,Operations,Supply Chain Specialist,31,Male,Married,4,2021-02-16,4.6,66000.0,No,No,4.6,3.0,3.0,6.0,0.0
+EMP11357,Research & Development,Research Scientist,28,Male,Married,4,2016-09-11,9.2,86500.0,No,No,9.2,1.0,4.0,14.0,1.0
+EMP11358,Sales,Sales Manager,37,Female,Single,4,2024-07-30,1.4,102300.0,No,No,1.4,4.0,3.0,4.0,0.0
+EMP11359,Research & Development,Laboratory Technician,36,Male,Married,3,2023-04-08,2.4,33500.0,No,No,2.4,3.0,4.0,2.0,1.0
+EMP11360,Operations,Operations Analyst,50,Male,Single,3,2025-12-13,0.0,51800.0,No,No,0.0,3.0,1.0,3.0,0.0
+EMP11361,Sales,Sales Executive,53,Female,Married,4,2025-12-28,0.0,72000.0,No,No,0.0,3.0,4.0,7.0,0.0
+EMP11362,Human Resources,HR Manager,29,Female,Married,3,2024-12-29,1.0,75200.0,No,No,1.0,3.0,3.0,8.0,0.0
+EMP11363,Human Resources,HR Manager,36,Male,Married,3,2025-03-19,0.4,79700.0,No,Yes,0.4,4.0,2.0,4.0,0.0
+EMP11364,Finance,Accountant,37,Male,Married,2,2024-11-16,1.1,56900.0,Yes,No,1.1,4.0,2.0,5.0,1.0
+EMP11365,Sales,Sales Executive,28,Male,Married,5,2025-04-15,0.7,70100.0,Yes,No,0.7,3.0,3.0,0.0,1.0
+EMP11366,Finance,Financial Analyst,41,Female,Married,2,2025-10-26,0.1,74400.0,No,No,0.1,3.0,4.0,4.0,0.0
+EMP11367,Operations,Operations Analyst,33,Female,Married,4,2017-07-10,8.4,69600.0,No,No,8.4,4.0,3.0,5.0,1.0
+EMP11368,Sales,Sales Executive,26,Male,Married,3,2025-07-09,0.0,63300.0,No,Yes,0.0,2.0,3.0,16.0,0.0
+EMP11369,Sales,Sales Executive,33,Male,Married,3,2021-04-13,4.7,65600.0,No,Yes,4.7,2.0,3.0,5.0,0.0
+EMP11370,Operations,Operations Analyst,27,Female,Single,4,2025-02-08,0.6,70000.0,No,No,0.6,1.0,3.0,5.0,0.0
+EMP11371,Sales,Sales Representative,45,Female,Married,2,2017-03-03,8.5,43500.0,No,Yes,8.5,3.0,2.0,5.0,0.0
+EMP11372,Marketing,Content Strategist,53,Male,Married,3,2017-10-14,7.8,69400.0,No,No,7.8,4.0,3.0,7.0,0.0
+EMP11373,Research & Development,Software Engineer,38,Male,Single,4,2021-12-13,3.7,93700.0,No,No,3.7,3.0,3.0,6.0,2.0
+EMP11374,Sales,Sales Representative,37,Male,Single,4,2022-02-04,3.9,71100.0,No,No,3.9,2.0,4.0,4.0,0.0
+EMP11375,Marketing,Marketing Specialist,37,Male,Single,2,2025-12-26,0.0,43700.0,Yes,No,0.0,3.0,3.0,3.0,0.0
+EMP11376,Research & Development,Software Engineer,46,Female,Divorced,4,2011-03-26,14.7,115800.0,No,No,14.7,4.0,3.0,11.0,0.0
+EMP11377,Research & Development,Research Scientist,46,Female,Married,4,2018-03-07,7.4,88000.0,No,No,7.4,2.0,4.0,7.0,1.0
+EMP11378,Research & Development,Research Director,34,Female,Single,4,2017-12-10,7.9,148400.0,Yes,No,7.9,4.0,3.0,2.0,0.0
+EMP11379,Research & Development,Laboratory Technician,38,Male,Married,3,2021-12-29,3.8,46700.0,No,No,3.8,4.0,4.0,17.0,1.0
+EMP11380,Sales,Sales Manager,41,Female,Married,3,2024-03-15,1.5,100600.0,No,No,1.5,1.0,3.0,5.0,0.0
+EMP11381,Research & Development,Laboratory Technician,25,Male,Divorced,5,2018-02-09,7.8,50700.0,Yes,Yes,7.8,2.0,3.0,6.0,1.0
+EMP11382,Operations,Operations Analyst,46,Male,Single,4,2024-06-09,1.2,65900.0,Yes,No,1.2,3.0,4.0,14.0,1.0
+EMP11383,Sales,Sales Manager,51,Male,Single,3,2022-09-04,2.9,107800.0,No,No,2.9,3.0,2.0,3.0,0.0
+EMP11384,Human Resources,HR Specialist,46,Male,Divorced,3,2025-04-30,0.4,52600.0,No,Yes,0.4,4.0,3.0,3.0,1.0
+EMP11385,Research & Development,Research Scientist,24,Female,Single,3,2016-09-22,8.9,79300.0,No,No,8.9,3.0,3.0,10.0,1.0
+EMP11386,Marketing,Content Strategist,19,Male,Single,3,2025-03-03,0.5,46800.0,Yes,No,0.5,3.0,3.0,7.0,1.0
+EMP11387,Sales,Sales Representative,42,Male,Divorced,3,2024-09-10,0.9,42400.0,No,No,0.9,2.0,4.0,4.0,1.0
+EMP11388,Operations,Operations Manager,29,Male,Married,3,2022-12-11,2.9,104400.0,No,Yes,2.9,4.0,3.0,7.0,0.0
+EMP11389,Research & Development,Laboratory Technician,38,Male,Single,4,2020-08-09,5.1,41100.0,No,No,5.1,2.0,4.0,7.0,0.0
+EMP11390,Sales,Sales Representative,49,Male,Single,2,2022-02-23,3.4,46200.0,No,Yes,3.4,3.0,3.0,4.0,1.0
+EMP11391,Sales,Sales Executive,30,Male,Single,4,2024-09-30,0.9,56600.0,Yes,No,0.9,2.0,4.0,5.0,1.0
+EMP11392,Sales,Sales Manager,32,Female,Single,2,2025-12-18,0.0,96800.0,No,No,0.0,1.0,3.0,7.0,1.0
+EMP11393,Research & Development,Software Engineer,38,Male,Divorced,3,2020-08-17,5.0,97000.0,Yes,Yes,5.0,2.0,2.0,8.0,1.0
+EMP11394,Research & Development,Laboratory Technician,24,Male,Married,2,2010-10-31,14.7,68900.0,No,No,14.7,2.0,3.0,4.0,0.0
+EMP11395,Marketing,Marketing Specialist,29,Male,Married,3,2020-01-12,5.8,66400.0,Yes,No,5.8,3.0,3.0,11.0,1.0
+EMP11396,Research & Development,Research Director,36,Female,Divorced,4,2023-06-12,2.2,142400.0,No,No,2.2,2.0,4.0,5.0,0.0
+EMP11397,Sales,Sales Manager,33,Male,Married,4,2017-08-12,8.2,95600.0,No,Yes,8.2,4.0,3.0,5.0,0.0
+EMP11398,Human Resources,HR Manager,41,Male,Single,3,2024-02-23,1.8,84300.0,No,No,1.8,3.0,3.0,10.0,0.0
+EMP11399,Finance,Financial Analyst,60,Male,Married,3,2023-02-23,2.6,68500.0,No,No,2.6,3.0,4.0,15.0,0.0
+EMP11400,Sales,Sales Executive,36,Male,Divorced,3,2023-04-21,2.3,70400.0,No,Yes,2.3,3.0,4.0,14.0,0.0
+EMP11401,Sales,Sales Representative,28,Male,Divorced,4,2023-09-09,2.1,41800.0,No,No,2.1,3.0,3.0,18.0,1.0
+EMP11402,Sales,Sales Manager,48,Female,Single,4,2020-10-01,5.2,102900.0,No,No,5.2,1.0,4.0,3.0,0.0
+EMP11403,Finance,Accountant,21,Female,Married,3,2023-03-31,2.6,44500.0,Yes,Yes,2.6,4.0,3.0,3.0,1.0
+EMP11404,Finance,Financial Analyst,23,Male,Married,4,2024-08-03,1.3,64200.0,Yes,Yes,1.3,3.0,1.0,7.0,1.0
+EMP11405,Research & Development,Research Director,30,Female,Divorced,4,2024-09-29,1.0,134700.0,No,No,1.0,1.0,1.0,11.0,1.0
+EMP11406,Marketing,Marketing Manager,33,Female,Single,1,2025-07-11,0.1,89100.0,Yes,No,0.1,3.0,4.0,4.0,0.0
+EMP11407,Marketing,Content Strategist,30,Male,Married,3,2022-06-29,3.1,47100.0,No,No,3.1,3.0,2.0,3.0,0.0
+EMP11408,Research & Development,Research Scientist,35,Male,Divorced,5,2024-11-11,0.9,90100.0,Yes,No,0.9,1.0,3.0,8.0,0.0
+EMP11409,Marketing,Marketing Specialist,38,Male,Married,4,2025-01-07,0.6,49200.0,No,No,0.6,4.0,4.0,12.0,1.0
+EMP11410,Sales,Sales Representative,45,Male,Married,3,2022-04-13,3.7,34760.0,No,No,3.7,,2.0,8.0,1.0
+EMP11411,Sales,Sales Representative,36,Female,Single,3,2021-10-15,4.0,31200.0,Yes,No,4.0,3.0,4.0,7.0,1.0
+EMP11412,Sales,Sales Manager,30,Female,Single,3,2020-09-04,4.9,104300.0,No,No,4.9,4.0,4.0,4.0,0.0
+EMP11413,Sales,Sales Manager,45,Female,Married,3,2023-04-13,2.5,98300.0,No,Yes,2.5,2.0,4.0,4.0,0.0
+EMP11414,Research & Development,Research Scientist,28,Female,Divorced,4,2017-09-14,7.9,74800.0,No,Yes,7.9,2.0,3.0,3.0,2.0
+EMP11415,Operations,Operations Manager,21,Male,Single,3,2016-05-26,9.6,99100.0,No,No,9.6,1.0,3.0,8.0,2.0
+EMP11416,Sales,Sales Representative,46,Male,Married,4,2019-11-01,5.8,49900.0,No,Yes,5.8,1.0,4.0,3.0,1.0
+EMP11417,Sales,Sales Representative,46,Female,Married,4,2022-05-26,3.5,51200.0,Yes,No,3.5,1.0,3.0,5.0,1.0
+EMP11418,Research & Development,Research Director,28,Male,Single,2,2024-07-12,1.3,131100.0,Yes,No,1.3,4.0,3.0,5.0,0.0
+EMP11419,Operations,Operations Manager,32,Female,Married,3,2011-09-23,14.2,112400.0,Yes,Yes,14.2,4.0,3.0,3.0,1.0
+EMP11420,Sales,Sales Executive,27,Female,Married,3,2024-08-07,1.1,67300.0,No,No,1.1,4.0,3.0,17.0,1.0
+EMP11421,Research & Development,Research Scientist,38,Female,Divorced,4,2024-11-12,0.8,82200.0,No,No,0.8,3.0,4.0,14.0,1.0
+EMP11422,Sales,Sales Manager,51,Female,Married,3,2023-08-05,2.0,90500.0,Yes,No,2.0,4.0,3.0,5.0,1.0
+EMP11423,Sales,Sales Manager,42,Male,Married,4,2025-07-16,0.2,95000.0,No,No,0.2,3.0,1.0,4.0,1.0
+EMP11424,Operations,Operations Manager,45,Female,Single,4,2012-08-06,13.4,122600.0,No,Yes,13.4,2.0,2.0,4.0,0.0
+EMP11425,Operations,Supply Chain Specialist,43,Female,Divorced,3,2022-09-30,3.1,50500.0,No,No,3.1,3.0,2.0,5.0,0.0
+EMP11426,Sales,Sales Executive,35,Male,Single,5,2022-12-02,2.8,63200.0,No,No,2.8,1.0,3.0,13.0,1.0
+EMP11427,Operations,Operations Manager,45,Female,Married,5,2022-02-18,3.7,97400.0,No,No,3.7,4.0,3.0,3.0,0.0
+EMP11428,Human Resources,HR Specialist,42,Male,Single,2,2023-06-09,2.4,33700.0,No,No,2.4,3.0,2.0,4.0,2.0
+EMP11429,Marketing,Marketing Manager,48,Female,Divorced,3,2025-10-05,0.1,101500.0,No,No,0.1,4.0,3.0,6.0,1.0
+EMP11430,Research & Development,Research Director,31,Male,Married,5,2022-05-30,3.3,147700.0,No,No,3.3,3.0,4.0,5.0,3.0
+EMP11431,Research & Development,Software Engineer,20,Male,Married,5,2021-04-30,4.4,94100.0,No,No,4.4,3.0,3.0,4.0,0.0
+EMP11432,Research & Development,Laboratory Technician,45,Male,Single,2,2024-01-06,1.9,43200.0,No,No,1.9,1.0,3.0,1.0,0.0
+EMP11433,Finance,Finance Manager,39,Female,Married,1,2020-12-11,5.0,99200.0,No,No,5.0,3.0,4.0,5.0,0.0
+EMP11434,Sales,Sales Executive,33,Male,Married,2,2024-12-18,0.9,61400.0,No,No,0.9,4.0,3.0,2.0,0.0
+EMP11435,Sales,Sales Executive,33,Male,Married,5,2025-01-27,0.9,66100.0,No,Yes,0.9,1.0,4.0,5.0,1.0
+EMP11436,Sales,Sales Representative,58,Male,Single,2,2025-01-20,0.6,28000.0,Yes,No,0.6,4.0,3.0,15.0,1.0
+EMP11437,Finance,Accountant,30,Female,Divorced,3,2024-04-07,1.6,57300.0,No,No,1.6,3.0,3.0,3.0,0.0
+EMP11438,Sales,Sales Manager,28,Male,Divorced,4,2019-05-12,6.6,114100.0,No,No,6.6,2.0,4.0,5.0,0.0
+EMP11439,Finance,Financial Analyst,36,Male,Single,1,2019-05-01,6.2,70100.0,No,No,6.2,3.0,3.0,5.0,1.0
+EMP11440,Operations,Supply Chain Specialist,46,Female,Divorced,4,2024-03-08,1.7,66400.0,No,No,1.7,4.0,4.0,18.0,0.0
+EMP11441,Sales,Sales Executive,56,Male,Married,3,2022-07-17,3.1,60000.0,No,Yes,3.1,3.0,4.0,4.0,2.0
+EMP11442,Finance,Accountant,41,Female,Married,4,2021-05-26,4.5,57400.0,No,Yes,4.5,3.0,3.0,16.0,0.0
+EMP11443,Research & Development,Laboratory Technician,24,Male,Single,3,2024-08-17,1.0,28800.0,No,No,1.0,3.0,3.0,5.0,1.0
+EMP11444,Marketing,Marketing Specialist,53,Female,Married,4,2025-05-04,0.6,58700.0,No,No,0.6,3.0,4.0,8.0,0.0
+EMP11445,Sales,Sales Executive,35,Male,Married,4,2013-01-12,12.5,80500.0,No,No,12.5,2.0,3.0,5.0,1.0
+EMP11446,Finance,Finance Manager,28,Male,Married,3,2022-02-26,3.4,106200.0,No,No,3.4,1.0,4.0,12.0,1.0
+EMP11447,Marketing,Marketing Specialist,26,Female,Married,1,2012-01-11,13.9,68000.0,Yes,Yes,13.9,2.0,3.0,3.0,3.0
+EMP11448,Operations,Supply Chain Specialist,43,Male,Married,3,2024-05-17,1.4,51900.0,No,No,1.4,2.0,3.0,8.0,0.0
+EMP11449,Finance,Accountant,38,Female,Married,3,2021-09-28,4.2,68700.0,Yes,Yes,4.2,2.0,1.0,9.0,0.0
+EMP11450,Research & Development,Research Scientist,39,Male,Single,4,2024-08-17,0.9,78000.0,No,No,0.9,3.0,3.0,1.0,1.0
+EMP11451,Human Resources,HR Specialist,47,Male,Divorced,4,2024-09-29,1.1,49400.0,Yes,Yes,1.1,3.0,3.0,12.0,1.0
+EMP11452,Marketing,Marketing Specialist,28,Male,Married,3,2025-04-03,0.3,39900.0,No,No,0.3,1.0,3.0,3.0,0.0
+EMP11453,Research & Development,Laboratory Technician,48,Female,Single,4,2024-06-18,1.3,47900.0,Yes,Yes,1.3,1.0,3.0,16.0,0.0
+EMP11454,Sales,Sales Executive,31,Male,Single,4,2025-01-05,0.6,71000.0,No,Yes,0.6,1.0,3.0,7.0,1.0
+EMP11455,Operations,Operations Manager,55,Male,Married,4,2024-11-01,1.1,99000.0,No,No,1.1,3.0,3.0,6.0,1.0
+EMP11456,Finance,Accountant,41,Male,Divorced,3,2025-06-07,0.1,58000.0,Yes,No,0.1,1.0,4.0,8.0,0.0
+EMP11457,Finance,Finance Manager,27,Male,Married,3,2021-07-31,4.3,105900.0,No,No,4.3,3.0,3.0,5.0,0.0
+EMP11458,Sales,Sales Manager,19,Male,Married,3,2023-03-21,2.4,96700.0,Yes,Yes,2.4,3.0,3.0,8.0,1.0
+EMP11459,Human Resources,HR Specialist,43,Female,Single,3,2025-07-14,0.3,44700.0,No,No,0.3,3.0,2.0,4.0,1.0
+EMP11460,Research & Development,Research Director,32,Male,Married,3,2025-04-02,0.7,150800.0,No,No,0.7,4.0,3.0,4.0,0.0
+EMP11461,Human Resources,HR Specialist,34,Female,Divorced,3,2025-03-21,0.4,46300.0,No,No,0.4,2.0,,18.0,1.0
+EMP11462,Sales,Sales Executive,42,Male,Married,2,2022-05-26,3.3,61000.0,No,No,3.3,2.0,3.0,6.0,0.0
+EMP11463,Human Resources,HR Manager,45,Female,Single,4,2025-06-16,0.3,91900.0,No,Yes,0.3,2.0,3.0,11.0,0.0
+EMP11464,Operations,Operations Manager,47,Female,Married,3,2020-12-22,4.9,107600.0,Yes,No,4.9,1.0,2.0,12.0,1.0
+EMP11465,Sales,Sales Representative,25,Male,Single,2,2025-04-06,0.3,41300.0,No,No,0.3,2.0,3.0,5.0,0.0
+EMP11466,Operations,Operations Manager,48,Female,Married,3,2024-07-20,1.0,92200.0,Yes,No,1.0,4.0,4.0,3.0,1.0
+EMP11467,Research & Development,Software Engineer,30,Male,Married,3,2017-12-10,7.7,91200.0,No,No,7.7,2.0,3.0,8.0,1.0
+EMP11468,Marketing,Content Strategist,19,Female,Married,3,2021-04-08,4.4,54900.0,No,No,4.4,4.0,3.0,4.0,0.0
+EMP11469,Marketing,Content Strategist,25,Female,Single,3,2025-05-20,0.3,43400.0,Yes,Yes,0.3,2.0,3.0,7.0,1.0

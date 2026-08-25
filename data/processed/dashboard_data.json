@@ -1,0 +1,560 @@
+{
+  "kpis": {
+    "employee_count": 1470,
+    "attrition_count": 407,
+    "attrition_rate": 27.69,
+    "avg_salary": 76628.0,
+    "median_salary": 71300.0,
+    "avg_tenure": 3.25,
+    "median_tenure": 2.3,
+    "avg_satisfaction": 2.82,
+    "avg_performance": 2.97,
+    "avg_absences": 7.1,
+    "absenteeism_rate": 2.73,
+    "stayed_count": 1063,
+    "left_count": 407
+  },
+  "by_dept": [
+    {
+      "department": "Finance",
+      "count": 137,
+      "mean": 0.34306569343065696,
+      "attrition_rate": 34.3
+    },
+    {
+      "department": "Sales",
+      "count": 481,
+      "mean": 0.3097713097713098,
+      "attrition_rate": 31.0
+    },
+    {
+      "department": "Research & Development",
+      "count": 391,
+      "mean": 0.25831202046035806,
+      "attrition_rate": 25.8
+    },
+    {
+      "department": "Human Resources",
+      "count": 105,
+      "mean": 0.2571428571428571,
+      "attrition_rate": 25.7
+    },
+    {
+      "department": "Operations",
+      "count": 181,
+      "mean": 0.23756906077348067,
+      "attrition_rate": 23.8
+    },
+    {
+      "department": "Marketing",
+      "count": 175,
+      "mean": 0.22857142857142856,
+      "attrition_rate": 22.9
+    }
+  ],
+  "by_role": [
+    {
+      "job_role": "Financial Analyst",
+      "count": 46,
+      "mean": 0.3695652173913043,
+      "attrition_rate": 37.0
+    },
+    {
+      "job_role": "Finance Manager",
+      "count": 45,
+      "mean": 0.35555555555555557,
+      "attrition_rate": 35.6
+    },
+    {
+      "job_role": "Sales Representative",
+      "count": 173,
+      "mean": 0.35260115606936415,
+      "attrition_rate": 35.3
+    },
+    {
+      "job_role": "HR Specialist",
+      "count": 51,
+      "mean": 0.35294117647058826,
+      "attrition_rate": 35.3
+    },
+    {
+      "job_role": "Sales Executive",
+      "count": 170,
+      "mean": 0.3411764705882353,
+      "attrition_rate": 34.1
+    },
+    {
+      "job_role": "Laboratory Technician",
+      "count": 94,
+      "mean": 0.3191489361702128,
+      "attrition_rate": 31.9
+    },
+    {
+      "job_role": "Accountant",
+      "count": 47,
+      "mean": 0.2978723404255319,
+      "attrition_rate": 29.8
+    },
+    {
+      "job_role": "Supply Chain Specialist",
+      "count": 49,
+      "mean": 0.2653061224489796,
+      "attrition_rate": 26.5
+    },
+    {
+      "job_role": "Operations Manager",
+      "count": 72,
+      "mean": 0.2638888888888889,
+      "attrition_rate": 26.4
+    },
+    {
+      "job_role": "Research Scientist",
+      "count": 94,
+      "mean": 0.2553191489361702,
+      "attrition_rate": 25.5
+    },
+    {
+      "job_role": "Marketing Specialist",
+      "count": 69,
+      "mean": 0.2463768115942029,
+      "attrition_rate": 24.6
+    },
+    {
+      "job_role": "Sales Manager",
+      "count": 138,
+      "mean": 0.2318840579710145,
+      "attrition_rate": 23.2
+    },
+    {
+      "job_role": "Marketing Manager",
+      "count": 52,
+      "mean": 0.23076923076923078,
+      "attrition_rate": 23.1
+    },
+    {
+      "job_role": "Software Engineer",
+      "count": 91,
+      "mean": 0.23076923076923078,
+      "attrition_rate": 23.1
+    },
+    {
+      "job_role": "Research Director",
+      "count": 109,
+      "mean": 0.22018348623853212,
+      "attrition_rate": 22.0
+    },
+    {
+      "job_role": "Content Strategist",
+      "count": 59,
+      "mean": 0.1864406779661017,
+      "attrition_rate": 18.6
+    },
+    {
+      "job_role": "HR Manager",
+      "count": 49,
+      "mean": 0.1836734693877551,
+      "attrition_rate": 18.4
+    },
+    {
+      "job_role": "Operations Analyst",
+      "count": 62,
+      "mean": 0.1774193548387097,
+      "attrition_rate": 17.7
+    }
+  ],
+  "by_salary": [
+    {
+      "salary_bin": "<35k",
+      "count": 47,
+      "mean": 0.3829787234042553,
+      "attrition_rate": 38.3
+    },
+    {
+      "salary_bin": "35-45k",
+      "count": 140,
+      "mean": 0.37857142857142856,
+      "attrition_rate": 37.9
+    },
+    {
+      "salary_bin": "45-55k",
+      "count": 214,
+      "mean": 0.29906542056074764,
+      "attrition_rate": 29.9
+    },
+    {
+      "salary_bin": "55-65k",
+      "count": 198,
+      "mean": 0.25757575757575757,
+      "attrition_rate": 25.8
+    },
+    {
+      "salary_bin": "65-80k",
+      "count": 273,
+      "mean": 0.2673992673992674,
+      "attrition_rate": 26.7
+    },
+    {
+      "salary_bin": "80-100k",
+      "count": 321,
+      "mean": 0.2523364485981308,
+      "attrition_rate": 25.2
+    },
+    {
+      "salary_bin": "100-150k",
+      "count": 233,
+      "mean": 0.2446351931330472,
+      "attrition_rate": 24.5
+    },
+    {
+      "salary_bin": ">150k",
+      "count": 37,
+      "mean": 0.1891891891891892,
+      "attrition_rate": 18.9
+    }
+  ],
+  "by_tenure": [
+    {
+      "tenure_bin": "<1y",
+      "count": 403,
+      "mean": 0.2878411910669975,
+      "attrition_rate": 28.8
+    },
+    {
+      "tenure_bin": "1-2y",
+      "count": 276,
+      "mean": 0.34057971014492755,
+      "attrition_rate": 34.1
+    },
+    {
+      "tenure_bin": "2-3y",
+      "count": 222,
+      "mean": 0.22072072072072071,
+      "attrition_rate": 22.1
+    },
+    {
+      "tenure_bin": "3-5y",
+      "count": 267,
+      "mean": 0.26591760299625467,
+      "attrition_rate": 26.6
+    },
+    {
+      "tenure_bin": "5-10y",
+      "count": 237,
+      "mean": 0.25738396624472576,
+      "attrition_rate": 25.7
+    },
+    {
+      "tenure_bin": ">10y",
+      "count": 65,
+      "mean": 0.24615384615384617,
+      "attrition_rate": 24.6
+    }
+  ],
+  "by_satisfaction": [
+    {
+      "satisfaction_score": 1.0,
+      "count": 156,
+      "mean": 0.3782051282051282,
+      "attrition_rate": 37.8
+    },
+    {
+      "satisfaction_score": 2.0,
+      "count": 336,
+      "mean": 0.3273809523809524,
+      "attrition_rate": 32.7
+    },
+    {
+      "satisfaction_score": 3.0,
+      "count": 589,
+      "mean": 0.23089983022071306,
+      "attrition_rate": 23.1
+    },
+    {
+      "satisfaction_score": 4.0,
+      "count": 379,
+      "mean": 0.2559366754617414,
+      "attrition_rate": 25.6
+    }
+  ],
+  "by_performance": [
+    {
+      "performance_score": 1.0,
+      "count": 70,
+      "mean": 0.44285714285714284,
+      "attrition_rate": 44.3
+    },
+    {
+      "performance_score": 2.0,
+      "count": 249,
+      "mean": 0.2289156626506024,
+      "attrition_rate": 22.9
+    },
+    {
+      "performance_score": 3.0,
+      "count": 795,
+      "mean": 0.2842767295597484,
+      "attrition_rate": 28.4
+    },
+    {
+      "performance_score": 4.0,
+      "count": 348,
+      "mean": 0.2614942528735632,
+      "attrition_rate": 26.1
+    }
+  ],
+  "by_overtime": [
+    {
+      "overtime": "No",
+      "count": 1078,
+      "mean": 0.25788497217068646,
+      "attrition_rate": 25.8
+    },
+    {
+      "overtime": "Yes",
+      "count": 392,
+      "mean": 0.32908163265306123,
+      "attrition_rate": 32.9
+    }
+  ],
+  "by_promotions": [
+    {
+      "promotions": 0.0,
+      "count": 808,
+      "mean": 0.2636138613861386,
+      "attrition_rate": 26.4
+    },
+    {
+      "promotions": 1.0,
+      "count": 577,
+      "mean": 0.3119584055459272,
+      "attrition_rate": 31.2
+    },
+    {
+      "promotions": 2.0,
+      "count": 68,
+      "mean": 0.1323529411764706,
+      "attrition_rate": 13.2
+    },
+    {
+      "promotions": 3.0,
+      "count": 12,
+      "mean": 0.3333333333333333,
+      "attrition_rate": 33.3
+    },
+    {
+      "promotions": 4.0,
+      "count": 5,
+      "mean": 0.2,
+      "attrition_rate": 20.0
+    }
+  ],
+  "dist_dept": {
+    "Sales": 481,
+    "Research & Development": 391,
+    "Operations": 181,
+    "Marketing": 175,
+    "Finance": 137,
+    "Human Resources": 105
+  },
+  "salary_hist": {
+    "counts": [
+      24,
+      136,
+      246,
+      231,
+      220,
+      188,
+      178,
+      101,
+      26,
+      31,
+      45,
+      30,
+      3,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "edges": [
+      19910.0,
+      31729.5,
+      43549.0,
+      55368.5,
+      67188.0,
+      79007.5,
+      90827.0,
+      102646.5,
+      114466.0,
+      126285.5,
+      138105.0,
+      149924.5,
+      161744.0,
+      173563.5,
+      185383.0,
+      197202.5,
+      209022.0,
+      220841.5,
+      232661.0,
+      244480.5,
+      256300.0
+    ]
+  },
+  "corr": {
+    "age": {
+      "age": 1.0,
+      "tenure": 0.025,
+      "salary": -0.019,
+      "satisfaction_score": 0.014,
+      "performance_score": 0.007,
+      "absences": 0.0,
+      "promotions": -0.025,
+      "attrition_flag": -0.016
+    },
+    "tenure": {
+      "age": 0.025,
+      "tenure": 1.0,
+      "salary": 0.146,
+      "satisfaction_score": -0.035,
+      "performance_score": 0.012,
+      "absences": 0.016,
+      "promotions": 0.015,
+      "attrition_flag": -0.024
+    },
+    "salary": {
+      "age": -0.019,
+      "tenure": 0.146,
+      "salary": 1.0,
+      "satisfaction_score": -0.009,
+      "performance_score": -0.033,
+      "absences": -0.032,
+      "promotions": -0.041,
+      "attrition_flag": -0.068
+    },
+    "satisfaction_score": {
+      "age": 0.014,
+      "tenure": -0.035,
+      "salary": -0.009,
+      "satisfaction_score": 1.0,
+      "performance_score": -0.009,
+      "absences": -0.004,
+      "promotions": 0.019,
+      "attrition_flag": -0.093
+    },
+    "performance_score": {
+      "age": 0.007,
+      "tenure": 0.012,
+      "salary": -0.033,
+      "satisfaction_score": -0.009,
+      "performance_score": 1.0,
+      "absences": -0.015,
+      "promotions": -0.008,
+      "attrition_flag": -0.033
+    },
+    "absences": {
+      "age": 0.0,
+      "tenure": 0.016,
+      "salary": -0.032,
+      "satisfaction_score": -0.004,
+      "performance_score": -0.015,
+      "absences": 1.0,
+      "promotions": -0.003,
+      "attrition_flag": 0.079
+    },
+    "promotions": {
+      "age": -0.025,
+      "tenure": 0.015,
+      "salary": -0.041,
+      "satisfaction_score": 0.019,
+      "performance_score": -0.008,
+      "absences": -0.003,
+      "promotions": 1.0,
+      "attrition_flag": 0.003
+    },
+    "attrition_flag": {
+      "age": -0.016,
+      "tenure": -0.024,
+      "salary": -0.068,
+      "satisfaction_score": -0.093,
+      "performance_score": -0.033,
+      "absences": 0.079,
+      "promotions": 0.003,
+      "attrition_flag": 1.0
+    }
+  },
+  "desc": {
+    "age": {
+      "count": 1470.0,
+      "mean": 35.45,
+      "std": 8.63,
+      "min": 19.0,
+      "25%": 29.0,
+      "50%": 35.0,
+      "75%": 42.0,
+      "max": 60.0
+    },
+    "tenure": {
+      "count": 1470.0,
+      "mean": 3.25,
+      "std": 3.25,
+      "min": 0.0,
+      "25%": 0.9,
+      "50%": 2.3,
+      "75%": 4.5,
+      "max": 26.6
+    },
+    "salary": {
+      "count": 1463.0,
+      "mean": 76628.13,
+      "std": 29934.46,
+      "min": 19910.0,
+      "25%": 53400.0,
+      "50%": 71300.0,
+      "75%": 94150.0,
+      "max": 256300.0
+    },
+    "satisfaction_score": {
+      "count": 1460.0,
+      "mean": 2.82,
+      "std": 0.94,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "max": 4.0
+    },
+    "performance_score": {
+      "count": 1462.0,
+      "mean": 2.97,
+      "std": 0.77,
+      "min": 1.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 4.0
+    },
+    "absences": {
+      "count": 1470.0,
+      "mean": 7.1,
+      "std": 4.77,
+      "min": 0.0,
+      "25%": 4.0,
+      "50%": 6.0,
+      "75%": 9.0,
+      "max": 30.0
+    },
+    "promotions": {
+      "count": 1470.0,
+      "mean": 0.52,
+      "std": 0.66,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 4.0
+    }
+  }
+}

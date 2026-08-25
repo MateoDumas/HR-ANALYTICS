@@ -1,0 +1,15 @@
+{
+  "employee_count": 1470,
+  "attrition_count": 407,
+  "attrition_rate": 27.69,
+  "avg_salary": 76628.0,
+  "median_salary": 71300.0,
+  "avg_tenure": 3.25,
+  "median_tenure": 2.3,
+  "avg_satisfaction": 2.82,
+  "avg_performance": 2.97,
+  "avg_absences": 7.1,
+  "absenteeism_rate": 2.73,
+  "stayed_count": 1063,
+  "left_count": 407
+}
