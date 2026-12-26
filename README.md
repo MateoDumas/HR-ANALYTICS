@@ -9,6 +9,8 @@
 
 Live Dashboard → `dashboard/index.html` (Chart.js, interactive filters) | Executive Report → [`docs/executive_report.md`](docs/executive_report.md)
 
+![HR Analytics dashboard with filters, KPIs and attrition by department and salary band](docs/dashboard.png)
+
 ---
 
 ## Business Problem
